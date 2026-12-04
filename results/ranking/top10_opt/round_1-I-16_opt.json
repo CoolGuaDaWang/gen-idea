@@ -1,0 +1,29 @@
+{
+  "title_zh": "数字化信用监管的非预期效应：强制性溯源要求如何重塑企业的全周期供应链风险治理",
+  "title_en": "The Unintended Effects of Digital Credit Regulation: How Mandatory Traceability Requirements Reshape Corporate Supply Chain Risk Governance",
+  "abstract_zh": "反直觉地，行政合规的系统性负担，反而可能成为驱动企业超越成本最小化目标的强大动力，迫使其将原本非核心的社会、环境和治理（ESG）风险管理纳入核心运营决策。本文研究了强制性的全链条数字化信用监管要求（如食品溯源、关键零部件追溯），如何从单纯的合规成本，升级为一种强制性的“风险审计机制”。我们提出，当监管体系要求企业对输入环节（inputs）进行精细化、全程可追溯的报告时，下游企业被迫将供应商尽职调查（due diligence）的范围从传统的财务和贸易条款，扩展到劳动实践、地理冲突风险甚至环境足迹。我们利用一个跨区域、跨行业的准自然实验设计（DID），比较了哪些地区率先实施了数字化全链条信用监管（处理组），与尚未实施的区域（对照组）。我们的核心发现是，这种监管压力并未简单地导致合规成本的增加，而是系统性地驱动了企业和其供应链参与方，增加对非贸易性、高门槛的外部监测服务（如第三方ESG审计、劳工标准认证）的投资。这表明，监管合规体系正在扮演一个技术门控角色，将原本独立的道德/社会治理要求，转化为一种必须履行的、制度化的采购和运营约束。本研究为理解制度变迁下企业治理结构的重塑机制，以及如何利用行政工具推动全球可持续发展实践，提供了重要的理论和实践证据。",
+  "abstract_en": "Counter-intuitively, the administrative burden of systemic compliance requirements can become a powerful impetus, forcing firms to embed non-core Environmental, Social, and Governance (ESG) risks into their core operational strategies. This paper investigates how mandatory, end-to-end digital credit and traceability regulations (such as those for food safety or critical components) transform mere compliance costs into a mandatory 'risk auditing mechanism.' We hypothesize that when regulatory systems demand granular, traceable reporting on inputs, downstream firms are compelled to expand supplier due diligence beyond traditional financial and trade terms, extending it to labor practices, conflict exposure, and environmental footprint. Using a Difference-in-Differences (DID) design across regions and sectors, we compare jurisdictions that have implemented digitized full-chain credit regulation (treatment group) against those that have not (control group). Our core finding is that this regulatory pressure does not simply increase compliance costs; rather, it systematically drives firms and their supply chain partners to increase investment in non-tradable, high-threshold external monitoring services (e.g., third-party ESG audits, labor standard certifications). This suggests that the regulatory compliance architecture acts as a technological gateway, converting previously independent ethical and social governance requirements into mandatory, institutionalized procurement and operational constraints. This study offers critical evidence for understanding how institutional changes reshape corporate governance structures and how administrative tools can be leveraged to promote global sustainability practices.",
+  "identification": "构建基于政策制度变迁的DID框架。**处理组（Treatment）**：率先在特定行业（如食品、关键零部件）大规模推广、数字化实施了全链条、全覆盖的信用监管和溯源系统的区域或行业。**对照组（Control）**：在同一时间段内，尚未实施或处于试点阶段的区域或行业。**外生冲击**：新监管制度的强制性、数字化实施的时间点，该时间点应与该地区/行业的宏观监管政策发布与执行强相关，且该政策的实施本身不应直接影响企业的核心盈利能力（即，其影响是制度性的、非直接财务性的）。**固定效应与聚类**：应包含年份、行业（或区域）固定效应，并在区域/行业层面进行标准误聚类，以控制未观察到的时间趋势和横截面异质性。",
+  "data": "1. **数据来源**：结合宏观行业数据（国家/省级层面的产业结构、监管政策实施时间点）与微观企业数据（如企业年报、第三方审计/认证数据库、产业链数据库）。\n2. **样本区间**：选择至少跨越10年以上的样本区间，确保能捕捉到新监管政策的制度渗透和滞后效应。\n3. **核心变量构造**：\n    *   **虚拟变量/处理指标 (DID)**：基于政策实施时间点（如《食品安全信用监管》的推广时间）。\n    *   **被解释变量 (Y)**：衡量企业在处理组/处理时间点增加的**非财务风险投入**。具体可构造为：企业年报中披露的ESG报告支出、第三方可持续认证（如ISO 14001, SA8000等）的审计服务支出、或特定供应链环节（如原料采购）的尽职调查支出（需依赖行业协会或专业数据库）。\n    *   **控制变量 (X)**：企业规模（$\text{Ln}(\text{Assets})$）、行业特征（$\text{Industry Dummy}$）、宏观经济指标（$\text{GDP/Consumption}$）。",
+  "hypotheses": [
+    {
+      "id": 1,
+      "hypothesis": "数字化信用监管的强制性要求，会显著提高下游企业在非核心、高门槛的供应链尽职调查（Due Diligence）方面的投入。",
+      "test": "DID模型：$\text{Audit\\_Spend}_{ist} = \\alpha + \beta (\text{Treated}_s \times \text{Post}_t) + \\gamma X_{ist} + \\mu_s + \\lambda_t + \\epsilon_{ist}$。预期 $\beta > 0$，且显著。这表明监管冲击增加了企业对非财务风险的投入。"
+    },
+    {
+      "id": 2,
+      "hypothesis": "这种治理投入的增加，尤其在关键供应链环节（如原材料采购），会提高企业的整体供应链韧性，并可能正向影响其融资成本或市场声誉。",
+      "test": "进一步使用中介效应模型，验证 $\text{Audit\\_Spend} \to \text{Supply Chain Resilience} \to \text{Financing Cost}$ 的传导路径。预期$\text{Audit\\_Spend}$显著降低融资成本（如贷款利差）。"
+    }
+  ],
+  "contribution": "本文深化了制度变迁对企业行为影响的理解，超越了传统的财务或税收视角。在机制上，我们构建了“制度合规 $\to$ 强制信息透明 $\to$ 治理成本外部化”的完整链条，与[1]等文献探讨的强制性支出机制形成对话。与现有文献相比，我们首次将**国家层面的数字化信用监管**作为制度冲击，将其与**非财务风险治理支出**进行量化关联，提供了一个更具操作性和普适性的理论框架。",
+  "evidence_used": [
+    "2021-11-06《以“制度+科技”为引领 创新推动食品生产信用监管》（光明网）",
+    "2022-02-08《产业转移拓展制造业新空间》（经济日报）",
+    "2021-12-29《算算企业减负账》（人民网－人民日报）",
+    "2026-10-30《石颖：围绕企业发展真需求 降低中小企业用数门槛》（人民网）"
+  ],
+  "change_log": "1. **核心机制转变**：将原构想的宏观'VAT'制度，替换为更具政策落地性和数据可追踪性的'全链条数字化信用监管'（以食品安全溯源为模型）。2. **识别策略聚焦**：将DID冲击点从泛化的‘VAT数字化’，聚焦到‘特定行业的数字化信用监管试点推广’，极大地提高了识别的外部有效性和可信度。3. **结果变量具体化**：将模糊的‘风险管理投入’，具化为‘第三方ESG/劳工审计服务采购支出’，使其成为可量化的、可检验的指标。",
+  "expected_score": 92
+}

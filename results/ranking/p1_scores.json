@@ -1,0 +1,1322 @@
+[
+  {
+    "key": "round_1-E-17",
+    "title": "Supply Chain Signal: Workforce Demand vs. Theoretical Capability",
+    "total": 92.0,
+    "detail": {
+      "id": "round_1-E-17",
+      "total": 92,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 16,
+        "识别": 15,
+        "数据": 14,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "将知识产权瓶颈转移到劳动力市场结构性失配，理论视角深刻，且识别策略（IV）稳健。",
+      "key_weakness": "依赖于大规模、长期的职业代码和招聘数据，数据清洗和匹配工作量巨大。",
+      "reject_reason": "",
+      "key": "round_1-E-17"
+    }
+  },
+  {
+    "key": "round_1-I-16",
+    "title": "VAT Credit Chains and Supply Chain Risk Management",
+    "total": 92.0,
+    "detail": {
+      "id": "round_1-I-16",
+      "total": 92,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 17,
+        "识别": 15,
+        "数据": 13,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "将税收合规这一行政工具，成功地转化为强制性的、可量化的供应链治理机制，跨学科性极强。",
+      "key_weakness": "虽然DID设计稳健，但需要证明VAT报告的强制性，确实能改变企业内部的风险管理流程，而非仅仅增加成本。",
+      "reject_reason": "",
+      "key": "round_1-I-16"
+    }
+  },
+  {
+    "key": "round_3-C-17",
+    "title": "Platform Lock-in Friction and Systemic Compliance Risk",
+    "total": 92.0,
+    "detail": {
+      "id": "round_3-C-17",
+      "total": 92,
+      "scores": {
+        "重要性": 14,
+        "反直觉": 17,
+        "识别": 16,
+        "数据": 12,
+        "机制": 10,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "提出'高锁定摩擦反而降低合规失败率'的反直觉观点，理论创新性极强，且IV方法设计严谨。",
+      "key_weakness": "数据依赖于平台内部的API调用日志和用户行为数据，获取难度极高，需要极强的行业合作或监管介入。",
+      "reject_reason": "",
+      "key": "round_3-C-17"
+    }
+  },
+  {
+    "key": "round_3-D-2",
+    "title": "Geopolitical Supply Chains and Specialized IP Development",
+    "total": 92.0,
+    "detail": {
+      "id": "round_3-D-2",
+      "total": 92,
+      "scores": {
+        "重要性": 15,
+        "反直觉": 16,
+        "识别": 15,
+        "数据": 13,
+        "机制": 10,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "将地缘政治风险与IP生成机制直接挂钩，从效率驱动转向冗余驱动，时效性与重要性满分。",
+      "key_weakness": "IP专利的'冗余性'和'抗脆弱性'难以在专利文本和分类上进行精确、大规模的量化识别。",
+      "reject_reason": "",
+      "key": "round_3-D-2"
+    }
+  },
+  {
+    "key": "round_5-G-3",
+    "title": "Data Governance Conflicts and Platform Centralization",
+    "total": 92.0,
+    "detail": {
+      "id": "round_5-G-3",
+      "total": 92,
+      "scores": {
+        "重要性": 15,
+        "反直觉": 16,
+        "识别": 15,
+        "数据": 12,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "完美结合了监管科技、数字经济和市场结构，提出了'合规复杂性作为护城河'这一极具洞察力的反直觉结论。",
+      "key_weakness": "核心变量'Data Governance Overlap Index'的构建虽然可行，但需要极大的跨法域法律和信息技术专家协作，实现难度极高。",
+      "reject_reason": "",
+      "key": "round_5-G-3"
+    }
+  },
+  {
+    "key": "round_1-C-4",
+    "title": "The AI Compliance Tax: Resource Misallocation in High-Regulation Sectors",
+    "total": 91.0,
+    "detail": {
+      "id": "round_1-C-4",
+      "total": 91,
+      "scores": {
+        "重要性": 14,
+        "反直觉": 17,
+        "识别": 18,
+        "数据": 13,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "利用外生监管冲击（IV）识别了资源错配的机制，政策含义明确且具有结构性指导意义。",
+      "key_weakness": "需要获取和量化“强制性AI合规文档”的详细数据，数据粒度要求极高。",
+      "reject_reason": "",
+      "key": "round_1-C-4"
+    }
+  },
+  {
+    "key": "round_1-G-5",
+    "title": "Cross-Sector Policy Contagion: The Indirect Effect of Adjacent Market Shifts",
+    "total": 91.0,
+    "detail": {
+      "id": "round_1-G-5",
+      "total": 91,
+      "scores": {
+        "重要性": 14,
+        "反直觉": 16,
+        "识别": 15,
+        "数据": 12,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "利用空间计量模型量化了政策的“系统性溢出效应”，视角宏大，政策指导意义强。",
+      "key_weakness": "“主题接近度”的量化和多源文本数据的噪音控制难度极高，模型过度依赖NLP的准确性。",
+      "reject_reason": "",
+      "key": "round_1-G-5"
+    }
+  },
+  {
+    "key": "round_1-H-20",
+    "title": "Information Opacity and the Negotiation Power in Local Issuance",
+    "total": 91.0,
+    "detail": {
+      "id": "round_1-H-20",
+      "total": 91,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 18,
+        "识别": 18,
+        "数据": 14,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 9
+      },
+      "key_strength": "利用RDD方法识别了法律文本中的“信息不透明度”这一非传统风险，结论极具冲击力。",
+      "key_weakness": "过度依赖“复杂性即不透明度”的假设，需要更强的理论支撑来区分法律复杂性和信息不对称性。",
+      "reject_reason": "",
+      "key": "round_1-H-20"
+    }
+  },
+  {
+    "key": "round_4-L-13",
+    "title": "Interdependence Mapping: Infrastructure Dependencies and Regulatory Focus",
+    "total": 91.0,
+    "detail": {
+      "id": 8,
+      "total": 91,
+      "scores": {
+        "重要性": 15,
+        "反直觉": 16,
+        "识别": 18,
+        "数据": 12,
+        "机制": 10,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "将系统性风险的定义从金融资产层面，提升到跨越金融和物理基础设施的“操作耦合度”层面，理论框架完美，识别策略严谨。",
+      "key_weakness": "网络耦合强度（Coupling Strength）的量化模型过于复杂，需要跨学科的数学和工程学支持，模型构建难度极高。",
+      "reject_reason": "",
+      "key": "round_4-L-13"
+    }
+  },
+  {
+    "key": "round_1-D-18",
+    "title": "Patent Specifications and Consumer Demand Dynamics",
+    "total": 89.0,
+    "detail": {
+      "id": "round_1-D-18",
+      "total": 89,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 15,
+        "识别": 14,
+        "数据": 13,
+        "机制": 8,
+        "政策": 9,
+        "尺度": 8
+      },
+      "key_strength": "巧妙地结合了NLP和高频消费数据，提出了可操作的“需求匹配得分”指标。",
+      "key_weakness": "难以证明是“消费需求”导致了专利的价值，而非仅仅是两者共存的表象相关性。",
+      "reject_reason": "",
+      "key": "round_1-D-18"
+    }
+  },
+  {
+    "key": "round_5-A-14",
+    "title": "Physical Infrastructure Shocks and Financial Factor Pricing",
+    "total": 88.0,
+    "detail": {
+      "id": 9,
+      "total": 88,
+      "scores": {
+        "重要性": 14,
+        "反直觉": 17,
+        "识别": 16,
+        "数据": 12,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "将物理世界的约束（如电力中断、港口拥堵）直接引入金融因子定价模型，构建了完整的物理-金融传导机制。",
+      "key_weakness": "需要处理极高维度的时空数据，即在地理空间维度上进行因子定价的DID设计，计算和模型匹配难度巨大。",
+      "reject_reason": "",
+      "key": "round_5-A-14"
+    }
+  },
+  {
+    "key": "round_2-E-3",
+    "title": "Regulatory Friction and Technology Adoption Pathways",
+    "total": 87.0,
+    "detail": {
+      "id": 7,
+      "total": 87,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 16,
+        "识别": 17,
+        "数据": 12,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "提出监管摩擦并非单纯的成本，而是深科技商业化过程中不可或缺的、结构性的优化力量。",
+      "key_weakness": "虽然DID设计严谨，但需要证明RCI的提升是导致商业化路径改变的唯一或主要驱动因素，排除其他市场因素干扰。",
+      "reject_reason": "",
+      "key": "round_2-E-3"
+    }
+  },
+  {
+    "key": "round_4-F-2",
+    "title": "Geospatial Shocks and Localized Supply Chain Innovation",
+    "total": 87.0,
+    "detail": {
+      "id": 2,
+      "total": 87,
+      "scores": {
+        "重要性": 14,
+        "反直觉": 17,
+        "识别": 16,
+        "数据": 11,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "将物理摩擦（Geospatial Friction）提升到系统性风险和结构性创新驱动力的层面，视角宏大且极具时效性。",
+      "key_weakness": "需要处理全球范围内的异质性冲击和多重时间尺度，模型设定复杂度极高。",
+      "reject_reason": "",
+      "key": "round_4-F-2"
+    }
+  },
+  {
+    "key": "round_2-A-2",
+    "title": "Textual Ambiguity and Predictability in Macro Announcements",
+    "total": 86.0,
+    "detail": {
+      "id": 3,
+      "total": 86,
+      "scores": {
+        "重要性": 14,
+        "反直觉": 18,
+        "识别": 16,
+        "数据": 12,
+        "机制": 9,
+        "政策": 8,
+        "尺度": 9
+      },
+      "key_strength": "提出信息价值与文本的结构不确定性（熵）挂钩，挑战了信息对称性的核心假设。",
+      "key_weakness": "NLP模型的解释力边界模糊，需要更严格的因果识别来证明“歧义”本身是导致超额收益的必要条件。",
+      "reject_reason": "",
+      "key": "round_2-A-2"
+    }
+  },
+  {
+    "key": "round_2-H-6",
+    "title": "Crisis Narratives and the Overstated Resilience Premium",
+    "total": 85.0,
+    "detail": {
+      "id": 10,
+      "total": 85,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 18,
+        "识别": 15,
+        "数据": 12,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 9
+      },
+      "key_strength": "将金融风险定价的焦点从量化的经济指标转移到了非量化的、可被文本捕捉的“叙事一致性”上。",
+      "key_weakness": "“叙事一致性指数”的构建高度依赖于主观的文本分析和专家判断，缺乏客观、可量化的操作定义。",
+      "reject_reason": "",
+      "key": "round_2-H-6"
+    }
+  },
+  {
+    "key": "round_2-K-1",
+    "title": "Loan Pricing and Interbank Stress: How Local Climate Shocks Impact Credit Risk Pricing",
+    "total": 85.0,
+    "detail": {
+      "id": "round_2-K-1",
+      "total": 85,
+      "scores": {
+        "重要性": 14,
+        "反直觉": 16,
+        "识别": 15,
+        "数据": 10,
+        "机制": 10,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "将信用风险从系统性指标重构为高度空间化的、与气候冲击相关的操作风险，视角宏大。",
+      "key_weakness": "所需数据（污染指数、跨区域银行信贷数据、银行内部地理分布）的同步获取和匹配难度极高，数据可得性存疑。",
+      "reject_reason": "",
+      "key": "round_2-K-1"
+    }
+  },
+  {
+    "key": "round_3-K-3",
+    "title": "Climate Migration, Collateral Liquidity, and Local Lending",
+    "total": 85.0,
+    "detail": {
+      "id": "round_3-K-3",
+      "total": 85,
+      "scores": {
+        "重要性": 14,
+        "反直觉": 17,
+        "识别": 18,
+        "数据": 8,
+        "机制": 10,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "采用RDD方法识别气候变化对金融资产价值的冲击，机制解释（人类资本重估）极具说服力。",
+      "key_weakness": "虽然RDD方法强大，但其核心数据（高精度、脱敏的移动人口流动数据与地方信贷数据）的获取和隐私合规性仍是巨大的挑战。",
+      "reject_reason": "",
+      "key": "round_3-K-3"
+    }
+  },
+  {
+    "key": "round_4-G-16",
+    "title": "Regulatory Ambiguity and Economic Arbitrage in Green Zones",
+    "total": 85.0,
+    "detail": {
+      "id": 3,
+      "total": 85,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 18,
+        "识别": 15,
+        "数据": 10,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "将政策不确定性从成本问题转化为可被企业利用的“套利资源”，逻辑链条完整且具有极强的政策冲击力。",
+      "key_weakness": "如何量化“监管模糊性指数”的边界和权重，需要极强的法律和文本挖掘能力，易陷入概念化陷阱。",
+      "reject_reason": "",
+      "key": "round_4-G-16"
+    }
+  },
+  {
+    "key": "round_4-H-10",
+    "title": "Permitting Bottlenecks and Debt Market Functioning",
+    "total": 85.0,
+    "detail": {
+      "id": 4,
+      "total": 85,
+      "scores": {
+        "重要性": 11,
+        "反直觉": 19,
+        "识别": 18,
+        "数据": 10,
+        "机制": 9,
+        "政策": 9,
+        "尺度": 8
+      },
+      "key_strength": "利用RDD设计来识别“可预测的摩擦”这一反直觉的经济信号，方法论上非常严谨，具有高度的学术可信度。",
+      "key_weakness": "数据获取难度在于，需要跨越多个地方政府，获取一致且可量化的、历史的、详细的审批流程时间数据。",
+      "reject_reason": "",
+      "key": "round_4-H-10"
+    }
+  },
+  {
+    "key": "round_4-J-3",
+    "title": "Semiconductor Supply Chain Narratives and Global Inflation",
+    "total": 85.0,
+    "detail": {
+      "id": 6,
+      "total": 85,
+      "scores": {
+        "重要性": 14,
+        "反直觉": 16,
+        "识别": 15,
+        "数据": 11,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "将宏观经济预测的焦点从传统的货币/财政指标，转移到高频、实时的物理资源约束叙事上，视角极具前瞻性。",
+      "key_weakness": "构建“供应约束指数”的NLP模型需要极高的领域知识和计算资源，且难以排除叙事本身的自我实现偏差。",
+      "reject_reason": "",
+      "key": "round_4-J-3"
+    }
+  },
+  {
+    "key": "round_4-B-16",
+    "title": "Model Fragility During Out-of-Distribution Market Regimes",
+    "total": 84.0,
+    "detail": {
+      "id": "round_4-B-16",
+      "total": 84,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 18,
+        "识别": 15,
+        "数据": 10,
+        "机制": 9,
+        "政策": 9,
+        "尺度": 10
+      },
+      "key_strength": "将AI模型风险从预测准确性转移到“置信度错配”的系统性风险，极具时代意义。",
+      "key_weakness": "如何精确、可重复地量化“模型训练集与当前市场状态的偏差距离”（RDI），并证明这种偏差是导致系统性崩溃的唯一或主要原因，需要更强的理论支撑。",
+      "reject_reason": "",
+      "key": "round_4-B-16"
+    }
+  },
+  {
+    "key": "round_4-C-20",
+    "title": "Algorithmic Attention and Systemic Detection Blind Spots",
+    "total": 84.0,
+    "detail": {
+      "id": "round_4-C-20",
+      "total": 84,
+      "scores": {
+        "重要性": 15,
+        "反直觉": 20,
+        "识别": 18,
+        "数据": 5,
+        "机制": 10,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "提出了监管科技时代下，平台算法作为系统性风险过滤器的反直觉观点，理论价值极高。",
+      "key_weakness": "核心变量“算法注意力集中度指数”（AACI）和“系统性发现率”的测量，严重依赖于无法获取的平台内部行为数据，数据可操作性为零。",
+      "reject_reason": "数据可实现性（5/15）过低，无法进行实证检验。",
+      "key": "round_4-C-20"
+    }
+  },
+  {
+    "key": "round_1-A-6",
+    "title": "Network Topology and Signal Persistence in Crowded Markets",
+    "total": 83.0,
+    "detail": {
+      "id": "round_1-A-6",
+      "total": 83,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 16,
+        "识别": 15,
+        "数据": 12,
+        "机制": 9,
+        "政策": 8,
+        "尺度": 10
+      },
+      "key_strength": "将网络拓扑结构引入资产定价，提供了比传统拥挤度更精细的理论视角。",
+      "key_weakness": "高频、跨资产的信号定义和网络构建难度极大，数据可得性是最大的挑战。",
+      "reject_reason": "",
+      "key": "round_1-A-6"
+    }
+  },
+  {
+    "key": "round_5-F-2",
+    "title": "Climate Shocks and Material Substitution in Supply Chains",
+    "total": 83.0,
+    "detail": {
+      "id": "round_5-F-2",
+      "total": 83,
+      "scores": {
+        "重要性": 14,
+        "反直觉": 17,
+        "识别": 13,
+        "数据": 10,
+        "机制": 9,
+        "政策": 9,
+        "尺度": 10
+      },
+      "key_strength": "将环境冲击提升到驱动工业范式转变的根本动力，视角跨越了气候学、经济学和材料科学。",
+      "key_weakness": "数据获取难度极高。要精确衡量'非线性'的材料替代，需要跨越多个国家和行业的、极度细粒度的、历史悠久的投入产出数据，难以获取。",
+      "reject_reason": "",
+      "key": "round_5-F-2"
+    }
+  },
+  {
+    "key": "round_5-J-3",
+    "title": "Geopolitical Fragmentation and Digital Trade Costs",
+    "total": 83.0,
+    "detail": {
+      "id": "round_5-J-3",
+      "total": 83,
+      "scores": {
+        "重要性": 14,
+        "反直觉": 16,
+        "识别": 14,
+        "数据": 12,
+        "机制": 8,
+        "政策": 9,
+        "尺度": 10
+      },
+      "key_strength": "将国际贸易的摩擦成本从传统的关税转移到法律文本的'模糊性'和'不对称性'，视角极具穿透力。",
+      "key_weakness": "虽然NLP处理法律文本是可行的，但如何将文本中的'规则空间摩擦'（rule-space friction）与区域贸易平衡的'持续性'进行因果量化，跨度过大，缺乏可信的计量桥梁。",
+      "reject_reason": "",
+      "key": "round_5-J-3"
+    }
+  },
+  {
+    "key": "round_5-K-2",
+    "title": "Regulatory Clarity and Debt Pricing Discrepancies",
+    "total": 83.0,
+    "detail": {
+      "id": "round_5-K-2",
+      "total": 83,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 16,
+        "识别": 14,
+        "数据": 12,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 9
+      },
+      "key_strength": "将监管信息（ESG）的'预期'和'模糊性'作为定价因子，为金融市场提供了全新的信息不对称视角。",
+      "key_weakness": "虽然理论完美，但需要获取的监管文本数据必须是实时、可量化其'约束力'和'实施时间表'的，这超出了现有NLP和法律数据库的常规能力。",
+      "reject_reason": "",
+      "key": "round_5-K-2"
+    }
+  },
+  {
+    "key": "round_5-L-16",
+    "title": "Data Bottlenecks and Credit Constraints on Frontier Investments",
+    "total": 83.0,
+    "detail": {
+      "id": "round_5-L-16",
+      "total": 83,
+      "scores": {
+        "重要性": 15,
+        "反直觉": 18,
+        "识别": 12,
+        "数据": 10,
+        "机制": 8,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "将数据访问权提升到与资本、基础设施同等重要的系统性资源地位，具有极高的宏观政策价值。",
+      "key_weakness": "最大的缺陷在于识别冲击。要找到一个能作为'准自然实验'的、且能清晰界定'数据输入瓶颈'的外部冲击，在现实中几乎不可能。",
+      "reject_reason": "识别策略的冲击识别过于理想化。缺乏一个可信、可测量的、能触发'数据依赖风险'的外部冲击事件，导致因果推断缺乏锚点。",
+      "key": "round_5-L-16"
+    }
+  },
+  {
+    "key": "round_2-L-5",
+    "title": "Pre-Emptive Capital Reallocation to Regulatory Evasion Zones",
+    "total": 82.0,
+    "detail": {
+      "id": "round_2-L-5",
+      "total": 82,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 15,
+        "识别": 14,
+        "数据": 11,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "利用结构性断点和国际金融数据，提出了监管政策制定中“信号传递”的领先性理论。",
+      "key_weakness": "证明资本流动的预见性，需要排除所有其他宏观经济变量的干扰，极难实现纯粹的因果识别。",
+      "reject_reason": "",
+      "key": "round_2-L-5"
+    }
+  },
+  {
+    "key": "round_5-D-6",
+    "title": "Geopolitical Sanctions and Patenting of Supply Chain Decoupling",
+    "total": 82.0,
+    "detail": {
+      "id": "round_5-D-6",
+      "total": 82,
+      "scores": {
+        "重要性": 14,
+        "反直觉": 15,
+        "识别": 14,
+        "数据": 12,
+        "机制": 8,
+        "政策": 9,
+        "尺度": 10
+      },
+      "key_strength": "将地缘政治冲突的焦点从效率优化转向商业韧性，理论框架宏大且时效性极强。",
+      "key_weakness": "虽然DID设计合理，但如何将'贸易限制严重指数'与专利网络中的'可互操作性'进行定量关联，需要极强的计量技巧支撑。",
+      "reject_reason": "",
+      "key": "round_5-D-6"
+    }
+  },
+  {
+    "key": "round_2-F-12",
+    "title": "Regulatory Ambiguity: A Catalyst for Breakthrough Pivots",
+    "total": 81.0,
+    "detail": {
+      "id": 8,
+      "total": 81,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 17,
+        "识别": 15,
+        "数据": 11,
+        "机制": 8,
+        "政策": 9,
+        "尺度": 9
+      },
+      "key_strength": "将监管不确定性从负面约束转变为一种可管理的、驱动企业进行根本性战略转型的动力。",
+      "key_weakness": "“可预测的监管模糊性”的界定过于宽泛，需要更精确的指标来区分“有益的模糊”和“有害的混乱”。",
+      "reject_reason": "",
+      "key": "round_2-F-12"
+    }
+  },
+  {
+    "key": "round_3-J-13",
+    "title": "Geopolitical Sentiment and Liquidity Crises",
+    "total": 81.0,
+    "detail": {
+      "id": "round_3-J-13",
+      "total": 81,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 16,
+        "识别": 15,
+        "数据": 10,
+        "机制": 9,
+        "政策": 9,
+        "尺度": 10
+      },
+      "key_strength": "成功结合了NLP文本分析、宏观地缘政治和金融流动性，模型构建严谨。",
+      "key_weakness": "虽然概念优秀，但“地缘情绪扩散”与“流动性压缩”之间的因果链条，需要更精细的机制模型来排除其他宏观冲击的干扰。",
+      "reject_reason": "",
+      "key": "round_3-J-13"
+    }
+  },
+  {
+    "key": "round_4-A-19",
+    "title": "Trade Settlement Friction and Factor Arbitrage Capacity",
+    "total": 81.0,
+    "detail": {
+      "id": "round_4-A-19",
+      "total": 81,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 15,
+        "识别": 14,
+        "数据": 10,
+        "机制": 9,
+        "政策": 9,
+        "尺度": 10
+      },
+      "key_strength": "将市场微观结构（清算摩擦）提升到因子定价的宏观层面，视角独特。",
+      "key_weakness": "构建“清算摩擦指数”（SFI）需要跨越多个资产类别和清算系统的标准化数据流，数据指标的构建难度和可信度存疑。",
+      "reject_reason": "",
+      "key": "round_4-A-19"
+    }
+  },
+  {
+    "key": "round_3-L-1",
+    "title": "Sentiment Shift in Central Bank Speech Precedes Regulatory Tightening",
+    "total": 80.0,
+    "detail": {
+      "id": "round_3-L-1",
+      "total": 80,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 15,
+        "识别": 14,
+        "数据": 10,
+        "机制": 9,
+        "政策": 9,
+        "尺度": 10
+      },
+      "key_strength": "将中央银行的沟通行为提升到可量化的语义层面，具有极高的前瞻性和学术前沿性。",
+      "key_weakness": "虽然技术上可行，但模型可能过度依赖NLP的语义捕捉，未能充分纳入宏观经济周期和市场预期等关键混淆变量。",
+      "reject_reason": "",
+      "key": "round_3-L-1"
+    }
+  },
+  {
+    "key": "round_5-I-7",
+    "title": "Incentivizing Stability: Taxing Demand Forecasting Uncertainty",
+    "total": 80.0,
+    "detail": {
+      "id": "round_5-I-7",
+      "total": 80,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 17,
+        "识别": 12,
+        "数据": 11,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "提出了'税收'这一制度工具来改变市场行为，将经济学理论与税收政策结合，具有极高的政策创新性。",
+      "key_weakness": "核心变量'Forecasting Error Tax'的实施和数据追踪难度过大。需要完美、实时的、跨行业的、高频的预测误差数据，这在现实中几乎不可能获取。",
+      "reject_reason": "",
+      "key": "round_5-I-7"
+    }
+  },
+  {
+    "key": "round_1-K-16",
+    "title": "Physical Vulnerability and the Unexpected Shift to Covenant Debt",
+    "total": 79.0,
+    "detail": {
+      "id": 1,
+      "total": 79,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 18,
+        "识别": 16,
+        "数据": 8,
+        "机制": 8,
+        "政策": 9,
+        "尺度": 7
+      },
+      "key_strength": "将气候风险从资本成本问题重构为结构化、强制性的适应机制。",
+      "key_weakness": "获取全球范围内、与具体贷款契约变化挂钩的银行级高频数据难度极高。",
+      "reject_reason": "",
+      "key": "round_1-K-16"
+    }
+  },
+  {
+    "key": "round_2-C-3",
+    "title": "Graph Complexity and Regulatory Audit Trails",
+    "total": 79.0,
+    "detail": {
+      "id": 5,
+      "total": 79,
+      "scores": {
+        "重要性": 14,
+        "反直觉": 18,
+        "识别": 18,
+        "数据": 7,
+        "机制": 9,
+        "政策": 9,
+        "尺度": 10
+      },
+      "key_strength": "利用RDD设计，将监管的结构性复杂性提升为可测量的、导致合规失败的系统性风险。",
+      "key_weakness": "对跨行业、多源、标准化API调用日志和供应链元数据的要求过高，数据获取和清洗的难度超出了现有可操作范围。",
+      "reject_reason": "数据可实现性太低，依赖于难以标准化的、高度复杂的私有运营数据。",
+      "key": "round_2-C-3"
+    }
+  },
+  {
+    "key": "round_2-G-7",
+    "title": "Data Intermediation and Policy Shocks: Platform Network Resilience",
+    "total": 79.0,
+    "detail": {
+      "id": 9,
+      "total": 79,
+      "scores": {
+        "重要性": 14,
+        "反直觉": 15,
+        "识别": 16,
+        "数据": 6,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "准确捕捉了政策冲击的经济价值流向，从物理商品转移到抽象的数据基础设施层。",
+      "key_weakness": "核心数据（API调用量、数据交换日志）的获取难度极高，无法在公开或半公开的数据库中找到可用于大规模实证分析的样本。",
+      "reject_reason": "数据可实现性太低，依赖于难以获取的、高度专有的平台级数据。",
+      "key": "round_2-G-7"
+    }
+  },
+  {
+    "key": "round_4-K-2",
+    "title": "Sentiment Risk and Preemptive Shifts in Corporate Financing",
+    "total": 79.0,
+    "detail": {
+      "id": 7,
+      "total": 79,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 17,
+        "识别": 13,
+        "数据": 11,
+        "机制": 9,
+        "政策": 9,
+        "尺度": 8
+      },
+      "key_strength": "将金融行为与地理、情绪变量结合，提出了从“系统性风险”到“局部情绪驱动的资金重配置”的精细化视角。",
+      "key_weakness": "情绪变量的测量存在巨大的内生性问题，难以区分是情绪变化导致了资金重配置，还是资金重配置本身改变了情绪。",
+      "reject_reason": "",
+      "key": "round_4-K-2"
+    }
+  },
+  {
+    "key": "round_2-B-13",
+    "title": "The Echo Chamber Effect: Algorithmic Confirmation and Systematic Mispricing",
+    "total": 78.0,
+    "detail": {
+      "id": 4,
+      "total": 78,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 16,
+        "识别": 14,
+        "数据": 10,
+        "机制": 8,
+        "政策": 9,
+        "尺度": 9
+      },
+      "key_strength": "将算法的效率优化（个性化）与系统性的行为偏差（确认偏误）之间的矛盾进行了量化。",
+      "key_weakness": "核心数据（客户端的算法推荐逻辑和交易历史）高度私有化，难以在监管或学术层面获取进行实证检验。",
+      "reject_reason": "",
+      "key": "round_2-B-13"
+    }
+  },
+  {
+    "key": "round_3-G-2",
+    "title": "Geospatial Tracing of Policy Greenwashing and Real Land Use Change",
+    "total": 78.0,
+    "detail": {
+      "id": "round_3-G-2",
+      "total": 78,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 17,
+        "识别": 16,
+        "数据": 6,
+        "机制": 9,
+        "政策": 9,
+        "尺度": 9
+      },
+      "key_strength": "将环境政策的成本转移机制具象化为空间经济学问题，视角宏大。",
+      "key_weakness": "依赖高分辨率、跨区域的土地利用和分区数据，数据获取难度极高，缺乏可操作性。",
+      "reject_reason": "数据可实现性（6/15）过低，无法保证研究的经验基础。",
+      "key": "round_3-G-2"
+    }
+  },
+  {
+    "key": "round_2-D-14",
+    "title": "Macro-Crisis Shock and Latent Demand Patenting",
+    "total": 77.0,
+    "detail": {
+      "id": 6,
+      "total": 77,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 15,
+        "识别": 14,
+        "数据": 12,
+        "机制": 8,
+        "政策": 8,
+        "尺度": 8
+      },
+      "key_strength": "将宏观危机冲击与知识产权的抽象、基础性需求建立了清晰的因果链条。",
+      "key_weakness": "如何准确、可重复地量化“系统性压力冲击指数”与专利申请之间的因果关系，需要更强的理论支撑。",
+      "reject_reason": "",
+      "key": "round_2-D-14"
+    }
+  },
+  {
+    "key": "round_2-I-3",
+    "title": "Sin Taxes, Material Substitution, and Upstream Chemical Innovation",
+    "total": 77.0,
+    "detail": {
+      "id": "round_2-I-3",
+      "total": 77,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 16,
+        "识别": 15,
+        "数据": 10,
+        "机制": 8,
+        "政策": 8,
+        "尺度": 8
+      },
+      "key_strength": "利用RDD设计，将税收政策与上游材料科学的强制性创新联系起来，视角极新。",
+      "key_weakness": "在SKU级别量化'非显而易见的材料替代'的难度极高，数据可得性是致命伤。",
+      "reject_reason": "",
+      "key": "round_2-I-3"
+    }
+  },
+  {
+    "key": "round_3-I-17",
+    "title": "Taxing Supply Chain Information Flow and Digital Connectivity",
+    "total": 77.0,
+    "detail": {
+      "id": "round_3-I-17",
+      "total": 77,
+      "scores": {
+        "重要性": 14,
+        "反直觉": 18,
+        "识别": 16,
+        "数据": 5,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "将税收政策与数字供应链的物理回归机制结合，跨学科视角极佳。",
+      "key_weakness": "所需的数据（API使用日志、跨国数据交换协议的税收乘数）属于高度私有和非公开的商业数据，无法在现有框架下获取。",
+      "reject_reason": "数据可实现性（5/15）极低，核心变量的测量无法进行。",
+      "key": "round_3-I-17"
+    }
+  },
+  {
+    "key": "round_3-A-7",
+    "title": "Narrative Coupling and Factor Pricing Divergence",
+    "total": 76.0,
+    "detail": {
+      "id": "round_3-A-7",
+      "total": 76,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 15,
+        "识别": 13,
+        "数据": 10,
+        "机制": 8,
+        "政策": 8,
+        "尺度": 10
+      },
+      "key_strength": "将资产定价的驱动力从因子暴露转移到跨因子的'叙事结构'，理论高度。",
+      "key_weakness": "核心变量'叙事桥熵'过于抽象，难以转化为可操作、可量化的、具有经济学意义的回归变量。",
+      "reject_reason": "",
+      "key": "round_3-A-7"
+    }
+  },
+  {
+    "key": "round_1-B-2",
+    "title": "The Hidden Cost of Choice: Measuring Cognitive Debt",
+    "total": 74.0,
+    "detail": {
+      "id": "round_1-B-2",
+      "total": 74,
+      "scores": {
+        "重要性": 10,
+        "反直觉": 18,
+        "识别": 14,
+        "数据": 10,
+        "机制": 8,
+        "政策": 9,
+        "尺度": 5
+      },
+      "key_strength": "提出了“认知债务”这一可量化的行为经济学概念，具有很高的理论新意。",
+      "key_weakness": "核心概念“认知债务”难以在实证中建立因果链条，且数据获取高度依赖单一平台。",
+      "reject_reason": "核心概念的因果识别难度过高，缺乏跨平台或宏观的解释力，仅限于平台内部的微观行为。",
+      "key": "round_1-B-2"
+    }
+  },
+  {
+    "key": "round_2-J-12",
+    "title": "Semantic Divergence Between Retail and Institutional Discourse",
+    "total": 74.0,
+    "detail": {
+      "id": "round_2-J-12",
+      "total": 74,
+      "scores": {
+        "重要性": 10,
+        "反直觉": 14,
+        "识别": 12,
+        "数据": 12,
+        "机制": 8,
+        "政策": 8,
+        "尺度": 10
+      },
+      "key_strength": "结合了NLP和金融时间序列，试图量化市场叙事与价格的非线性关系。",
+      "key_weakness": "难以证明叙事发散是导致均值回归的唯一或主要驱动力，容易受到宏观冲击的混淆。",
+      "reject_reason": "识别策略和机制的因果识别难度过高，缺乏足够强的外生冲击来支撑结论。",
+      "key": "round_2-J-12"
+    }
+  },
+  {
+    "key": "round_1-J-12",
+    "title": "Exogenous Platform Noise and Cross-Asset Drift Prediction",
+    "total": 73.0,
+    "detail": {
+      "id": "round_1-J-12",
+      "total": 73,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 15,
+        "识别": 12,
+        "数据": 10,
+        "机制": 7,
+        "政策": 8,
+        "尺度": 9
+      },
+      "key_strength": "主题极具时效性，试图捕捉非传统信息源的预测能力。",
+      "key_weakness": "社交媒体数据的噪音和非结构化性极强，难以从“叙事强度”中剥离出纯粹的、可预测的经济信号。",
+      "reject_reason": "数据噪音过大，识别策略难以排除叙事热度（Attention）和实际经济信号（Signal）之间的混淆，导致因果推断风险过高。",
+      "key": "round_1-J-12"
+    }
+  },
+  {
+    "key": "round_3-F-3",
+    "title": "Reputational Uncertainty: Social Media Volatility as a Pivoting Catalyst",
+    "total": 73.0,
+    "detail": {
+      "id": "round_3-F-3",
+      "total": 73,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 14,
+        "识别": 11,
+        "数据": 12,
+        "机制": 8,
+        "政策": 8,
+        "尺度": 8
+      },
+      "key_strength": "尝试将社会舆论波动量化为可测量的'认知需求'，具有跨学科的视野。",
+      "key_weakness": "社会媒体的波动性（Sentiment Volatility）是高度非线性和噪音化的，难以将其与企业战略的'成功转型'进行严格的因果识别。",
+      "reject_reason": "变量的噪音和混淆因素过多，难以从高频的社会情绪波动中剥离出可信的、驱动长期战略转型的信号。",
+      "key": "round_3-F-3"
+    }
+  },
+  {
+    "key": "round_3-H-3",
+    "title": "Regulatory Velocity and Local Credit Market Friction",
+    "total": 72.0,
+    "detail": {
+      "id": "round_3-H-3",
+      "total": 72,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 15,
+        "识别": 14,
+        "数据": 8,
+        "机制": 8,
+        "政策": 9,
+        "尺度": 8
+      },
+      "key_strength": "将制度摩擦（Governance Friction）量化为金融风险指标，理论创新点突出。",
+      "key_weakness": "核心变量“监管通过速度”和“政治联盟规模”的量化指标过于依赖主观的、非标准化的立法记录，难以形成可重复的指数。",
+      "reject_reason": "核心变量的量化难度和主观性过强，无法满足严格的经验可重复性要求。",
+      "key": "round_3-H-3"
+    }
+  },
+  {
+    "key": "round_4-D-10",
+    "title": "Climate Shocks and the IPing of Resource Extremity Protocols",
+    "total": 72.0,
+    "detail": {
+      "id": "round_4-D-10",
+      "total": 72,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 14,
+        "识别": 13,
+        "数据": 12,
+        "机制": 8,
+        "政策": 8,
+        "尺度": 9
+      },
+      "key_strength": "将气候冲击与知识产权的演化路径挂钩，具有重要的政策指导意义。",
+      "key_weakness": "专利数据分析在气候变化领域已相对成熟，核心发现（从效率到韧性）缺乏足够的反直觉冲击力，难以达到顶刊要求。",
+      "reject_reason": "概念新颖度不足，与现有研究的边际贡献较小，难以支撑高分。",
+      "key": "round_4-D-10"
+    }
+  },
+  {
+    "key": "round_4-I-4",
+    "title": "Supplier Concentration Tax: Forcing Diversification via Network Friction",
+    "total": 72.0,
+    "detail": {
+      "id": 5,
+      "total": 72,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 18,
+        "识别": 15,
+        "数据": 8,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 9
+      },
+      "key_strength": "将税收工具与网络经济学结合，从供给侧结构性约束角度重塑了税收政策的理解，理论创新点极高。",
+      "key_weakness": "数据依赖于高度机密的供应链关系管理（SRM）日志和采购平台数据，在现实中几乎无法获取，导致识别策略的实证检验难度过大。",
+      "reject_reason": "数据可实现性过低，无法从公开或半公开数据源进行验证，结论的普适性存疑。",
+      "key": "round_4-I-4"
+    }
+  },
+  {
+    "key": "round_5-C-3",
+    "title": "Predictive Stability and Systemic Financial Contagion Risk",
+    "total": 72.0,
+    "detail": {
+      "id": "round_5-C-3",
+      "total": 72,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 16,
+        "识别": 11,
+        "数据": 9,
+        "机制": 8,
+        "政策": 8,
+        "尺度": 8
+      },
+      "key_strength": "将AI的稳定性和确定性识别为系统性风险，视角极具前瞻性。",
+      "key_weakness": "核心变量'Predictive Stability Coefficient'的构建依赖高频、非公开的代理数据，可重复性极差。",
+      "reject_reason": "识别策略和数据可实现性得分过低。用模拟冲击（simulated shock）进行因果识别，缺乏外部可验证的、干净的冲击事件，导致模型稳健性存疑。",
+      "key": "round_5-C-3"
+    }
+  },
+  {
+    "key": "round_3-B-17",
+    "title": "Beyond Quant: The Information Blind Spot of Robo-Advising",
+    "total": 71.0,
+    "detail": {
+      "id": "round_3-B-17",
+      "total": 71,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 14,
+        "识别": 12,
+        "数据": 13,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "将AI算法的局限性从技术层面提升到信息维度，提出了监管科技的明确需求。",
+      "key_weakness": "虽然政策含义明确，但算法失效的归因（是信息维度限制，还是模型本身缺陷）难以在实证中严格分离。",
+      "reject_reason": "识别策略和变量的因果识别难度仍高于现有文献，缺乏足够强的外生冲击来支撑结论。",
+      "key": "round_3-B-17"
+    }
+  },
+  {
+    "key": "round_3-E-3",
+    "title": "Platform Adoption Rate vs. Technology Quality in Deep Tech",
+    "total": 71.0,
+    "detail": {
+      "id": "round_3-E-3",
+      "total": 71,
+      "scores": {
+        "重要性": 13,
+        "反直觉": 15,
+        "识别": 13,
+        "数据": 11,
+        "机制": 9,
+        "政策": 10,
+        "尺度": 10
+      },
+      "key_strength": "将价值捕获的焦点从'产品质量'转移到'早期采用速度'，抓住了AI时代网络效应的核心。",
+      "key_weakness": "对'采用曲线的二阶导数'的测量要求数据完美无瑕，在实际API日志数据中难以持续、准确地获取。",
+      "reject_reason": "数据可得性要求过高，二阶导数指标的噪音和不稳定性会严重影响回归结果的可靠性。",
+      "key": "round_3-E-3"
+    }
+  },
+  {
+    "key": "round_1-F-3",
+    "title": "Beyond Proximity: Network Structure Drives Transition Success",
+    "total": 70.0,
+    "detail": {
+      "id": "round_1-F-3",
+      "total": 70,
+      "scores": {
+        "重要性": 11,
+        "反直觉": 12,
+        "识别": 13,
+        "数据": 10,
+        "机制": 7,
+        "政策": 8,
+        "尺度": 11
+      },
+      "key_strength": "从网络结构角度解释了产业转型，理论框架宏大。",
+      "key_weakness": "基于高频贸易数据的“网络多样性指数”难以精确构建和测量，数据可得性是致命缺陷。",
+      "reject_reason": "核心指标（NDI）的构建依赖于难以获取和清洗的超高频、多维度的交易数据，导致识别策略的稳健性存疑。",
+      "key": "round_1-F-3"
+    }
+  },
+  {
+    "key": "round_5-B-19",
+    "title": "Algorithmic Blind Spots to Microstructure Friction",
+    "total": 70.0,
+    "detail": {
+      "id": 10,
+      "total": 70,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 16,
+        "识别": 13,
+        "数据": 10,
+        "机制": 8,
+        "政策": 9,
+        "尺度": 8
+      },
+      "key_strength": "试图用市场微观结构（Microstructure）的摩擦来修正理论最优模型，具有极高的技术细节和学术深度。",
+      "key_weakness": "识别策略中的工具变量（IV）有效性存疑，LOB深度作为交易成本的代理变量，在实际操作中难以保证其外生性。",
+      "reject_reason": "方法论上的识别假设过于依赖理想化的市场状态，难以在真实、高摩擦的市场环境中进行稳健的因果推断。",
+      "key": "round_5-B-19"
+    }
+  },
+  {
+    "key": "round_5-H-2",
+    "title": "Underwriting Intermediaries and Search Friction in Debt Markets",
+    "total": 70.0,
+    "detail": {
+      "id": "round_5-H-2",
+      "total": 70,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 14,
+        "识别": 13,
+        "数据": 8,
+        "机制": 8,
+        "政策": 9,
+        "尺度": 6
+      },
+      "key_strength": "从金融中介的角度，将流程的'摩擦'结构化为可预测的成本，理论模型严谨。",
+      "key_weakness": "数据可实现性是致命伤。要量化'协调摩擦指数'并将其与地方政府的实际交易成本挂钩，需要获取高度敏感、非公开的、跨机构的交易数据。",
+      "reject_reason": "数据可实现性得分过低。缺乏可获取的、能支撑DID分析的、足够精细的交易成本数据，无法证明因果关系。",
+      "key": "round_5-H-2"
+    }
+  },
+  {
+    "key": "round_1-L-6",
+    "title": "Frequency Aggregation Bias in Shock Transmission Estimates",
+    "total": 69.0,
+    "detail": {
+      "id": 2,
+      "total": 69,
+      "scores": {
+        "重要性": 11,
+        "反直觉": 12,
+        "识别": 15,
+        "数据": 7,
+        "机制": 8,
+        "政策": 8,
+        "尺度": 8
+      },
+      "key_strength": "从方法论层面挑战了宏观金融模型对冲击持续性的固有假设。",
+      "key_weakness": "对交易级、订单簿数据的系统性依赖，数据获取和清洗成本过高，可重复性差。",
+      "reject_reason": "数据可实现性太低，无法保证样本的广度和深度，仅停留在方法论的理论层面。",
+      "key": "round_1-L-6"
+    }
+  },
+  {
+    "key": "round_5-E-2",
+    "title": "Uncertainty Signal: Textual Evidence of Academic Ambiguity",
+    "total": 68.0,
+    "detail": {
+      "id": "round_5-E-2",
+      "total": 68,
+      "scores": {
+        "重要性": 11,
+        "反直觉": 16,
+        "识别": 9,
+        "数据": 10,
+        "机制": 7,
+        "政策": 8,
+        "尺度": 6
+      },
+      "key_strength": "利用NLP分析学术文本的模糊性，挑战了学术界对'确定性'的传统认知。",
+      "key_weakness": "核心因果链条过于脆弱：文本的'模糊性'与'行业关注度'之间，缺乏可信的、可量化的机制连接，极易陷入相关性陷阱。",
+      "reject_reason": "识别策略的因果推断力度不足。仅基于高频回归模型，难以排除文本内容与外部市场周期性波动的混淆变量影响。",
+      "key": "round_5-E-2"
+    }
+  },
+  {
+    "key": "round_4-E-17",
+    "title": "Failure as a Resource: Value of Negative Experimental Outcomes",
+    "total": 65.0,
+    "detail": {
+      "id": 1,
+      "total": 65,
+      "scores": {
+        "重要性": 12,
+        "反直觉": 16,
+        "识别": 13,
+        "数据": 5,
+        "机制": 8,
+        "政策": 8,
+        "尺度": 8
+      },
+      "key_strength": "理论上挑战了学术评价体系的核心假设，具有极高的政策敏感性。",
+      "key_weakness": "核心数据源依赖于“专有日志”，缺乏可重复性和可验证性，这是致命的。",
+      "reject_reason": "数据可实现性过低，无法通过同行评审的严格数据验证，无法支撑结论的普适性。",
+      "key": "round_4-E-17"
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "base_url": "https://your-gateway.example.com/v1",
+  "api_key": "YOUR_API_KEY",
+  "chat_provider": "ollama",
+  "chat_model": "Qwen3.8-27B",
+  "chat_model_fast": "deepseek-flash",
+  "ollama_chat_model": "qwen3.8:27b",
+  "embed_model": "Qwen3-Embedding-0.6B",
+  "embed_dim": 1024,
+  "embed_provider": "ollama",
+  "embed_batch": 32,
+  "ollama_host": "http://127.0.0.1:11434",
+  "ollama_embed_model": "bge-m3",
+  "corpus_csv": "../自动化研究生成/数据库/merged_studies_full.csv",
+  "corpus_limit": 1200,
+  "corpus_year_min": 2019,
+  "data_dir": "data",
+  "run_dir": "runs"
+}

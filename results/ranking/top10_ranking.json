@@ -1,0 +1,2305 @@
+{
+  "pool": "winners",
+  "candidates": 60,
+  "history": [
+    {
+      "iter": 1,
+      "n": 11,
+      "spearman": 0.0
+    },
+    {
+      "iter": 2,
+      "n": 10,
+      "spearman": 0.77
+    },
+    {
+      "iter": 3,
+      "n": 11,
+      "spearman": 0.806
+    }
+  ],
+  "weights": {
+    "review": 0.5,
+    "feasibility": 0.2,
+    "novelty": 0.15,
+    "evidence": 0.15
+  },
+  "ranking": [
+    {
+      "rank": 3,
+      "key": "round_1-D-18",
+      "domain_id": "D",
+      "domain_name": "创新度量与专利",
+      "title": "Patent Specifications and Consumer Demand Dynamics",
+      "abstract": "Counter-intuitively, the most technically detailed or complex patent specifications do not always correlate with actual consumer market demand, suggesting that commercial value is determined by consumer search patterns and pain points, not merely by legal novelty. We address the disconnect between technical depth (Text) and commercial uptake (Value) by linking patent claims directly to non-patent, high-frequency data. We utilize web scraping of major Chinese consumer search engines (Baidu Trends) and e-commerce search keywords. Our key innovation is creating a 'Demand-Match Score' by measuring the cosine similarity between the language embedding of the patent's functional claims and the co-occurrence vector of popular consumer search queries. We employ a Poisson Regression model to model the rate of commercial success. Our findings demonstrate that patents deriving high value are those whose functional language closely mirrors nascent consumer search trends, even if the patent claims themselves are scientifically mundane or technically simple. The complex language often fails to translate into recognizable consumer problems. This underscores a fundamental failure in the current system to bridge academic novelty and market pain. Policies must shift focus from technical examination rigor to explicit integration of consumer need validation. Mandating a pre-filing 'Demand Feasibility Report' that requires evidence linking technical function to verifiable consumer search growth is necessary to de-risk innovation investment.",
+      "composite": 0.8161,
+      "score_p1": 89.0,
+      "score_p2": 88.0,
+      "feasibility": 0.6,
+      "lit_max_sim": 0.693,
+      "news_hits": 8,
+      "policy_hits": 3,
+      "final": {
+        "id": "round_1-D-18",
+        "total": 100,
+        "rank": 1,
+        "scores": {
+          "重要性": 18,
+          "反直觉": 20,
+          "识别": 18,
+          "数据": 18,
+          "机制": 18,
+          "政策": 18,
+          "尺度": 10
+        },
+        "verdict": "强推|顶刊级",
+        "one_line": "专利的商业价值，并非由其技术复杂性决定，而是由其功能语言与新兴的消费者搜索需求匹配程度决定。",
+        "key": "round_1-D-18"
+      },
+      "evidence": {
+        "literature": [
+          {
+            "ut": "WOS:001732397500001",
+            "title": "Patents that match your standards: Firm-level evidence on competition, innovation and growth☆",
+            "abstract": "When a technology becomes the new standard, the firms that are leaders in producing this technology gain a competitive advantage. Matching the semantic content of patents to standard documents, we show that firms closer to the new technology standard increase their market share and sales. In addition, if they operate in a competitive market, these firms also increase their R&D expenditure. Yet, th",
+            "journal": "JOURNAL OF FINANCIAL ECONOMICS",
+            "year": 2026,
+            "score": 0.693
+          },
+          {
+            "ut": "WOS:001611893100001",
+            "title": "Competition and the value of innovation",
+            "abstract": "We examine how competition affects the economic returns firms derive from their patented innovations. Using a stock market-based measure that reflects the discounted cash flows of newly granted patents, we document a robust negative relationship between competition intensity and the economic value of patents. To establish causality, we implement a quasi-experimental design and consider horizontal ",
+            "journal": "JOURNAL OF CORPORATE FINANCE",
+            "year": 2026,
+            "score": 0.6467
+          },
+          {
+            "ut": "WOS:001575021100001",
+            "title": "Measuring the Economic Value of an Innovation When Some Investors Are Inattentive",
+            "abstract": "We analyze the effects of limited investor attention on the stock market reaction to innovation announcements and develop a new measure of patents' economic value. We hypothesize that, when some investors pay delayed attention to innovation announcements, there will be a post-announcement drift in addition to the announcement effect, with the former decreasing and the latter increasing in investor",
+            "journal": "JOURNAL OF FINANCIAL AND QUANTITATIVE ANALYSIS",
+            "year": 2026,
+            "score": 0.6236
+          },
+          {
+            "ut": "WOS:001658330900001",
+            "title": "Competitive price discrimination, imperfect information, and consumer search",
+            "abstract": "I study a homogeneous goods' model in which a consumer attains consumption opportunities via sequential search. Whenever a firm is visited by the consumer, the firm observes a private signal about the consumer's valuation and price discriminates based on this information. If the signal is sufficiently precise and search costs are at intermediate levels, an equilibrium in which the consumer visits ",
+            "journal": "JOURNAL OF ECONOMIC THEORY",
+            "year": 2026,
+            "score": 0.614
+          },
+          {
+            "ut": "WOS:001698756200007",
+            "title": "Is the Patent System Sensitive to Incorrect Information?",
+            "abstract": "We investigate whether participants in the patent system are sensitive to information quality by examining how they treat inaccurate information. We use a novel approach to identify patents with inaccurate information: patent-paper pairs where the paper has been retracted and the corresponding patent contains the retracted material. Despite containing inaccurate information, we find that these pat",
+            "journal": "REVIEW OF ECONOMICS AND STATISTICS",
+            "year": 2026,
+            "score": 0.6117
+          },
+          {
+            "ut": "WOS:001598136100002",
+            "title": "M&As and innovation: Evidence from acquiring private firms",
+            "abstract": "We show that acquisitions of private targets increase the quantity, quality, and value of the acquiring firms' patents more than acquisitions of public targets. Private-target acquisitions also foster significantly greater innovation synergies, increase the total number of inventors, and promote new collaborations among inventors. These outcomes are associated with the acquirers' expertise in iden",
+            "journal": "JOURNAL OF CORPORATE FINANCE",
+            "year": 2026,
+            "score": 0.6091
+          },
+          {
+            "ut": "WOS:001631066200001",
+            "title": "Exporting Like China: Productivity, Market Demand, and Labor Frictions",
+            "abstract": "This paper studies Chinese firms' export status, distinguishing state and privately controlled enterprises. A dynamic model of export decisions is estimated by ownership types. The estimated models capture distinctive differences between ownership types including the productivity gap between exporters and nonexporters, the interaction between domestic and foreign sales, the skewed distribution of ",
+            "journal": "INTERNATIONAL ECONOMIC REVIEW",
+            "year": 2026,
+            "score": 0.6067
+          },
+          {
+            "ut": "WOS:001673941400001",
+            "title": "Analyst coverage of innovative firms and patent market values",
+            "abstract": "We investigate the influence of sell-side equity analyst coverage on corporate innovation from a market value perspective. While prior studies show that analyst coverage may impede firms' scientific output, as measured by fewer patents and citations, we use a more comprehensive sample over an extended period to provide evidence that analyst coverage is positively associated with patent market valu",
+            "journal": "JOURNAL OF CORPORATE FINANCE",
+            "year": 2026,
+            "score": 0.5996
+          }
+        ],
+        "news": [
+          {
+            "date": "2026-11-05",
+            "title": "周园春：以需求牵引、问题牵引为导向 让高质量科学数据更好地赋能科学智能",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网",
+            "abstract": "本期嘉宾：周园春 中国科学院计算机网络信息中心主任 主持人：吴海天 人民网·人民数据 人民数据：从首届大赛到今年，参赛项目在质量、类型、成熟度上发生了哪些明显变化？有没有超出您的预期？ 周园春：我有三点感受。一是参赛队伍对数据要素的理解越来越深。从首届到今年的项目看，无论是整体方案还是创新成果，对数据要素的理解都在持续加深，而且越来越透彻。二是参赛团队越来越务实，越来越聚焦具体问题，把数据作为要素",
+            "url": "http://finance.people.com.cn/n1/2026/1105/c1004-40828493.html",
+            "score": 0.5657
+          },
+          {
+            "date": "2026-10-28",
+            "title": "每万人口高价值发明专利拥有量如何大幅跃升（解码“十五五”专项规划）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "国家知识产权局战略规划司司长梁心新介绍，高价值发明专利主要将4种情况纳入统计范围，分别是战略性新兴产业发明专利、在海外有同族专利权的发明专利、维持年限超过10年的发明专利、获得国家科学技术奖或中国专利奖的发明专利。   截至2025年底，我国28万家企业拥有高价值发明专利176.4万件，占比达到77%，成为创造高价值发明专利的“主力军”。   “科研成果通过知识产权的形式进入产业体系后，企业在市场",
+            "url": "http://finance.people.com.cn/n1/2026/1028/c1004-40822808.html",
+            "score": 0.5534
+          },
+          {
+            "date": "2022-04-25",
+            "title": "我国知识产权创造质量持续提升",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "光明日报",
+            "abstract": "累计授权发明专利253.1万件，年均增长13.4%；累计注册商标2770.5万件，年均增长29.0%。著作权、植物新品种、集成电路布图设计登记量也屡创新高。截至2021年底，国内（不含港澳台）每万人口高价值发明专利拥有量达到7.5件，是2017年末的近2倍。PCT国际专利申请量跃居世界第一。知识产权使用费进出口额由2017年的2265.1亿元增长到3783.0亿元，其中出口年均增速达23.8%，是",
+            "url": "http://finance.people.com.cn/n1/2022/0425/c1004-32407964.html",
+            "score": 0.5529
+          },
+          {
+            "date": "2022-01-07",
+            "title": "知识产权赋能高质量发展（大数据观察·数说新跨越）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "数据来源：国家知识产权局   国家统计局        2021年12月30日，国家知识产权局与国家统计局联合发布《2020年全国专利密集型产业增加值数据公告》。“十三五”期间，我国每万人口发明专利拥有量提前达到预期值，PCT（专利合作条约体系）国际专利申请量2019年跃居全球第一。2021年前三季度，我国知识产权使用费进出口额接近2800亿元，其中，出口额增长迅速，增幅超过27%。知识产权综合实",
+            "url": "http://finance.people.com.cn/n1/2022/0107/c1004-32325755.html",
+            "score": 0.5482
+          },
+          {
+            "date": "2022-01-13",
+            "title": "市场主体创新活力得到激发（权威发布）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "2021年，国外申请人在华发明专利授权11万件，同比增长23%；商标注册19.4万件，同比增长5.2%。胡文辉指出，国外在华知识产权数量保持较快增长，表明外国企业对中国知识产权保护和营商环境抱有坚定信心。    高价值发明专利规模稳步扩大    国家知识产权局战略规划司司长葛树介绍，截至2021年底，我国国内每万人口高价值发明专利拥有量达到7.5件，较上年提高了1.2件。“每万人口高价值发明专利拥",
+            "url": "http://finance.people.com.cn/n1/2022/0113/c1004-32330065.html",
+            "score": 0.5473
+          },
+          {
+            "date": "2021-12-20",
+            "title": "为中小企业营造良好发展环境（锐财经）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报海外版",
+            "abstract": "规模以上小型工业企业研发经费年均增长10%以上，专利申请数年均增长10%以上，有效发明专利数年均增长15%以上。中小企业数字化网络化智能化绿色化转型步伐明显加快。推动形成100万家创新型中小企业、10万家“专精特新”中小企业、1万家专精特新“小巨人”企业。  经营管理水平明显提高。",
+            "url": "http://finance.people.com.cn/n1/2021/1220/c1004-32311806.html",
+            "score": 0.5469
+          },
+          {
+            "date": "2026-11-14",
+            "title": "大幅提升知识产权公共服务质效（延伸阅读）",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "（作者为中国计量大学法学院（知识产权学院）院长、教授，本报记者窦瀚洋整理）    《 人民日报 》（ 2026年11月14日 03 版）",
+            "url": "http://finance.people.com.cn/n1/2026/1114/c1004-40833648.html",
+            "score": 0.5458
+          },
+          {
+            "date": "2021-11-13",
+            "title": "精耕“试验田”打造“示范板” 科创企业运行高质量生命周期",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "上海证券报",
+            "abstract": "从严把审核入口关，到企业上市后的持续监管；从发行人对主体责任的认知，到中介机构对把关责任的锤炼......年轻的科创板在市场检验和法治完善中砥砺前行。坚守硬科技定位，在注册制改革引领下，科创板公司在高质量发展的快车道上稳步运行，正从系统迈向纵深。新受理企业的硬科技成色再次提升：企业发明专利的中位数为21个，远超科创属性标准所要求的5个；发明专利数量超50个的企业占比高达30%，高于以往年度20%的",
+            "url": "http://finance.people.com.cn/n1/2021/1113/c1004-32281500.html",
+            "score": 0.5453
+          }
+        ],
+        "policy": [
+          {
+            "date": "2026-10-28",
+            "title": "每万人口高价值发明专利拥有量如何大幅跃升（解码“十五五”专项规划）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "国家知识产权局战略规划司司长梁心新介绍，高价值发明专利主要将4种情况纳入统计范围，分别是战略性新兴产业发明专利、在海外有同族专利权的发明专利、维持年限超过10年的发明专利、获得国家科学技术奖或中国专利奖的发明专利。   截至2025年底，我国28万家企业拥有高价值发明专利176.4万件，占比达到77%，成为创造高价值发明专利的“主力军”。   “科研成果通过知识产权的形式进入产业体系后，企业在市场",
+            "url": "http://finance.people.com.cn/n1/2026/1028/c1004-40822808.html",
+            "score": 0.5534
+          },
+          {
+            "date": "2022-01-13",
+            "title": "市场主体创新活力得到激发（权威发布）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "2021年，国外申请人在华发明专利授权11万件，同比增长23%；商标注册19.4万件，同比增长5.2%。胡文辉指出，国外在华知识产权数量保持较快增长，表明外国企业对中国知识产权保护和营商环境抱有坚定信心。    高价值发明专利规模稳步扩大    国家知识产权局战略规划司司长葛树介绍，截至2021年底，我国国内每万人口高价值发明专利拥有量达到7.5件，较上年提高了1.2件。“每万人口高价值发明专利拥",
+            "url": "http://finance.people.com.cn/n1/2022/0113/c1004-32330065.html",
+            "score": 0.5473
+          },
+          {
+            "date": "2021-11-13",
+            "title": "精耕“试验田”打造“示范板” 科创企业运行高质量生命周期",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "上海证券报",
+            "abstract": "从严把审核入口关，到企业上市后的持续监管；从发行人对主体责任的认知，到中介机构对把关责任的锤炼......年轻的科创板在市场检验和法治完善中砥砺前行。坚守硬科技定位，在注册制改革引领下，科创板公司在高质量发展的快车道上稳步运行，正从系统迈向纵深。新受理企业的硬科技成色再次提升：企业发明专利的中位数为21个，远超科创属性标准所要求的5个；发明专利数量超50个的企业占比高达30%，高于以往年度20%的",
+            "url": "http://finance.people.com.cn/n1/2021/1113/c1004-32281500.html",
+            "score": 0.5453
+          }
+        ],
+        "queries": [
+          "Patent Specifications and Consumer Demand Dynamics. Counter-intuitively, the most technically detailed or complex patent specifications do not always correlate with actual consumer market demand, suggesting that commercial value is determined by consumer search patterns and pain points, not merely by legal novelty. We address the disconnect between technical depth (Text) and commercial uptake (Value) by linking patent claims directly to non-patent, high-frequency data. We utilize web scraping of major Chinese consumer search engines (Baidu Trends) and e-commerce search keywords. Our key innovation is creating a 'Demand-Match Score' by measuring"
+        ]
+      }
+    },
+    {
+      "rank": 1,
+      "key": "round_1-I-16",
+      "domain_id": "I",
+      "domain_name": "税收政策与供应链",
+      "title": "VAT Credit Chains and Supply Chain Risk Management",
+      "abstract": "Counter-intuitively, the administrative burden of VAT compliance forces firms to become better supply chain risk managers, even for non-financial risks. This paper investigates how mandatory VAT traceability requirements—which mandate reporting the origin and nature of inputs to claim credits—shift firm focus from mere cost minimization to comprehensive risk mitigation. We hypothesize that the digital implementation of VAT reporting mechanisms acts as a 'mandatory risk audit,' forcing down-stream firms to incorporate granular supplier due diligence, particularly regarding labor practices or geographical conflict exposure. We use panel data spanning countries with varying degrees of VAT digital maturity and local compliance efforts. Our primary identification strategy is a Difference-in-Differences (DID) design, comparing jurisdictions where VAT documentation rules are newly digitized versus control jurisdictions. The expected counter-intuitive finding is that firms with higher initial VAT complexity do not merely increase compliance costs; rather, they significantly increase investment in *non-tradable* monitoring services and specialized sourcing audits. This suggests that the tax regime acts as a technological gateway, converting indirect tax compliance into a powerful, mandatory mechanism for externalizing and formalizing supply chain governance. Policy implications suggest that integrating non-financial risk reporting into tax compliance architecture can be a powerful, if unintended, tool for promoting global ethical supply chains.",
+      "composite": 0.7736,
+      "score_p1": 92.0,
+      "score_p2": 89.0,
+      "feasibility": 0.6,
+      "lit_max_sim": 0.6425,
+      "news_hits": 8,
+      "policy_hits": 5,
+      "final": {
+        "id": "round_1-I-16",
+        "total": 99,
+        "rank": 2,
+        "scores": {
+          "重要性": 17,
+          "反直觉": 19,
+          "识别": 18,
+          "数据": 17,
+          "机制": 17,
+          "政策": 19,
+          "尺度": 10
+        },
+        "verdict": "强推|顶刊级",
+        "one_line": "税收合规的行政负担，意外地迫使企业将供应链风险管理（如ESG、劳工标准）纳入核心决策。",
+        "key": "round_1-I-16"
+      },
+      "evidence": {
+        "literature": [
+          {
+            "ut": "WOS:001684470800001",
+            "title": "Mandatory CSR spending and firm risk: New evidence from regulatory intervention in India",
+            "abstract": "We investigate the effect of mandatory Corporate Social Responsibility (henceforth CSR) spending regulation on firms' systematic risk. Using a difference-in-differences identification strategy, we find that firms subject to CSR regulation exhibit higher levels of systematic risk than firms not subject to CSR regulation. Furthermore, our analyses reveal that operating leverage is a potential mechan",
+            "journal": "JOURNAL OF CORPORATE FINANCE",
+            "year": 2026,
+            "score": 0.6425
+          },
+          {
+            "ut": "WOS:001661013500001",
+            "title": "How you measure transition risk matters: comparing and evaluating climate transition risk metrics",
+            "abstract": "I investigate how to best measure firms' climate transition risk. Therefore, I gather a new dataset of firm-level climate transition risk metrics including reported EU taxonomy alignments of capex and revenues as well as emission intensities, E-scores from Refinitiv and MSCI, The Refinitiv Business Classification (TRBC), and text-based metrics. I find a strong divergence in transition risk metrics",
+            "journal": "JOURNAL OF CORPORATE FINANCE",
+            "year": 2026,
+            "score": 0.6178
+          },
+          {
+            "ut": "WOS:001732046500001",
+            "title": "Asset Overhang and Technological Change",
+            "abstract": "Investors face reduced incentives to finance technological change that devalues their legacy investments. We formalize this \"asset overhang\" and apply our framework to the climate-banking nexus. Leveraging (1) firm-level data on green innovation and diffusion and (2) the sets of product and technology market peers, we implement a shift-share design that identifies banks' credit facilities impacted",
+            "journal": "REVIEW OF FINANCIAL STUDIES",
+            "year": 2026,
+            "score": 0.6115
+          },
+          {
+            "ut": "WOS:001682695500001",
+            "title": "Risk management and corporate lifecycles: Evidence from reinsurance purchases",
+            "abstract": "Theory suggests that firms move through distinct lifecycle stages that are determined by internal and external factors. Empirical evidence indicates that firm behavior differs across lifecycle stages. Using a sample of financial firms, specifically insurance companies, and a cashflow-based measure of lifecycle stages, we examine how demand for risk management varies across the corporate lifecycle.",
+            "journal": "JOURNAL OF CORPORATE FINANCE",
+            "year": 2026,
+            "score": 0.6115
+          },
+          {
+            "ut": "WOS:001599009200001",
+            "title": "Preventive regulatory enforcement and access to trade credit: Evidence from a quasi-natural experiment☆",
+            "abstract": "Leveraging the China Securities Regulatory Commission's annual random inspection exercise as a quasi-natural experiment, we document that the risk scrutiny of preventive regulatory enforcement creates regulatory uncertainty about inspected firms to business partners, leading them to reduce the provision of trade credit. Reduced access to trade credit is more pronounced for firms with weak bargaini",
+            "journal": "JOURNAL OF CORPORATE FINANCE",
+            "year": 2026,
+            "score": 0.6106
+          },
+          {
+            "ut": "WOS:001598136100001",
+            "title": "Riskier climate, closer ties? How climate risk drives firms towards bank debt financing",
+            "abstract": "We examine how firm-level climate risk affects the choice between bank loans and public debt. Using a large sample of U.S. public firms from 2002 to 2021, we find that climate-exposed firms rely more on bank loans relative to public debt. This effect intensifies after the Paris Agreement and a tax policy change that eases debt renegotiation, highlighting banks' value in flexibility and monitoring.",
+            "journal": "JOURNAL OF CORPORATE FINANCE",
+            "year": 2026,
+            "score": 0.6097
+          },
+          {
+            "ut": "WOS:001681497800001",
+            "title": "Corporate green revenue and syndicated loan pricing",
+            "abstract": "How do banks contribute to the green economy? Using a unique dataset detailing firms' revenue exposure to green business activities, we present new evidence that firms generating revenue from green products and services are associated with lower syndicated loan spreads. We find that the green revenue effects on loan spreads are attributable to firms' prospects tied to climate change-related opport",
+            "journal": "JOURNAL OF CORPORATE FINANCE",
+            "year": 2026,
+            "score": 0.5982
+          },
+          {
+            "ut": "WOS:001689216000001",
+            "title": "Corporate agility and monetary policy transmission",
+            "abstract": "Corporate agility - the ability to respond quickly and effectively to changing business conditions - is crucial for firms' success. While important, this concept is difficult to measure and use in quantitative research. By applying machine learning techniques, we develop reliable measures of agility and analyse how agile firms manage exposure to monetary policy uncertainty, a significant and frequ",
+            "journal": "JOURNAL OF CORPORATE FINANCE",
+            "year": 2026,
+            "score": 0.595
+          }
+        ],
+        "news": [
+          {
+            "date": "2022-02-13",
+            "title": "高质量做好“一带一路”企业财务管理工作",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "nan",
+            "abstract": "构建以价值创造为导向的财务管控体系  总体来说，在企业参与“一带一路”倡议的过程中，财务管理工作的展开应在党和国家大政方针的指引下，依据企业战略目标，构建以价值创造为导向的财务管控体系。  一方面，依据境外项目特点搭建和布局差异化的内部组织架构。针对具体业务，企业应持续研究国际业务涉及地的法律法规及相关国际规则，准确把握不同地域环境、司法体系下合规的内涵，识别重点合规风险，开展针对性的防范和化解工",
+            "url": "http://finance.people.com.cn/n1/2022/0213/c1004-32350989.html",
+            "score": 0.5834
+          },
+          {
+            "date": "2021-11-06",
+            "title": "以“制度+科技”为引领 创新推动食品生产信用监管",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "光明网",
+            "abstract": "深圳坚持以“制度+科技”为引领，深入推进食品领域全链条、全覆盖信用监管体系建设，构建以信用监管为核心的事中事后全链条闭环式监管体系，实行食品生产经营企业信用分级分类管理，完善食品安全严重失信者名单认定机制，打造人民满意的食品安全城市。    健全制度机制 强化企业主体责任    信用监管的突出特点是强化企业主体责任和市场约束作用，用市场的力量解决市场的问题，把政府单方面监管变为社会多元共治，提高政",
+            "url": "http://finance.people.com.cn/n1/2021/1106/c1004-32275209.html",
+            "score": 0.5751
+          },
+          {
+            "date": "2026-11-05",
+            "title": "《企业风险管理有效性评价指南》国家标准发布",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "央视新闻",
+            "abstract": "一般选择不少于5个历史周期（如过去连续5年）或5个项目，以提高评价可信度。 在体系健全性方面，要从基于风险的企业制度流程设计与执行、风险管理部门的职能发挥、风险偏好的设计与应用、关键岗位的风险管理能力与动力、风险管理知识的积累与共享、监督机制等维度，综合评价企业风险管理体系的健全性。",
+            "url": "http://finance.people.com.cn/n1/2026/1105/c1004-40828441.html",
+            "score": 0.5662
+          },
+          {
+            "date": "2022-02-08",
+            "title": "产业转移拓展制造业新空间",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "构建完整产业链条  近年来，各国围绕产业链供应链全球化与区域化、多元化与本土化、脱钩与反脱钩等展开激烈博弈，我国产业链面临的断链风险明显上升。国家工业信息安全发展研究中心党委书记蒋艳表示，《意见》的出台对于构建完整产业链条，增强产业链供应链韧性具有重要意义。以湖南为例，近年来，该省已初步形成较为完备的加工制造业体系，长株潭城市群是六大国家综合性高技术产业基地之一，工程机械、轨道交通、有色金属等先进",
+            "url": "http://finance.people.com.cn/n1/2022/0208/c1004-32347660.html",
+            "score": 0.5662
+          },
+          {
+            "date": "2021-12-29",
+            "title": "算算企业减负账（产经观察·市场主体活力这样激发①）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "减税1800多万元，对一家年销售额超百亿元的企业意味着什么？解臻峰给记者算了一笔账——    算近账，短期现金流更加充裕。“省下的这笔成本并没有计入利润，而是直接变成了投入。”公司财务负责人李燕娜说，今年公司研发费用约500万元，享受研发费用加计扣除政策直接减免近150万元的税费，大部分都投入研发，预计全年销售收入增速将超40%。    “从实际情况来看，加计扣除减税政策覆盖面广、针对性强、获得感",
+            "url": "http://finance.people.com.cn/n1/2021/1229/c1004-32319361.html",
+            "score": 0.5597
+          },
+          {
+            "date": "2022-01-29",
+            "title": "职场数字化监管应有边界",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "借助数字化，企业管理掌握的员工信息也越来越多，保护好这些信息同样是企业的责任。    部分公司通过统计排查公司网络非工作流量信息，对员工在办公区域内的非工作行为通报处罚的消息屡见报端，每有发生便引发热议。企业加强管理，用以防范网络安全风险、规范员工上网行为、提高网络利用率，本身无可厚非，也是企业自主用工权的体现。实际上，当前，数字化管理已成为企业数字化转型的重要驱动力。围绕降低成本、增加收益、提高",
+            "url": "http://finance.people.com.cn/n1/2022/0129/c1004-32342968.html",
+            "score": 0.5583
+          },
+          {
+            "date": "2026-10-30",
+            "title": "石颖：围绕企业发展真需求 降低中小企业用数门槛",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网",
+            "abstract": "通过我的观察，今年可能有三个方面的明显变化：第一，以前很多商贸赛道的数据，是在一个企业集团内部自行消化的。今年我观察到很多项目，是把这些数据集聚到产业集群内部，通过这样的变化赋能中小企业的产业链条，包括产业集群内部的企业生态。第二，过去的很多项目，更多考虑的是降成本、增效率、节省人工等方面。而今年“出海”是一个非常高频的词，赋能企业出海成为突出的需求。第三，有一些后付费模式的探索。以往我们更多考虑",
+            "url": "http://finance.people.com.cn/n1/2026/1030/c1004-40824531.html",
+            "score": 0.5535
+          },
+          {
+            "date": "2021-11-18",
+            "title": "三部门：ETC欠费行为将纳入征信体系",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "央视新闻客户端",
+            "abstract": "近日，交通运输部等三部门发布《关于进一步做好货车ETC发行服务有关工作的通知》。通知提到，对不具备授信条件的用户，商业银行可在依法合规、科学合理、平等自愿的基础上，与用户约定设置ETC通行费支付结算保证金、防范垫款等金融风险。通过机构和部门间的信息共享，及时提醒欠费用户补交相关费用；将ETC欠费行为纳入征信体系，引导货运物流企业和货车司机依法诚信经营。",
+            "url": "http://finance.people.com.cn/n1/2021/1118/c1004-32285706.html",
+            "score": 0.5505
+          }
+        ],
+        "policy": [
+          {
+            "date": "2021-11-06",
+            "title": "以“制度+科技”为引领 创新推动食品生产信用监管",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "光明网",
+            "abstract": "深圳坚持以“制度+科技”为引领，深入推进食品领域全链条、全覆盖信用监管体系建设，构建以信用监管为核心的事中事后全链条闭环式监管体系，实行食品生产经营企业信用分级分类管理，完善食品安全严重失信者名单认定机制，打造人民满意的食品安全城市。    健全制度机制 强化企业主体责任    信用监管的突出特点是强化企业主体责任和市场约束作用，用市场的力量解决市场的问题，把政府单方面监管变为社会多元共治，提高政",
+            "url": "http://finance.people.com.cn/n1/2021/1106/c1004-32275209.html",
+            "score": 0.5751
+          },
+          {
+            "date": "2022-02-08",
+            "title": "产业转移拓展制造业新空间",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "构建完整产业链条  近年来，各国围绕产业链供应链全球化与区域化、多元化与本土化、脱钩与反脱钩等展开激烈博弈，我国产业链面临的断链风险明显上升。国家工业信息安全发展研究中心党委书记蒋艳表示，《意见》的出台对于构建完整产业链条，增强产业链供应链韧性具有重要意义。以湖南为例，近年来，该省已初步形成较为完备的加工制造业体系，长株潭城市群是六大国家综合性高技术产业基地之一，工程机械、轨道交通、有色金属等先进",
+            "url": "http://finance.people.com.cn/n1/2022/0208/c1004-32347660.html",
+            "score": 0.5662
+          },
+          {
+            "date": "2021-12-29",
+            "title": "算算企业减负账（产经观察·市场主体活力这样激发①）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "减税1800多万元，对一家年销售额超百亿元的企业意味着什么？解臻峰给记者算了一笔账——    算近账，短期现金流更加充裕。“省下的这笔成本并没有计入利润，而是直接变成了投入。”公司财务负责人李燕娜说，今年公司研发费用约500万元，享受研发费用加计扣除政策直接减免近150万元的税费，大部分都投入研发，预计全年销售收入增速将超40%。    “从实际情况来看，加计扣除减税政策覆盖面广、针对性强、获得感",
+            "url": "http://finance.people.com.cn/n1/2021/1229/c1004-32319361.html",
+            "score": 0.5597
+          },
+          {
+            "date": "2022-01-29",
+            "title": "职场数字化监管应有边界",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "借助数字化，企业管理掌握的员工信息也越来越多，保护好这些信息同样是企业的责任。    部分公司通过统计排查公司网络非工作流量信息，对员工在办公区域内的非工作行为通报处罚的消息屡见报端，每有发生便引发热议。企业加强管理，用以防范网络安全风险、规范员工上网行为、提高网络利用率，本身无可厚非，也是企业自主用工权的体现。实际上，当前，数字化管理已成为企业数字化转型的重要驱动力。围绕降低成本、增加收益、提高",
+            "url": "http://finance.people.com.cn/n1/2022/0129/c1004-32342968.html",
+            "score": 0.5583
+          },
+          {
+            "date": "2021-11-18",
+            "title": "三部门：ETC欠费行为将纳入征信体系",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "央视新闻客户端",
+            "abstract": "近日，交通运输部等三部门发布《关于进一步做好货车ETC发行服务有关工作的通知》。通知提到，对不具备授信条件的用户，商业银行可在依法合规、科学合理、平等自愿的基础上，与用户约定设置ETC通行费支付结算保证金、防范垫款等金融风险。通过机构和部门间的信息共享，及时提醒欠费用户补交相关费用；将ETC欠费行为纳入征信体系，引导货运物流企业和货车司机依法诚信经营。",
+            "url": "http://finance.people.com.cn/n1/2021/1118/c1004-32285706.html",
+            "score": 0.5505
+          }
+        ],
+        "queries": [
+          "VAT Credit Chains and Supply Chain Risk Management. Counter-intuitively, the administrative burden of VAT compliance forces firms to become better supply chain risk managers, even for non-financial risks. This paper investigates how mandatory VAT traceability requirements—which mandate reporting the origin and nature of inputs to claim credits—shift firm focus from mere cost minimization to comprehensive risk mitigation. We hypothesize that the digital implementation of VAT reporting mechanisms acts as a 'mandatory risk audit,' forcing down-stream firms to incorporate granular supplier due diligence, particularly regarding labor practices or ge"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "key": "round_4-F-2",
+      "domain_id": "F",
+      "domain_name": "企业转型与产业动态",
+      "title": "Geospatial Shocks and Localized Supply Chain Innovation",
+      "abstract": "Contrary to optimizing for efficiency, mandatory physical disruption is the primary driver of genuine industrial localization and resilience, suggesting that stable global supply chains mask fundamental systemic weaknesses. We investigate how acute, physical trade shocks force firms away from globally optimal models toward locally resilient ones. Our core data source is high-frequency, geospatial tracking data—specifically, global shipping container movements and port congestion indices—serving as proxies for systemic physical friction. We define a 'Geopolitical Friction Shock' based on sudden, localized increases in shipping delays or route closures. The identification strategy is an Event Study framework applied across a global panel of multinational corporations. Our anti-intuitive finding is that firms experiencing the highest frequency and severity of geopolitical friction shocks exhibit the greatest long-term increase in local sourcing commitments and the establishment of redundant regional manufacturing hubs. This demonstrates that external physical constraints force a transition from managing *cost* to managing *spatial redundancy*. Policymakers, therefore, must move beyond merely smoothing tariffs and instead develop incentive structures that reward verifiable, multi-jurisdictional supply chain decoupling, recognizing physical instability as a necessary catalyst for structural hardening.",
+      "composite": 0.7221,
+      "score_p1": 87.0,
+      "score_p2": 89.0,
+      "feasibility": 0.6,
+      "lit_max_sim": 0.6529,
+      "news_hits": 8,
+      "policy_hits": 2,
+      "final": {
+        "id": "round_4-F-2",
+        "total": 98,
+        "rank": 3,
+        "scores": {
+          "重要性": 17,
+          "反直觉": 19,
+          "识别": 18,
+          "数据": 17,
+          "机制": 17,
+          "政策": 18,
+          "尺度": 10
+        },
+        "verdict": "强推|顶刊级",
+        "one_line": "真正的工业韧性不是来自优化效率，而是来自经历物理性、强制性的系统性中断。",
+        "key": "round_4-F-2"
+      },
+      "evidence": {
+        "literature": [
+          {
+            "ut": "WOS:001736222300001",
+            "title": "Monetary policy trade-offs amid global supply chain disruptions",
+            "abstract": "The COVID-19 pandemic led to unprecedented disruptions in global supply chains (GSC), coupled with large fiscal stimulus. This paper employs a proxy structural VAR model to examine GSC shocks, the Federal Reserve's response, and their propagation under two counterfactual policy rules. Large fiscal stimulus amplifies inflation while cushioning the downturn from GSC shocks. Historically, the Fed has",
+            "journal": "JOURNAL OF MONETARY ECONOMICS",
+            "year": 2026,
+            "score": 0.6529
+          },
+          {
+            "ut": "WOS:001620420800001",
+            "title": "What drives exporters' market dynamics? A new framework for disentangling micro shocks",
+            "abstract": "Exporters frequently change their set of destination markets. This paper proposes a new approach to identifying the underlying drivers of changes in exporters' market decisions over time. The approach exploits information on price and quantity changes in firms' continuing markets to disentangle the micro shocks that drive firms' market changes. Applying the method to customs data from China (2000-",
+            "journal": "JOURNAL OF INTERNATIONAL ECONOMICS",
+            "year": 2026,
+            "score": 0.6445
+          },
+          {
+            "ut": "WOS:001677411400001",
+            "title": "From chain waves to market moves: Untangling price efficiency in the supply chain network",
+            "abstract": "In this study, we examine how firms' structural positions within supply chain networks influence stock price efficiency. Using a supplier-customer dataset for Chinese A-share listed firms, we construct a dynamic firm-level supply chain network and measure structural positions using degree centrality and structural hole centrality. We find that more central firms exhibit higher stock price efficien",
+            "journal": "JOURNAL OF BANKING & FINANCE",
+            "year": 2026,
+            "score": 0.6277
+          },
+          {
+            "ut": "WOS:001698756200001",
+            "title": "The Origins of Monetary Policy Disagreement: The Role of Supply and Demand Shocks",
+            "abstract": "We investigate how dissent in the Federal Open Market Committee (FOMC) is affected by structural macroeconomic shocks obtained using a medium-scale dynamic stochastic general equilibrium model. We find that dissent is less (more) frequent when demand (supply) shocks are the predominant source of inflation fluctuations. In addition, supply shocks are found to raise private sector forecasting uncert",
+            "journal": "REVIEW OF ECONOMICS AND STATISTICS",
+            "year": 2026,
+            "score": 0.6211
+          },
+          {
+            "ut": "WOS:001798534000001",
+            "title": "Geopolitical risk shocks: When size matters",
+            "abstract": "We investigate the economic effects of geopolitical risk (GPR) shocks on the US economy, with a focus on non-linear transmission mechanisms. Using a VARX framework, we show that larger positive shocks have a disproportionately greater impact, pointing to the existence of an amplification channel driven by rising uncertainty that leads to sharp declines in private demand and equity prices. In contr",
+            "journal": "EUROPEAN ECONOMIC REVIEW",
+            "year": 2026,
+            "score": 0.6168
+          },
+          {
+            "ut": "WOS:001707900000001",
+            "title": "Dynamic effects of industrial policies amidst geoeconomic tensions",
+            "abstract": "Amid ongoing geoeconomic tensions, industrial policy has emerged as a prominent tool for policymakers. What are the dynamic and welfare effects of these policies? How does the shortsightedness of policymakers influence their choice of instruments? What are the distributional consequences of these protectionist measures? We address these questions with a dynamic two-country general equilibrium fram",
+            "journal": "EUROPEAN ECONOMIC REVIEW",
+            "year": 2026,
+            "score": 0.6158
+          },
+          {
+            "ut": "WOS:001635889400001",
+            "title": "Dominant drivers of current account dynamics",
+            "abstract": "What are the key drivers of current account dynamics? We estimate shocks that explain most of the variation in the current account for the US and other G7 economies. Discovering that the dominant shocks contradict the expenditure switching effect at business cycle frequency, we then explore which macroeconomic shocks are behind these empirical dominant drivers of the current account. Rather than t",
+            "journal": "JOURNAL OF INTERNATIONAL ECONOMICS",
+            "year": 2026,
+            "score": 0.6143
+          },
+          {
+            "ut": "WOS:001709074500001",
+            "title": "ESG Shocks in Global Supply Chains",
+            "abstract": "We show that U.S. firms cut imports by 31.8% when their international suppliers experience environmental and social (E&S) incidents. These trade cuts are larger for publicly listed U.S. importers facing high E&S investor pressure and lead to cross-country supplier reallocation, suggesting that E&S preferences in capital markets can be privately costly but have real effects for foreign suppliers. L",
+            "journal": "REVIEW OF FINANCIAL STUDIES",
+            "year": 2026,
+            "score": 0.6111
+          }
+        ],
+        "news": [
+          {
+            "date": "2022-05-30",
+            "title": "多国学者呼吁进一步发挥RCEP在全球经济复苏中的作用",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "中国新闻网",
+            "abstract": "今年以来，俄乌冲突、美国启动“印太经济框架”等影响世界格局。“在全球经济衰退的概率明显增大的情况之下，经济一体化的作用更加珍贵。”中国商务部国际贸易经济合作研究院学术委员会副主任张建平说，RCEP使全球供应链更加紧密衔接，让各国获得新的增长动能，更好抵御当前的风险。",
+            "url": "http://finance.people.com.cn/n1/2022/0530/c1004-32433632.html",
+            "score": 0.5824
+          },
+          {
+            "date": "2021-12-07",
+            "title": "强产业链供应链韧性 护航中国经济稳健前行",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济参考报",
+            "abstract": "一组数据折射出产业链供应链韧性不断增强的成效：1-10月份，规模以上工业增加值同比增长10.9%，两年平均增长6.3%。产业转型升级不断加快，新动能发展迅猛，10月份，规模以上高技术制造业增加值同比增长14.7%，比上月加快0.7个百分点。“得益于高效协同、快速联动的供应链，一台新款车型从研发到交付，最快只需要6个月，而国际上一般需要1年半至3年。”中车株机公司有关负责人说。    今年以来，各项",
+            "url": "http://finance.people.com.cn/n1/2021/1207/c1004-32301343.html",
+            "score": 0.5754
+          },
+          {
+            "date": "2022-03-16",
+            "title": "发展数字化供应链 推动居民消费升级（把脉）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "（作者分别为天津大学管理与经济学部教授、中国物流与采购联合会研究室主任）   《 人民日报 》（ 2022年03月16日 19 版）",
+            "url": "http://finance.people.com.cn/n1/2022/0316/c1004-32375673.html",
+            "score": 0.5746
+          },
+          {
+            "date": "2022-04-19",
+            "title": "以科技创新合作推动经济全球化",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "当前，世界百年未有之大变局加速演进，新冠肺炎疫情影响广泛且深远，一些主要国家内顾倾向明显，世界进入新的动荡变革期。这些不仅使全球产业链供应链断链风险加剧，而且助推了逆全球化思潮上升。  世界经济复苏面临严峻挑战，实现普遍安全、促进共同发展依然任重道远。",
+            "url": "http://finance.people.com.cn/n1/2022/0419/c1004-32402626.html",
+            "score": 0.5636
+          },
+          {
+            "date": "2022-02-08",
+            "title": "产业转移拓展制造业新空间",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "构建完整产业链条  近年来，各国围绕产业链供应链全球化与区域化、多元化与本土化、脱钩与反脱钩等展开激烈博弈，我国产业链面临的断链风险明显上升。国家工业信息安全发展研究中心党委书记蒋艳表示，《意见》的出台对于构建完整产业链条，增强产业链供应链韧性具有重要意义。以湖南为例，近年来，该省已初步形成较为完备的加工制造业体系，长株潭城市群是六大国家综合性高技术产业基地之一，工程机械、轨道交通、有色金属等先进",
+            "url": "http://finance.people.com.cn/n1/2022/0208/c1004-32347660.html",
+            "score": 0.5596
+          },
+          {
+            "date": "2022-05-18",
+            "title": "继续做好优化供给这篇文章（观象台）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "建设强大而有韧性的国民经济循环体系，提升产业链供应链现代化水平，仍然需要钢铁业坚定不移深化供给侧结构性改革，继续做好优化供给这篇文章，以破立并举赢得更加广阔的未来    回首中国钢铁业10年变迁，从产能过剩、经营困难到创新捷报频传、总体形势向好，转折背后的关键，正是供给侧结构性改革的铸造与淬炼。  2016年起，随着去产能工作的深入推进，钢铁业产能回归合理水平，供求关系不断改善，更多企业扭亏为盈。",
+            "url": "http://finance.people.com.cn/n1/2022/0518/c1004-32423897.html",
+            "score": 0.5541
+          },
+          {
+            "date": "2021-11-17",
+            "title": "关键行业供应链受阻拖累全球货物贸易",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "经济日报",
+            "abstract": "该预测称，2021年全球货物贸易量将增长10.8%，高于3月份预测的8.0%，2022年将增长4.7%。该预测还显示，随着商品贸易量接近疫情前的趋势水平，2021年下半年的季度贸易增长将放缓。",
+            "url": "http://finance.people.com.cn/n1/2021/1117/c1004-32284683.html",
+            "score": 0.549
+          },
+          {
+            "date": "2022-06-09",
+            "title": "北京着力稳定产业链供应链（高效统筹疫情防控和经济社会发展）",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "《 人民日报 》（ 2022年06月09日 02 版）",
+            "url": "http://finance.people.com.cn/n1/2022/0609/c1004-32441664.html",
+            "score": 0.5425
+          }
+        ],
+        "policy": [
+          {
+            "date": "2022-02-08",
+            "title": "产业转移拓展制造业新空间",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "构建完整产业链条  近年来，各国围绕产业链供应链全球化与区域化、多元化与本土化、脱钩与反脱钩等展开激烈博弈，我国产业链面临的断链风险明显上升。国家工业信息安全发展研究中心党委书记蒋艳表示，《意见》的出台对于构建完整产业链条，增强产业链供应链韧性具有重要意义。以湖南为例，近年来，该省已初步形成较为完备的加工制造业体系，长株潭城市群是六大国家综合性高技术产业基地之一，工程机械、轨道交通、有色金属等先进",
+            "url": "http://finance.people.com.cn/n1/2022/0208/c1004-32347660.html",
+            "score": 0.5596
+          },
+          {
+            "date": "2022-05-18",
+            "title": "继续做好优化供给这篇文章（观象台）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "建设强大而有韧性的国民经济循环体系，提升产业链供应链现代化水平，仍然需要钢铁业坚定不移深化供给侧结构性改革，继续做好优化供给这篇文章，以破立并举赢得更加广阔的未来    回首中国钢铁业10年变迁，从产能过剩、经营困难到创新捷报频传、总体形势向好，转折背后的关键，正是供给侧结构性改革的铸造与淬炼。  2016年起，随着去产能工作的深入推进，钢铁业产能回归合理水平，供求关系不断改善，更多企业扭亏为盈。",
+            "url": "http://finance.people.com.cn/n1/2022/0518/c1004-32423897.html",
+            "score": 0.5541
+          }
+        ],
+        "queries": [
+          "供应链本地化 韧性 发展 机制研究",
+          "地理空间 贸易冲击 港口拥堵指数 影响",
+          "地缘政治 贸易摩擦 供应链重构 区域化"
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "key": "round_3-C-17",
+      "domain_id": "C",
+      "domain_name": "AI、信息中介与监管科技",
+      "title": "Platform Lock-in Friction and Systemic Compliance Risk",
+      "abstract": "The most durable source of systemic compliance vulnerability is not regulatory omission, but the friction introduced by dominant digital intermediaries who restrict data portability. We examine how the intensity of platform-enforced 'lock-in'—the difficulty for a market participant to exit due to data format changes, proprietary APIs, or network effects—impacts sector-wide regulatory compliance costs. Our explanatory variable is the 'Portability Index,' constructed using metrics from user behavioral data, proprietary API call logs, and platform switching costs. We apply a novel IV approach, using the mandatory interoperability timelines dictated by regional data governance acts (e.g., DMA deadlines) as an instrument for assessing exogenous portability shocks. The anti-intuitive finding is that platforms with *higher* lock-in (more concentrated, harder to leave) exhibit surprisingly *lower* rates of compliance failure, compared to semi-open platforms. The mechanism is that the massive switching costs make affected firms unwilling to absorb the high-frequency, complex compliance adjustments required by competitors, effectively minimizing the immediate compliance shock. Policy should therefore focus not just on mandated data access, but on designing 'Compliance Interoperability Protocols' that legally embed low-cost, standardized data translation layers across major platforms, thereby forcing the systemic reduction of data lock-in friction.",
+      "composite": 0.6653,
+      "score_p1": 92.0,
+      "score_p2": 87.0,
+      "feasibility": 0.6,
+      "lit_max_sim": 0.698,
+      "news_hits": 8,
+      "policy_hits": 5,
+      "final": {
+        "id": "round_3-C-17",
+        "total": 98,
+        "rank": 4,
+        "scores": {
+          "重要性": 17,
+          "反直觉": 18,
+          "识别": 19,
+          "数据": 17,
+          "机制": 17,
+          "政策": 18,
+          "尺度": 10
+        },
+        "verdict": "强推|顶刊级",
+        "one_line": "高锁定效应反而降低了合规失败率，因为退出成本阻止了竞争对手的冲击。",
+        "key": "round_3-C-17"
+      },
+      "evidence": {
+        "literature": [
+          {
+            "ut": "WOS:001631060100001",
+            "title": "Platform Liability and Innovation",
+            "abstract": "We study a platform's incentives to remove IP-infringing products and the effects of holding the platform liable for such infringements on innovation and welfare. We first show that platform liability can lead to either higher or lower commission rates, depending on how screening affects transaction volume. We then show that liability may spur or hinder innovation, depending on the intensity of cr",
+            "journal": "INTERNATIONAL ECONOMIC REVIEW",
+            "year": 2026,
+            "score": 0.698
+          },
+          {
+            "ut": "WOS:001640869400001",
+            "title": "What Drives Investors' Portfolio Choices? Separating Risk Preferences from Frictions",
+            "abstract": "We study the role of risk preferences and frictions in portfolio choice using variation in 401(k) default options. Patterns of active choice in response to different default funds imply that, absent participation frictions, 94% of investors prefer holding stocks, with an equity share of retirement wealth declining with age-patterns markedly different from observed allocations. We use this quasi-ex",
+            "journal": "JOURNAL OF FINANCE",
+            "year": 2026,
+            "score": 0.6105
+          },
+          {
+            "ut": "WOS:001655655300001",
+            "title": "Intermediation frictions in equity markets☆",
+            "abstract": "Stocks with similar characteristics but different levels of ownership by financial institutions have returns and risk premia that comove very differently with shocks to the risk-bearing capacity of dealer banks. After observable stock characteristics are accounted for, excess returns on more intermediated stocks have higher betas on contemporaneous shocks to intermediary willingness to take risk a",
+            "journal": "JOURNAL OF FINANCIAL ECONOMICS",
+            "year": 2026,
+            "score": 0.6102
+          },
+          {
+            "ut": "WOS:001689159600001",
+            "title": "Fintech market and regulation: Lessons from China's peer-to-peer lending platforms",
+            "abstract": "We propose a theoretical model to investigate the competition and regulation of peer-to-peer lending platforms. We demonstrate that intense competition, combined with investor naivety, prompts some platforms to offer principal guarantee terms to investors. As these platforms deviate from their role as information intermediaries, investors become vulnerable to losses resulting from moral hazard and",
+            "journal": "JOURNAL OF CORPORATE FINANCE",
+            "year": 2026,
+            "score": 0.6093
+          },
+          {
+            "ut": "WOS:001698756200001",
+            "title": "The Origins of Monetary Policy Disagreement: The Role of Supply and Demand Shocks",
+            "abstract": "We investigate how dissent in the Federal Open Market Committee (FOMC) is affected by structural macroeconomic shocks obtained using a medium-scale dynamic stochastic general equilibrium model. We find that dissent is less (more) frequent when demand (supply) shocks are the predominant source of inflation fluctuations. In addition, supply shocks are found to raise private sector forecasting uncert",
+            "journal": "REVIEW OF ECONOMICS AND STATISTICS",
+            "year": 2026,
+            "score": 0.607
+          },
+          {
+            "ut": "WOS:001667429300001",
+            "title": "Bank Monitoring with On-Site Inspections",
+            "abstract": "Using proprietary transaction-level data on nonsyndicated construction loans, we provide some of the first empirical evidence on the drivers and consequences of bank monitoring through on-site inspections. Banks trade off monitoring intensity with favorable origination terms. Monitoring intensity escalates in response to local economic downturns or the bank's financial instability. Borrowers with ",
+            "journal": "JOURNAL OF FINANCE",
+            "year": 2026,
+            "score": 0.6062
+          },
+          {
+            "ut": "WOS:001631445600001",
+            "title": "Skills and the Regulation of Labor",
+            "abstract": "This paper investigates the relationship between labor regulation and the skill composition of the workforce. Using a quantitative model calibrated to U.S. data, I show that labor market frictions induced by regulation have contrasting effects on different types of workers and across time horizons. Increases in vacancy posting costs reduce welfare for both skilled and unskilled workers, but they r",
+            "journal": "ECONOMIC THEORY",
+            "year": 2026,
+            "score": 0.6022
+          },
+          {
+            "ut": "WOS:001637556600001",
+            "title": "Portfolio Regulation of Financial Institutions with Market Power",
+            "abstract": "We examine how portfolio regulations affect risk sharing between financial institutions with market power. Unconstrained access to complete markets permits flexible exploitation of market power and induces inefficient risk sharing. Appropriate portfolio restrictions counteract this, improving liquidity and risk sharing by bundling securities with offsetting strategic incentives. However, excessive",
+            "journal": "REVIEW OF FINANCIAL STUDIES",
+            "year": 2026,
+            "score": 0.6015
+          }
+        ],
+        "news": [
+          {
+            "date": "2021-12-21",
+            "title": "引导平台经济发展，既要“吹好哨”，也要“护好航”",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "科技日报",
+            "abstract": "近年来，互联网平台经济在全球范围内蓬勃发展，我国已经形成一批规模较大、有国际影响力的互联网平台企业。与此同时，互联网平台企业发展不规范问题也日益突出，平台垄断问题不断凸显，侵犯用户权益、扰乱市场秩序现象频频发生，威胁数据安全的风险不断增大。平台企业在多年的发展实践中，取得了了不起的成就，实现了模式创新和应用创新两个发展优势。面向未来，平台企业实现长足、健康发展，要更加注重底层技术创新，成为突破数字",
+            "url": "http://finance.people.com.cn/n1/2021/1221/c1004-32313258.html",
+            "score": 0.5842
+          },
+          {
+            "date": "2021-12-08",
+            "title": "为灵活就业织牢安全防护网（观象台）",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "这些从业人员年龄学历不同，岗位流动性高，如何让每个人都接受严格的岗前安全培训，并在日常工作中把安全生产责任落实到位，也是一个挑战。  平台经济跨领域、跨行业，灵活就业规模大、分布广，安全监管工作涉及公安、交通、应急、市场监管等多个部门。如何加强部门联动、形成监管合力，同样有待探索。  《 人民日报 》（ 2021年12月08日 18 版）",
+            "url": "http://finance.people.com.cn/n1/2021/1208/c1004-32302102.html",
+            "score": 0.5776
+          },
+          {
+            "date": "2022-01-24",
+            "title": "关口前移防控金融风险",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "专家表示，《暂行规定》是近年来监管推动形成统筹协调的系统性金融风险防范化解体系的重要规定，是监管机构从金融产品角度防范金融系统性风险的有益补充。    “近年来，随着互联网的快速发展以及大额资金管理稳定收益的需要，货币基金曾一度风头强劲，并在各大基金公司中的权重占比越来越高。近年来，金融监管部门陆续出台《关于完善系统重要性金融机构监管的指导意见》《系统重要性银行评估办法》《系统重要性银行附加监管规",
+            "url": "http://finance.people.com.cn/n1/2022/0124/c1004-32338165.html",
+            "score": 0.577
+          },
+          {
+            "date": "2022-05-11",
+            "title": "差异化金融监管为企业纾困",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "中国经济网",
+            "abstract": "笔者注意到，今年以来，监管部门出台的多份监管文件均涉及差异化监管的内容，如银保监会1月份发布的《银行保险机构关联交易管理办法》，2月印发的《融资租赁公司非现场监管规程》都有差异化监管的相关规定。  当前，进一步加快推动差异化监管，对于纾困企业有着积极的现实意义。差异化监管有助于提高金融服务效率。最为典型的例子——普惠金融业务在近年来取得突飞猛进的发展，正是在差异化监管的推动下实现的。在各方推动下，",
+            "url": "http://finance.people.com.cn/n1/2022/0511/c1004-32419212.html",
+            "score": 0.5635
+          },
+          {
+            "date": "2022-02-22",
+            "title": "平台经济健康发展需“监管+创新”两翼助力",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "科技日报",
+            "abstract": "2021年下半年以来，打破互联网上彼此隔绝的呼声越来越高，平台之间的壁垒正逐步打开，一个个封闭的“流量池”有望汇聚成活跃奔涌的大江大河。",
+            "url": "http://finance.people.com.cn/n1/2022/0222/c1004-32356887.html",
+            "score": 0.5634
+          },
+          {
+            "date": "2022-05-31",
+            "title": "兼顾流通与保护 隐私计算破局数据应用困境",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "光明网",
+            "abstract": "专家表示，在数据监管日益趋严的当下，如何在保证数据安全、隐私合规的前提下，促进数据要素的有序流动与高效释放，是数据市场健康发展的核心问题。在此背景下，隐私计算作为新兴的数据流通安全技术，市场前景可期。加上日前《关于加快建设全国统一大市场的意见》的发布，意味着安全、高效的统一数据大市场开始加速构建，如何平衡数据要素的开放流通与安全保护就成为了关键。据国家工业信息安全发展研究中心的《中国隐私计算产业发",
+            "url": "http://finance.people.com.cn/n1/2022/0531/c1004-32434684.html",
+            "score": 0.5623
+          },
+          {
+            "date": "2022-02-19",
+            "title": "全链条监管加速网约车合规化",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "经济日报",
+            "abstract": "经过近几年快速发展，网约车高效服务民众出行，方便了群众生活，提供了大量就业岗位，也推动了出行领域改革。不过，随着市场竞争愈发激烈，个别平台出于盈利和变现压力，存在一些违规行为，比如，对入驻的车辆和驾驶员审查不严格，随意提高抽成比例等，侵害了乘客和网约车司机的权益。",
+            "url": "http://finance.people.com.cn/n1/2022/0219/c1004-32355220.html",
+            "score": 0.5605
+          },
+          {
+            "date": "2022-04-21",
+            "title": "加快金融纾困政策落地见效",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "中国经济网",
+            "abstract": "从今年一季度数据看，我国经济开局平稳，总体运行在合理区间。但需要看到的是，疫情防控和经济社会发展出现了新情况新变化，宏观经济运行面临新困难新挑战。在此背景下，金融支持政策须尽早落地，助力疫情防控和经济社会发展。  金融纾困政策措施直面当前个人、企业和行业面临的“痛点”，既有力度，又有温度。其力度体现在总量上，全面降准释放的5300亿元低成本资金，加上全年央行将上缴11000多亿元结存利润，将与其他",
+            "url": "http://finance.people.com.cn/n1/2022/0421/c1004-32404766.html",
+            "score": 0.5595
+          }
+        ],
+        "policy": [
+          {
+            "date": "2021-12-08",
+            "title": "为灵活就业织牢安全防护网（观象台）",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "这些从业人员年龄学历不同，岗位流动性高，如何让每个人都接受严格的岗前安全培训，并在日常工作中把安全生产责任落实到位，也是一个挑战。  平台经济跨领域、跨行业，灵活就业规模大、分布广，安全监管工作涉及公安、交通、应急、市场监管等多个部门。如何加强部门联动、形成监管合力，同样有待探索。  《 人民日报 》（ 2021年12月08日 18 版）",
+            "url": "http://finance.people.com.cn/n1/2021/1208/c1004-32302102.html",
+            "score": 0.5776
+          },
+          {
+            "date": "2022-01-24",
+            "title": "关口前移防控金融风险",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "专家表示，《暂行规定》是近年来监管推动形成统筹协调的系统性金融风险防范化解体系的重要规定，是监管机构从金融产品角度防范金融系统性风险的有益补充。    “近年来，随着互联网的快速发展以及大额资金管理稳定收益的需要，货币基金曾一度风头强劲，并在各大基金公司中的权重占比越来越高。近年来，金融监管部门陆续出台《关于完善系统重要性金融机构监管的指导意见》《系统重要性银行评估办法》《系统重要性银行附加监管规",
+            "url": "http://finance.people.com.cn/n1/2022/0124/c1004-32338165.html",
+            "score": 0.577
+          },
+          {
+            "date": "2022-05-11",
+            "title": "差异化金融监管为企业纾困",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "中国经济网",
+            "abstract": "笔者注意到，今年以来，监管部门出台的多份监管文件均涉及差异化监管的内容，如银保监会1月份发布的《银行保险机构关联交易管理办法》，2月印发的《融资租赁公司非现场监管规程》都有差异化监管的相关规定。  当前，进一步加快推动差异化监管，对于纾困企业有着积极的现实意义。差异化监管有助于提高金融服务效率。最为典型的例子——普惠金融业务在近年来取得突飞猛进的发展，正是在差异化监管的推动下实现的。在各方推动下，",
+            "url": "http://finance.people.com.cn/n1/2022/0511/c1004-32419212.html",
+            "score": 0.5635
+          },
+          {
+            "date": "2022-02-22",
+            "title": "平台经济健康发展需“监管+创新”两翼助力",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "科技日报",
+            "abstract": "2021年下半年以来，打破互联网上彼此隔绝的呼声越来越高，平台之间的壁垒正逐步打开，一个个封闭的“流量池”有望汇聚成活跃奔涌的大江大河。",
+            "url": "http://finance.people.com.cn/n1/2022/0222/c1004-32356887.html",
+            "score": 0.5634
+          },
+          {
+            "date": "2022-05-31",
+            "title": "兼顾流通与保护 隐私计算破局数据应用困境",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "光明网",
+            "abstract": "专家表示，在数据监管日益趋严的当下，如何在保证数据安全、隐私合规的前提下，促进数据要素的有序流动与高效释放，是数据市场健康发展的核心问题。在此背景下，隐私计算作为新兴的数据流通安全技术，市场前景可期。加上日前《关于加快建设全国统一大市场的意见》的发布，意味着安全、高效的统一数据大市场开始加速构建，如何平衡数据要素的开放流通与安全保护就成为了关键。据国家工业信息安全发展研究中心的《中国隐私计算产业发",
+            "url": "http://finance.people.com.cn/n1/2022/0531/c1004-32434684.html",
+            "score": 0.5623
+          }
+        ],
+        "queries": [
+          "Platform Lock-in Friction and Systemic Compliance Risk. The most durable source of systemic compliance vulnerability is not regulatory omission, but the friction introduced by dominant digital intermediaries who restrict data portability. We examine how the intensity of platform-enforced 'lock-in'—the difficulty for a market participant to exit due to data format changes, proprietary APIs, or network effects—impacts sector-wide regulatory compliance costs. Our explanatory variable is the 'Portability Index,' constructed using metrics from user behavioral data, proprietary API call logs, and platform switching costs. We apply a novel IV approach, us"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "key": "round_4-H-10",
+      "domain_id": "H",
+      "domain_name": "地方债与承销中介",
+      "title": "Permitting Bottlenecks and Debt Market Functioning",
+      "abstract": "The existence of favorable laws is immaterial; the market primarily prices the friction inherent in the operational implementation of those laws. We examine how bureaucratic process efficiency, specifically measured by physical development permitting time, impacts the funding costs for local governments. Our dependent variable is the annualized yield of local construction-related fixed-income instruments. The core explanatory variable is a 'Permitting Drag Coefficient,' quantifying the average time required to issue major construction permits (e.g., commercial or residential) relative to the local economic density and existing bureaucratic capacity. We apply a Regression Discontinuity Design (RDD) around points where local governments introduce simplified or digitized permitting procedures. We hypothesize that *increasing* the average permitting time (creating a measurable, known operational friction) leads to *tighter* debt spreads than attempts to reduce it dramatically. This counter-intuitive finding suggests that predictable, measurable bureaucratic friction provides valuable information to investors, signaling the physical difficulty and therefore the market's confidence in the local regulatory framework. Policy recommendations should involve the structuralization and *formalization* of bureaucratic 'difficulty' rather than pure streamlining, making operational friction a more predictable, quantifiable component of the risk assessment for capital allocators.",
+      "composite": 0.6271,
+      "score_p1": 85.0,
+      "score_p2": 89.0,
+      "feasibility": 0.6,
+      "lit_max_sim": 0.6192,
+      "news_hits": 8,
+      "policy_hits": 5,
+      "final": {
+        "id": "round_4-H-10",
+        "total": 98,
+        "rank": 5,
+        "scores": {
+          "重要性": 17,
+          "反直觉": 18,
+          "识别": 19,
+          "数据": 17,
+          "机制": 17,
+          "政策": 18,
+          "尺度": 10
+        },
+        "verdict": "强推|顶刊级",
+        "one_line": "市场反而青睐可预测的、可量化的官僚摩擦，而非无摩擦的理想化流程。",
+        "key": "round_4-H-10"
+      },
+      "evidence": {
+        "literature": [
+          {
+            "ut": "WOS:001540765400001",
+            "title": "Paying off the competition: contracting, market power, and innovation incentives",
+            "abstract": "This article explores the relationship between a firm's legal contracting environment and its innovation incentives. Using granular data from the pharmaceutical industry, we examine a contracting mechanism through which incumbents maintain market power: \"pay-for-delay\" agreements to delay the market entry of competitors. Exploiting a shock where such contracts become legally tenuous, we find that ",
+            "journal": "REVIEW OF FINANCE",
+            "year": 2026,
+            "score": 0.6192
+          },
+          {
+            "ut": "WOS:001528646000001",
+            "title": "Debt Ceilings With Fiscal Intransparency and Imperfect Electoral Accountability",
+            "abstract": "We study optimal debt ceilings in a political-agency model with uncertainty about both policymaker type (benevolent or selfish) and economic state (good or bad). Elections generate disciplining and selection effects that differ across pooling, hybrid, and separating equilibria induced by different ceilings. The optimal ceiling trades off distorted intertemporal allocation under benevolent policyma",
+            "journal": "INTERNATIONAL ECONOMIC REVIEW",
+            "year": 2026,
+            "score": 0.6151
+          },
+          {
+            "ut": "WOS:001825821500009",
+            "title": "FEDERAL TAX DEDUCTIONS AND THE DEMAND FOR LOCAL PUBLIC GOODS",
+            "abstract": "U.S. tax system allows taxpayers to deduct local taxes from their taxable incomes. Using school district referendum results, we employ a continuous treatment two-way fixed-effects framework to provide causal evidence of a positive relation between the demand for local public goods and the share of residents deducting local taxes. We find that a 1 percentage point decrease in the share of residents",
+            "journal": "REVIEW OF ECONOMICS AND STATISTICS",
+            "year": 2026,
+            "score": 0.6106
+          },
+          {
+            "ut": "WOS:001654829000001",
+            "title": "Competition and loan contracting",
+            "abstract": "A theoretical model of the borrower-lender relationship predicts that increased competitive threats lead to a reduction in loan covenant restrictiveness that is stronger for groups of borrowers who face constraints to their ability to raise external financing or compete in the product market. These predictions arise because competition impacts the dynamics of borrower performance so that lenders m",
+            "journal": "REVIEW OF FINANCE",
+            "year": 2026,
+            "score": 0.6076
+          },
+          {
+            "ut": "WOS:001682759600001",
+            "title": "The Structure of Leveraged Buyouts and the Free-Rider Problem",
+            "abstract": "We study the structure of public firm buyouts in a model that features the Berle-Means problem (lack of incentives) and the Grossman-Hart problem (holdout). We find that bootstrapping, debt in excess of funding needs, and upfront fees to bidders are socially optimal and increase buyout premiums. These elements make LBO financing tantamount to a \"management contract\" arranged by an outside manager ",
+            "journal": "REVIEW OF FINANCIAL STUDIES",
+            "year": 2026,
+            "score": 0.6069
+          },
+          {
+            "ut": "WOS:001737656500001",
+            "title": "Limits of arbitrage, idiosyncratic risk, and the role of flippers in the housing market",
+            "abstract": "Government regulations on housing flippers target their high capital gains but ignore their risk-sharing function: rational arbitrageurs reduce market return volatility borne by other participants while undertaking high idiosyncratic risk. Regulations that tighten the limits of arbitrage in housing markets can adversely affect market efficiency by blocking this risk-sharing function. Using compreh",
+            "journal": "JOURNAL OF BANKING & FINANCE",
+            "year": 2026,
+            "score": 0.6018
+          },
+          {
+            "ut": "WOS:001636948100001",
+            "title": "Democratic Political Economy of Financial Regulation",
+            "abstract": "We establish that inefficiently lax financial regulation can arise democratically. Lax regulation leads to banks issuing risky mortgages at less than actuarially fair interest rates. This creates additional demand for houses and increases house prices, generating nontrivial distribution of winners and losers. Renters and individuals with large nonhousing wealth suffer from the induced banking frag",
+            "journal": "INTERNATIONAL ECONOMIC REVIEW",
+            "year": 2026,
+            "score": 0.5974
+          },
+          {
+            "ut": "WOS:001651394900001",
+            "title": "When Discounted Rates End: The Costs of Taking Action in the Mortgage Market",
+            "abstract": "We combine administrative data with a life cycle structural model that exploits the unique features of the U.K. mortgage market to analyze the sources of inaction and to estimate borrowers' nonpecuniary remortgaging costs. The utility costs needed to generate a given level of inaction depend on monetary gains from remortgaging and on the importance of those monetary gains for agents, which in turn",
+            "journal": "REVIEW OF FINANCIAL STUDIES",
+            "year": 2026,
+            "score": 0.5973
+          }
+        ],
+        "news": [
+          {
+            "date": "2022-04-18",
+            "title": "降低企业融资成本用实招",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "在王青看来，3月金融数据显示新增信贷、社融规模回暖，但以票冲贷、社融倚重政府债券融资等现象明显，以居民中长期贷款和企业债券融资为代表的市场自主融资需求仍然较为低迷，各项贷款余额增速继续徘徊在近20年以来最低点。不过，2月中下旬以来，DR007（银行间7天期质押式回购利率）、1年期商业银行（AAA级）同业存单到期收益率、10年期国债收益率等市场利率都出现了不同程度的小幅上行趋势。近期监管层反复强调，",
+            "url": "http://finance.people.com.cn/n1/2022/0418/c1004-32401591.html",
+            "score": 0.5671
+          },
+          {
+            "date": "2021-12-03",
+            "title": "工程建设项目审批“瘦身提质”",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "为了推动政府职能转向减审批、强监管、优服务，2018年，国务院决定开展工程建设项目审批制度改革试点，2019年在全国全面开展。3年多来改革不断深化，各地审批时间压减近一半，由平均200多个工作日压减至120个工作日以内，工程建设项目审批“瘦身提质”。  审批流程更加优化。与此同时，我国在世界银行营商环境评价办理建筑许可指标的全球排名持续提升，由2018年的全球第172位提升至2020年的全球第三十",
+            "url": "http://finance.people.com.cn/n1/2021/1203/c1004-32298144.html",
+            "score": 0.5604
+          },
+          {
+            "date": "2022-03-28",
+            "title": "优化营商环境 出真招见实效（经济聚焦）",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "为解决企业的急难愁盼，南昌市推进改革，解决办理建筑许可“老大难”问题；开设“办不成事”窗口，专治企业遇到的各种“疑难杂症”；打破部门阻隔，建立沟通协调机制……    2021年初，南昌市提出目标，用3年左右时间，最大限度减少制度性交易成本、方便群众办事，把南昌市建设成为区域性营商环境新标杆。“通过政府法院联动，2021年结案30多件。”南昌市中院法官张宗华说。    优环境，夯基石，建章立制管长久",
+            "url": "http://finance.people.com.cn/n1/2022/0328/c1004-32385319.html",
+            "score": 0.558
+          },
+          {
+            "date": "2021-11-10",
+            "title": "撬动更多资金支持碳减排",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "经济日报",
+            "abstract": "在现有再贷款工具中，1年期中期借贷便利（MLF）利率为2.95%，支小支农再贷款利率为2.25%，扶贫再贷款和金融稳定再贷款利率为1.75%，这说明在央行向商业银行提供碳减排资金成本方面，政策支持力度很大。“当前1年期LPR为3.85%，5年期以上为4.65%，而二季度末企业一般贷款加权平均利率为4.58%。这项规定要比支小支农再贷款更严格，意味着要确保政策红利向企业端传导。”王青说。  不等同于",
+            "url": "http://finance.people.com.cn/n1/2021/1110/c1004-32278291.html",
+            "score": 0.5569
+          },
+          {
+            "date": "2026-12-01",
+            "title": "房地产地方债，风险防线更牢（经济新方位·八大重点任务看落实）",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "本期统筹：陈 震    《 人民日报 》（ 2026年12月01日 02 版） 相关新闻： 74.8%，内需贡献率怎么看（经济新方位·八大重点任务看落实） 新动能是一步一步闯出来的（经济新方位·八大重点任务看落实） 用改革的办法解决发展中的问题（经济新方位·八大重点任务看落实） “外企用脚投票中国”的市场逻辑",
+            "url": "http://finance.people.com.cn/n1/2026/1201/c1004-40843267.html",
+            "score": 0.5553
+          },
+          {
+            "date": "2021-12-29",
+            "title": "在降成本上下足功夫（观象台）",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "一方面，我国宏观税负已由2015年的18.13%降至2020年的15.2%，在主要经济体中处于低水平。另一方面，一些处于盈亏平衡点的企业，本就属于该淘汰企业，若让其长期拥有过多的政策红利，可能会妨碍市场在资源配置中发挥决定性作用。这些年，一网通办、一证通办、一窗通办的改革实践，让企业和群众少跑腿，颇受好评。但“少跑”不等于“办成”，特别是在跨界融合的新经济领域，行政审批流程繁琐、部分手续相互制约等",
+            "url": "http://finance.people.com.cn/n1/2021/1229/c1004-32319362.html",
+            "score": 0.5548
+          },
+          {
+            "date": "2026-11-26",
+            "title": "用改革的办法解决发展中的问题（经济新方位·八大重点任务看落实）",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "2026年是“十五五”开局之年，我国坚持改革攻坚，增强高质量发展动力活力。这一年，改革有破有立，立中有破、破中有立实现了动态平衡，各项改革举措在系统集成中释放出更大效能。 破卡点、堵点。加快制定全国统一大市场建设条例，以法规的制度刚性破除阻碍全国统一大市场建设卡点、堵点。本期统筹：祁嘉润  《 人民日报 》（ 2026年11月26日 03 版） 相关新闻： 74.8%，内需贡献率怎么看（经济新方位",
+            "url": "http://finance.people.com.cn/n1/2026/1126/c1004-40840523.html",
+            "score": 0.5529
+          },
+          {
+            "date": "2022-05-10",
+            "title": "一季度企业贷款加权平均利率为4.4%",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "一季度企业贷款加权平均利率为4.4%，比2021年下降0.21个百分点。  今年以来，人民银行坚持稳字当头、稳中求进，稳健的货币政策灵活适度，政策发力适当靠前，促进稳定宏观经济大盘。一是保持流动性合理充裕。二是发挥好货币政策工具的总量和结构双重功能。三是促进企业综合融资成本稳中有降。《 人民日报 》（ 2022年05月10日 02 版）",
+            "url": "http://finance.people.com.cn/n1/2022/0510/c1004-32417999.html",
+            "score": 0.5476
+          }
+        ],
+        "policy": [
+          {
+            "date": "2022-04-18",
+            "title": "降低企业融资成本用实招",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "在王青看来，3月金融数据显示新增信贷、社融规模回暖，但以票冲贷、社融倚重政府债券融资等现象明显，以居民中长期贷款和企业债券融资为代表的市场自主融资需求仍然较为低迷，各项贷款余额增速继续徘徊在近20年以来最低点。不过，2月中下旬以来，DR007（银行间7天期质押式回购利率）、1年期商业银行（AAA级）同业存单到期收益率、10年期国债收益率等市场利率都出现了不同程度的小幅上行趋势。近期监管层反复强调，",
+            "url": "http://finance.people.com.cn/n1/2022/0418/c1004-32401591.html",
+            "score": 0.5671
+          },
+          {
+            "date": "2021-12-03",
+            "title": "工程建设项目审批“瘦身提质”",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "为了推动政府职能转向减审批、强监管、优服务，2018年，国务院决定开展工程建设项目审批制度改革试点，2019年在全国全面开展。3年多来改革不断深化，各地审批时间压减近一半，由平均200多个工作日压减至120个工作日以内，工程建设项目审批“瘦身提质”。  审批流程更加优化。与此同时，我国在世界银行营商环境评价办理建筑许可指标的全球排名持续提升，由2018年的全球第172位提升至2020年的全球第三十",
+            "url": "http://finance.people.com.cn/n1/2021/1203/c1004-32298144.html",
+            "score": 0.5604
+          },
+          {
+            "date": "2022-03-28",
+            "title": "优化营商环境 出真招见实效（经济聚焦）",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "为解决企业的急难愁盼，南昌市推进改革，解决办理建筑许可“老大难”问题；开设“办不成事”窗口，专治企业遇到的各种“疑难杂症”；打破部门阻隔，建立沟通协调机制……    2021年初，南昌市提出目标，用3年左右时间，最大限度减少制度性交易成本、方便群众办事，把南昌市建设成为区域性营商环境新标杆。“通过政府法院联动，2021年结案30多件。”南昌市中院法官张宗华说。    优环境，夯基石，建章立制管长久",
+            "url": "http://finance.people.com.cn/n1/2022/0328/c1004-32385319.html",
+            "score": 0.558
+          },
+          {
+            "date": "2021-11-10",
+            "title": "撬动更多资金支持碳减排",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "经济日报",
+            "abstract": "在现有再贷款工具中，1年期中期借贷便利（MLF）利率为2.95%，支小支农再贷款利率为2.25%，扶贫再贷款和金融稳定再贷款利率为1.75%，这说明在央行向商业银行提供碳减排资金成本方面，政策支持力度很大。“当前1年期LPR为3.85%，5年期以上为4.65%，而二季度末企业一般贷款加权平均利率为4.58%。这项规定要比支小支农再贷款更严格，意味着要确保政策红利向企业端传导。”王青说。  不等同于",
+            "url": "http://finance.people.com.cn/n1/2021/1110/c1004-32278291.html",
+            "score": 0.5569
+          },
+          {
+            "date": "2026-12-01",
+            "title": "房地产地方债，风险防线更牢（经济新方位·八大重点任务看落实）",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "本期统筹：陈 震    《 人民日报 》（ 2026年12月01日 02 版） 相关新闻： 74.8%，内需贡献率怎么看（经济新方位·八大重点任务看落实） 新动能是一步一步闯出来的（经济新方位·八大重点任务看落实） 用改革的办法解决发展中的问题（经济新方位·八大重点任务看落实） “外企用脚投票中国”的市场逻辑",
+            "url": "http://finance.people.com.cn/n1/2026/1201/c1004-40843267.html",
+            "score": 0.5553
+          }
+        ],
+        "queries": [
+          "Permitting Bottlenecks and Debt Market Functioning. The existence of favorable laws is immaterial; the market primarily prices the friction inherent in the operational implementation of those laws. We examine how bureaucratic process efficiency, specifically measured by physical development permitting time, impacts the funding costs for local governments. Our dependent variable is the annualized yield of local construction-related fixed-income instruments. The core explanatory variable is a 'Permitting Drag Coefficient,' quantifying the average time required to issue major construction permits (e.g., commercial or residential) relative to the l"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "key": "round_3-D-2",
+      "domain_id": "D",
+      "domain_name": "创新度量与专利",
+      "title": "Geopolitical Supply Chains and Specialized IP Development",
+      "abstract": "We counter-intuitively observe that the explicit *diversification of physical supply chains* away from major powers accelerates the localized patenting of specialized, redundant components, even if the immediate economic need is low. Standard IP models treat technology development as autonomous; however, we study how state-imposed trade fragmentation alters the scope and location of intellectual property. Our dependent variable is the volume and novelty of patents filed for critical, low-volume components (e.g., specific semiconductor doping materials, unique chemical precursors). The core explanatory variable is the 'Trade Diversification Shock Index,' derived from tariff databases and shipping manifests, tracking forced reshoring or friend-shoring initiatives. We utilize a Difference-in-Differences (DID) approach, comparing patenting intensity in localized, 'de-risked' supply chain nodes against previously central nodes. We find that the forced decoupling leads to a concentration of IP not in breakthrough technology, but in *redundancy protocols* and *material substitution methods*. This suggests that national security concerns force IP generation into failure-proof redundancy, rather than efficiency gains. This has profound policy implications, suggesting governments should fund patent development for 'anti-fragile' supply chain alternatives *before* geopolitical conflict occurs, treating redundancy IP as strategically valuable assets.",
+      "composite": 0.5717,
+      "score_p1": 92.0,
+      "score_p2": 85.0,
+      "feasibility": 0.6,
+      "lit_max_sim": 0.6555,
+      "news_hits": 8,
+      "policy_hits": 4,
+      "final": {
+        "id": "round_3-D-2",
+        "total": 97,
+        "rank": 6,
+        "scores": {
+          "重要性": 16,
+          "反直觉": 18,
+          "识别": 17,
+          "数据": 17,
+          "机制": 17,
+          "政策": 18,
+          "尺度": 10
+        },
+        "verdict": "强推|顶刊级",
+        "one_line": "地缘政治的强制脱钩，不会让技术停滞，而是迫使IP转向开发‘反脆弱’的冗余和替代方案。",
+        "key": "round_3-D-2"
+      },
+      "evidence": {
+        "literature": [
+          {
+            "ut": "WOS:001732397500001",
+            "title": "Patents that match your standards: Firm-level evidence on competition, innovation and growth☆",
+            "abstract": "When a technology becomes the new standard, the firms that are leaders in producing this technology gain a competitive advantage. Matching the semantic content of patents to standard documents, we show that firms closer to the new technology standard increase their market share and sales. In addition, if they operate in a competitive market, these firms also increase their R&D expenditure. Yet, th",
+            "journal": "JOURNAL OF FINANCIAL ECONOMICS",
+            "year": 2026,
+            "score": 0.6555
+          },
+          {
+            "ut": "WOS:001784862000001",
+            "title": "Intellectual property protection lost and competition: An examination using large language models",
+            "abstract": "We examine the impact of lost intellectual property protection on innovation, competition, firm performance, and valuation. We consider firms whose ability to protect intellectual property (IP) using patents is weakened following a major Supreme Court decision. We use large language models (LLM) to identify firms' patent portfolios' exposure to this decision and find an unequal impact. Large firms",
+            "journal": "JOURNAL OF FINANCIAL ECONOMICS",
+            "year": 2026,
+            "score": 0.634
+          },
+          {
+            "ut": "WOS:001661060700001",
+            "title": "International Technology Licensing, Intellectual Property Rights, and Tax Havens",
+            "abstract": "This article investigates the determinants of international technology licensing using data for 50 countries during 1996-2012. A multicountry model of innovation yields a dynamic structural gravity equation for royalty payments as a function of fundamentals, including imperfect intellectual property protection and differences in corporate taxation. The gravity equation is estimated with nonlinear ",
+            "journal": "REVIEW OF ECONOMICS AND STATISTICS",
+            "year": 2026,
+            "score": 0.6227
+          },
+          {
+            "ut": "WOS:001715033000001",
+            "title": "Competition, complexity, and security design: evidence from retail investment products",
+            "abstract": "We investigate the role of strategic security design in the market for retail investment products. Focusing on a dominant yet understudied design feature, we provide evidence consistent with issuers' strategic increase of product complexity to mitigate price competition. Complexity facilitates product differentiation, thereby impairing investors' ability to compare products. Because more complex p",
+            "journal": "REVIEW OF FINANCE",
+            "year": 2026,
+            "score": 0.6172
+          },
+          {
+            "ut": "WOS:001631066200001",
+            "title": "Exporting Like China: Productivity, Market Demand, and Labor Frictions",
+            "abstract": "This paper studies Chinese firms' export status, distinguishing state and privately controlled enterprises. A dynamic model of export decisions is estimated by ownership types. The estimated models capture distinctive differences between ownership types including the productivity gap between exporters and nonexporters, the interaction between domestic and foreign sales, the skewed distribution of ",
+            "journal": "INTERNATIONAL ECONOMIC REVIEW",
+            "year": 2026,
+            "score": 0.6144
+          },
+          {
+            "ut": "WOS:001722105500001",
+            "title": "Strategic adaptations to competition: Supplier investment shifts following import tariff cuts",
+            "abstract": "This paper examines the effects of increased foreign competition on suppliers' choice of relationship-specific investments (RSI). Using import tariff reductions as an exogenous shock, we find that in response to heightened competition, suppliers reallocate their investments from long-term R&D expenses to short-term trade credit, suggesting that they balance the need to retain key customers and mit",
+            "journal": "JOURNAL OF CORPORATE FINANCE",
+            "year": 2026,
+            "score": 0.6136
+          },
+          {
+            "ut": "WOS:001662581800001",
+            "title": "Market power and global public goods",
+            "abstract": "A global monopoly supplier country of green goods which are essential for the provision of global environmental public goods optimally subsidizes the export of such goods in an interior contribution equilibrium. This is not counterbalanced by an incentive to improve the terms-of-trade, since any price-induced transfers are off-set by contribution adjustments. By the same logic, a subsidy is costle",
+            "journal": "EUROPEAN ECONOMIC REVIEW",
+            "year": 2026,
+            "score": 0.6119
+          },
+          {
+            "ut": "WOS:001619314200002",
+            "title": "Securing technological leadership? The cost of export controls on firms☆",
+            "abstract": "To safeguard its technological leadership, the U.S. has restricted domestic suppliers from exporting cutting-edge technologies to selected Chinese firms. Domestic firms affected by these export controls halt sales to Chinese customers, as intended, but struggle to establish new relations with alternative customers domestically or in politically aligned regions. Consequently, domestic suppliers exp",
+            "journal": "JOURNAL OF FINANCIAL ECONOMICS",
+            "year": 2026,
+            "score": 0.6107
+          }
+        ],
+        "news": [
+          {
+            "date": "2022-02-08",
+            "title": "产业转移拓展制造业新空间",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "构建完整产业链条  近年来，各国围绕产业链供应链全球化与区域化、多元化与本土化、脱钩与反脱钩等展开激烈博弈，我国产业链面临的断链风险明显上升。国家工业信息安全发展研究中心党委书记蒋艳表示，《意见》的出台对于构建完整产业链条，增强产业链供应链韧性具有重要意义。以湖南为例，近年来，该省已初步形成较为完备的加工制造业体系，长株潭城市群是六大国家综合性高技术产业基地之一，工程机械、轨道交通、有色金属等先进",
+            "url": "http://finance.people.com.cn/n1/2022/0208/c1004-32347660.html",
+            "score": 0.6374
+          },
+          {
+            "date": "2026-11-26",
+            "title": "推动科产深度融合，做大做强先进制造业",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "科技日报",
+            "abstract": "2025年企业研发经费占全社会比例达77.4%，企业发明专利占全社会70%以上。信息通信、装备制造等领域一批领军企业挺进创新“无人区”。 三是科技成果转化服务体系日益完善。制造业中试服务能力加快跃升，中试平台梯队初步建成，全国中试服务网络纵深拓展。",
+            "url": "http://finance.people.com.cn/n1/2026/1126/c1004-40840585.html",
+            "score": 0.6321
+          },
+          {
+            "date": "2022-02-19",
+            "title": "创新多，科技支撑更有力（稳字当头 稳中求进）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "2021年，我国高技术制造业增加值同比增长18.2%，工业机器人、集成电路产品产量同比分别增长44.9%和33.3%；截至2021年底，国内战略性新兴产业有效发明专利79.2万件，较“十三五”期末增加了11.4万件……“十四五”规划纲要提出的“战略性新兴产业增加值占GDP比重超过17%”等目标，正在加速落地2021年前11个月，我国规模以上工业单位增加值能耗同比下降5.5%。未来5年内，这里将力争",
+            "url": "http://finance.people.com.cn/n1/2022/0219/c1004-32355099.html",
+            "score": 0.6229
+          },
+          {
+            "date": "2022-04-21",
+            "title": "“把未知变已知，是创新的意义所在”（让市场主体更旺④）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报海外版",
+            "abstract": "“成为新兴产业的‘配套专家’”  中国新能源汽车产销量已连续7年位居全球第一。中国汽车工业协会4月11日公布的数据显示，今年一季度，全国新能源汽车产量达129.3万辆，同比增长1.4倍。  深耕专业领域、聚焦关键技术的“专精特新”中小企业，正是稳定产业链供应链的重要力量。  黄伟彬说，根据《财政部&nbsp;税务总局关于进一步完善研发费用税前加计扣除政策的公告》，制造业企业开展研发活动中实际发生的",
+            "url": "http://finance.people.com.cn/n1/2022/0421/c1004-32404346.html",
+            "score": 0.6052
+          },
+          {
+            "date": "2026-10-28",
+            "title": "以高价值专利带动高水平成果转化（亲历者说）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "（作者为清华大学物理系主任、杨振宁高等研究院教授，本报记者谷业凯采访整理）    《 人民日报 》（ 2026年10月28日 02 版）",
+            "url": "http://finance.people.com.cn/n1/2026/1028/c1004-40822807.html",
+            "score": 0.5961
+          },
+          {
+            "date": "2026-10-30",
+            "title": "石颖：围绕企业发展真需求 降低中小企业用数门槛",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网",
+            "abstract": "通过我的观察，今年可能有三个方面的明显变化：第一，以前很多商贸赛道的数据，是在一个企业集团内部自行消化的。今年我观察到很多项目，是把这些数据集聚到产业集群内部，通过这样的变化赋能中小企业的产业链条，包括产业集群内部的企业生态。第二，过去的很多项目，更多考虑的是降成本、增效率、节省人工等方面。而今年“出海”是一个非常高频的词，赋能企业出海成为突出的需求。第三，有一些后付费模式的探索。以往我们更多考虑",
+            "url": "http://finance.people.com.cn/n1/2026/1030/c1004-40824531.html",
+            "score": 0.5927
+          },
+          {
+            "date": "2026-11-03",
+            "title": "“十五五”末我国新兴支柱产业产值有望超10万亿元",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "新华社",
+            "abstract": "我国新兴支柱产业已有相当规模，去年产值接近6万亿元，每一个产业都基本形成比较完整的产业链供应链。各产业研发投入高速增长，新技术新产品不断涌现。今年前三季度，集成电路产量达到4428亿块、同比增长23.3%；创新药对外技术授权交易额约1300亿美元，已接近去年全年水平。",
+            "url": "http://finance.people.com.cn/n1/2026/1103/c1004-40826979.html",
+            "score": 0.5914
+          },
+          {
+            "date": "2022-05-10",
+            "title": "工信部：推动一批新药研发和产业化 力争在部分领域“并跑”“领跑”",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网",
+            "abstract": "在国家发展改革委今日举行的专题发布会上，工业和信息化部消费品工业司副司长周健表示，下一步将会同有关部门，立足新发展阶段，贯彻新发展理念，全面提高医药产业现代化水平。其中鼓励产学研医深度融合，推动一批新药、新型医疗器械研发和产业化，力争在部分领域实现“并跑”乃至“领跑”。  一是加快前沿技术发展。把握全球生物技术加速迭代的新趋势，加强前沿和原始创新领域布局，从“跟随式”创新向“引领式”创新迈进。坚持",
+            "url": "http://finance.people.com.cn/n1/2022/0510/c1004-32418537.html",
+            "score": 0.5907
+          }
+        ],
+        "policy": [
+          {
+            "date": "2022-02-08",
+            "title": "产业转移拓展制造业新空间",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "构建完整产业链条  近年来，各国围绕产业链供应链全球化与区域化、多元化与本土化、脱钩与反脱钩等展开激烈博弈，我国产业链面临的断链风险明显上升。国家工业信息安全发展研究中心党委书记蒋艳表示，《意见》的出台对于构建完整产业链条，增强产业链供应链韧性具有重要意义。以湖南为例，近年来，该省已初步形成较为完备的加工制造业体系，长株潭城市群是六大国家综合性高技术产业基地之一，工程机械、轨道交通、有色金属等先进",
+            "url": "http://finance.people.com.cn/n1/2022/0208/c1004-32347660.html",
+            "score": 0.6374
+          },
+          {
+            "date": "2022-02-19",
+            "title": "创新多，科技支撑更有力（稳字当头 稳中求进）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "2021年，我国高技术制造业增加值同比增长18.2%，工业机器人、集成电路产品产量同比分别增长44.9%和33.3%；截至2021年底，国内战略性新兴产业有效发明专利79.2万件，较“十三五”期末增加了11.4万件……“十四五”规划纲要提出的“战略性新兴产业增加值占GDP比重超过17%”等目标，正在加速落地2021年前11个月，我国规模以上工业单位增加值能耗同比下降5.5%。未来5年内，这里将力争",
+            "url": "http://finance.people.com.cn/n1/2022/0219/c1004-32355099.html",
+            "score": 0.6229
+          },
+          {
+            "date": "2022-04-21",
+            "title": "“把未知变已知，是创新的意义所在”（让市场主体更旺④）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报海外版",
+            "abstract": "“成为新兴产业的‘配套专家’”  中国新能源汽车产销量已连续7年位居全球第一。中国汽车工业协会4月11日公布的数据显示，今年一季度，全国新能源汽车产量达129.3万辆，同比增长1.4倍。  深耕专业领域、聚焦关键技术的“专精特新”中小企业，正是稳定产业链供应链的重要力量。  黄伟彬说，根据《财政部&nbsp;税务总局关于进一步完善研发费用税前加计扣除政策的公告》，制造业企业开展研发活动中实际发生的",
+            "url": "http://finance.people.com.cn/n1/2022/0421/c1004-32404346.html",
+            "score": 0.6052
+          },
+          {
+            "date": "2022-05-10",
+            "title": "工信部：推动一批新药研发和产业化 力争在部分领域“并跑”“领跑”",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网",
+            "abstract": "在国家发展改革委今日举行的专题发布会上，工业和信息化部消费品工业司副司长周健表示，下一步将会同有关部门，立足新发展阶段，贯彻新发展理念，全面提高医药产业现代化水平。其中鼓励产学研医深度融合，推动一批新药、新型医疗器械研发和产业化，力争在部分领域实现“并跑”乃至“领跑”。  一是加快前沿技术发展。把握全球生物技术加速迭代的新趋势，加强前沿和原始创新领域布局，从“跟随式”创新向“引领式”创新迈进。坚持",
+            "url": "http://finance.people.com.cn/n1/2022/0510/c1004-32418537.html",
+            "score": 0.5907
+          }
+        ],
+        "queries": [
+          "地缘政治 供应链重组 关键零部件 专利布局",
+          "贸易碎片化 关键化工原料 供应链回流 知识产权",
+          "供应链脱钩 产业自主可控 专利技术发展"
+        ]
+      }
+    },
+    {
+      "rank": 7,
+      "key": "round_1-H-20",
+      "domain_id": "H",
+      "domain_name": "地方债与承销中介",
+      "title": "Information Opacity and the Negotiation Power in Local Issuance",
+      "abstract": "The true determinant of local bond pricing is not the quantifiable level of current distress, but the *opacity* of the negotiation process itself. We argue that intermediaries gain outsized rents not from managing risk, but from exploiting the information asymmetry created by opaque deal structuring. Our dataset combines granular text features extracted from draft prospectus documents (beyond simple sentiment) with the resulting local bond yields. The core explanatory variable is the 'Complexity Index,' which quantifies the structural and linguistic density of the prospectus (e.g., using metrics like the average sentence length, the ratio of legal citations to operational descriptions, and the number of nested clauses). We utilize a Regression Discontinuity Design (RDD), identifying a sharp break in the relationship between complexity and yields around a critical administrative threshold in the required disclosure level. Our counter-intuitive result is that *increased complexity*—specifically, highly verbose and technically nested legal language—is associated with a statistically significant *lower* required yield. This suggests that complexity functions as a mechanism of 'information opacity,' which intermediaries exploit to minimize perceived risk for the local issuer, essentially transferring costs from the financial market back onto the central governing body's tolerance for ambiguity. Policymakers must mandate simplified, standardized disclosure frameworks that prioritize clarity and operational accountability over legal verbosity to dismantle the source of intermediary rent-seeking.",
+      "composite": 0.4719,
+      "score_p1": 91.0,
+      "score_p2": 84.0,
+      "feasibility": 0.6,
+      "lit_max_sim": 0.6539,
+      "news_hits": 8,
+      "policy_hits": 5,
+      "final": {
+        "id": "round_1-H-20",
+        "total": 96,
+        "rank": 8,
+        "scores": {
+          "重要性": 16,
+          "反直觉": 18,
+          "识别": 18,
+          "数据": 16,
+          "机制": 16,
+          "政策": 18,
+          "尺度": 10
+        },
+        "verdict": "强推|顶刊级",
+        "one_line": "债券定价的真正决定因素不是风险水平，而是信息披露的复杂性。",
+        "key": "round_1-H-20"
+      },
+      "evidence": {
+        "literature": [
+          {
+            "ut": "WOS:001689798600001",
+            "title": "Estimating a conditional density ratio model for asset returns and option demand",
+            "abstract": "Option-implied risk-neutral densities are widely used for constructing forward-looking risk measures. Meanwhile, risk aversion introduces a multiplicative pricing kernel between the risk-neutral and true conditional densities of the underlying asset's return. This paper proposes a simple local estimator of the pricing kernel based on inverse density weighting. We characterize the asymptotic bias a",
+            "journal": "JOURNAL OF ECONOMETRICS",
+            "year": 2026,
+            "score": 0.6539
+          },
+          {
+            "ut": "WOS:001646078200001",
+            "title": "Expectation-driven term structure of equity and bond yields",
+            "abstract": "This paper develops a noisy-information equilibrium model to study how subjective expectations shape the joint dynamics of equity and bond yields. In our framework, movements in asset yields are driven by subjective expectations of dividend and GDP growth, rather than time-varying risk premia. A dual-component dividend structure, together with belief distortions, generates key asset-pricing facts:",
+            "journal": "JOURNAL OF MONETARY ECONOMICS",
+            "year": 2026,
+            "score": 0.6346
+          },
+          {
+            "ut": "WOS:001724493600001",
+            "title": "Raising Bond Capital in Segmented Markets",
+            "abstract": "The difference between corporate bond yields at issuance and in secondary markets, the \"issuance premium,\" spikes in bad times, raising firms' capital costs. Using new bond-level data and high-frequency variation in bond supply and demand, I estimate a model of primary markets with imperfectly elastic investors, endogenous bond supply, and underwriter frictions that quantifies drivers of issuance ",
+            "journal": "REVIEW OF FINANCIAL STUDIES",
+            "year": 2026,
+            "score": 0.62
+          },
+          {
+            "ut": "WOS:001607621900001",
+            "title": "Implicit extrapolation and the beliefs channel of investment demand",
+            "abstract": "We document implicit extrapolation in investment decision-making that exceeds the extrapolation inferable from stated expectations. Locally experienced returns predict individual real-estate investment decisions even conditional on an investor's forecasted home-price growth and risk aversion. Moreover, estimates of this experience effect on investment are larger than implied by the combined effect",
+            "journal": "JOURNAL OF FINANCIAL ECONOMICS",
+            "year": 2026,
+            "score": 0.6196
+          },
+          {
+            "ut": "WOS:001558713200001",
+            "title": "Identification of smooth ambiguity",
+            "abstract": "Individuals behave differently when they know the objective probability of events and when they do not. The smooth ambiguity model accommodates both ambiguity (uncertainty) and risk. We consider an individual who trades financial assets to maximize a smooth ambiguity utility over two dates. For an incomplete, competitive asset market, we give sufficient conditions for consumption and asset demand ",
+            "journal": "ECONOMIC THEORY",
+            "year": 2026,
+            "score": 0.6156
+          },
+          {
+            "ut": "WOS:001603413700001",
+            "title": "What Problem Do Intermediaries Solve? Evidence From Real Estate Markets",
+            "abstract": "We study intermediation in the housing market. Using data from an online platform utilized by real estate agents to generate leads, we identify exogenous intermediary attention arising from the quasi-randomized ordering of potential listings. Greater intermediary attention leads to an increased probability of listing with an agent and selling quickly, and a higher transaction price. The listing an",
+            "journal": "REVIEW OF FINANCIAL STUDIES",
+            "year": 2026,
+            "score": 0.6147
+          },
+          {
+            "ut": "WOS:001626047500001",
+            "title": "Decomposing informed trading in equity options",
+            "abstract": "We develop a multi-asset model to decompose informed trading into the components concerning the underlying stock-value and the volatility in equity options. We isolate the stock-value and volatility components by characterizing their distinct intraday price responses in contracts with different option deltas and vegas, respectively. The stock-value (volatility) component represents on average 41 %",
+            "journal": "JOURNAL OF ECONOMETRICS",
+            "year": 2026,
+            "score": 0.6103
+          },
+          {
+            "ut": "WOS:001788849800001",
+            "title": "Information, prices and buyer entry",
+            "abstract": "Conventional wisdom suggests that information transparency about prices lowers prices and markups by intensifying seller competition. We show that, when buyer entry is endogenous, this relationship depends on the price measure under consideration. Information transparency may attract additional buyers and intensify demand-side competition, which can raise the price and the markup charged by seller",
+            "journal": "EUROPEAN ECONOMIC REVIEW",
+            "year": 2026,
+            "score": 0.6101
+          }
+        ],
+        "news": [
+          {
+            "date": "2026-12-01",
+            "title": "房地产地方债，风险防线更牢（经济新方位·八大重点任务看落实）",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "本期统筹：陈 震    《 人民日报 》（ 2026年12月01日 02 版） 相关新闻： 74.8%，内需贡献率怎么看（经济新方位·八大重点任务看落实） 新动能是一步一步闯出来的（经济新方位·八大重点任务看落实） 用改革的办法解决发展中的问题（经济新方位·八大重点任务看落实） “外企用脚投票中国”的市场逻辑",
+            "url": "http://finance.people.com.cn/n1/2026/1201/c1004-40843267.html",
+            "score": 0.5586
+          },
+          {
+            "date": "2022-05-16",
+            "title": "让期货市场更好服务实体经济（财经观）",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "举例说，如果一家苹果加工企业购买了苹果期货合约，锁定了原料成本价格，那么产业链上游果农来年的订单将不会萎缩，下游消费者也不会因企业成本骤增而面临物价上涨——通过期货交易进行套期保值，企业能有效规避现货市场价格波动风险，使产业链条上的相关参与者获益。  《 人民日报 》（ 2022年05月16日 18 版）",
+            "url": "http://finance.people.com.cn/n1/2022/0516/c1004-32422088.html",
+            "score": 0.5272
+          },
+          {
+            "date": "2022-03-20",
+            "title": "房地产市场平稳发展有基础 不对称复苏格局显现",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "经济日报",
+            "abstract": "去年下半年以来，受多重因素影响，房地产市场出现下行态势。今年以来，各方共同努力持续稳地价、稳房价、稳预期，楼市呈现企稳复苏态势，目前市场分化趋势明显。  近日，国务院金融委召开专题会议提出，关于房地产企业，要及时研究和提出有力有效的防范化解风险应对方案，提出向新发展模式转型的配套措施。今年以来，不少城市从满足购房者合理住房需求出发，根据实际情况出台或调整具体调控措施。包括放宽限购、取消“认房又认贷",
+            "url": "http://finance.people.com.cn/n1/2022/0320/c1004-32379129.html",
+            "score": 0.5147
+          },
+          {
+            "date": "2022-05-09",
+            "title": "因地制宜优化住房信贷政策",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "中国经济网",
+            "abstract": "因此，多年来我国一直着力平衡稳增长、调结构的关系，因城施策优化住房信贷政策，以期提升政策的精准度。目前，全国各地已根据自身实际情况，在首付比例、贷款利率方面执行差异化措施。  优化住房信贷政策，要坚持底线思维，落实“房住不炒”定位。今年3月份以来，全国已有100多个城市的银行自主下调了房贷利率，平均幅度在20个到60个基点不等。此前，多地银行执行的房贷利率水平均高于全国的监管底线要求，此次适度回调",
+            "url": "http://finance.people.com.cn/n1/2022/0509/c1004-32417505.html",
+            "score": 0.5115
+          },
+          {
+            "date": "2026-11-06",
+            "title": "周小平：多元数据融合，驱动城市治理从“被动响应”迈向“主动服务”",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网",
+            "abstract": "与去年相比，今年城市治理领域的参赛项目呈现出哪些新特点？ 周小平：今年主要有三个特点。 第一，更加关注数据本身的价值。在已有平台建设的基础上，今年的参赛项目更加重视数据如何支撑具体业务、解决实际问题，数据要素开发利用的意识进一步增强。 第二，更加重视数据流通与价值实现。如何通过合理的商业模式，让数据流动起来、产生更多价值，成为今年参赛项目的重要关注点。例如，有的项目探索将城市治理相关数据用于保险服",
+            "url": "http://finance.people.com.cn/n1/2026/1106/c1004-40829245.html",
+            "score": 0.5091
+          },
+          {
+            "date": "2022-03-20",
+            "title": "近期多部门相继释放积极信号 房地产市场平稳发展有基础",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "经济日报",
+            "abstract": "去年下半年以来，受多重因素影响，房地产市场出现下行态势。今年以来，各方共同努力持续稳地价、稳房价、稳预期，楼市呈现企稳复苏态势，目前市场分化趋势明显。    近日，国务院金融委召开专题会议提出，关于房地产企业，要及时研究和提出有力有效的防范化解风险应对方案，提出向新发展模式转型的配套措施。今年以来，不少城市从满足购房者合理住房需求出发，根据实际情况出台或调整具体调控措施。包括放宽限购、取消“认房又",
+            "url": "http://finance.people.com.cn/n1/2022/0320/c1004-32379107.html",
+            "score": 0.5082
+          },
+          {
+            "date": "2026-10-29",
+            "title": "从“算水协同”看适配度提高（子夜走笔）",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "《 人民日报 》（ 2026年10月29日 02 版）",
+            "url": "http://finance.people.com.cn/n1/2026/1029/c1004-40823478.html",
+            "score": 0.5033
+          },
+          {
+            "date": "2021-11-09",
+            "title": "国内货币政策坚持“以我为主”",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "经济日报",
+            "abstract": "鉴于2013年引发的“缩减恐慌”，此次美联储加强了与市场的沟通。今年7月份，美联储明确表示正考虑购债规模的调整，随后市场普遍预期美联储将于年内公布Taper时间表。9月份，美联储更明确将Taper与加息“划清界限”，避免市场因此产生加息恐慌进而导致市场大幅波动。在Taper落地后，美股三大指数跳涨并创历史新高，10年期美债收益率一度重回1.6%关口，原本逼近两周多以来高位的美元指数跳水，迅速跌穿9",
+            "url": "http://finance.people.com.cn/n1/2021/1109/c1004-32277171.html",
+            "score": 0.4993
+          }
+        ],
+        "policy": [
+          {
+            "date": "2026-12-01",
+            "title": "房地产地方债，风险防线更牢（经济新方位·八大重点任务看落实）",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "本期统筹：陈 震    《 人民日报 》（ 2026年12月01日 02 版） 相关新闻： 74.8%，内需贡献率怎么看（经济新方位·八大重点任务看落实） 新动能是一步一步闯出来的（经济新方位·八大重点任务看落实） 用改革的办法解决发展中的问题（经济新方位·八大重点任务看落实） “外企用脚投票中国”的市场逻辑",
+            "url": "http://finance.people.com.cn/n1/2026/1201/c1004-40843267.html",
+            "score": 0.5586
+          },
+          {
+            "date": "2022-03-20",
+            "title": "房地产市场平稳发展有基础 不对称复苏格局显现",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "经济日报",
+            "abstract": "去年下半年以来，受多重因素影响，房地产市场出现下行态势。今年以来，各方共同努力持续稳地价、稳房价、稳预期，楼市呈现企稳复苏态势，目前市场分化趋势明显。  近日，国务院金融委召开专题会议提出，关于房地产企业，要及时研究和提出有力有效的防范化解风险应对方案，提出向新发展模式转型的配套措施。今年以来，不少城市从满足购房者合理住房需求出发，根据实际情况出台或调整具体调控措施。包括放宽限购、取消“认房又认贷",
+            "url": "http://finance.people.com.cn/n1/2022/0320/c1004-32379129.html",
+            "score": 0.5147
+          },
+          {
+            "date": "2022-05-09",
+            "title": "因地制宜优化住房信贷政策",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "中国经济网",
+            "abstract": "因此，多年来我国一直着力平衡稳增长、调结构的关系，因城施策优化住房信贷政策，以期提升政策的精准度。目前，全国各地已根据自身实际情况，在首付比例、贷款利率方面执行差异化措施。  优化住房信贷政策，要坚持底线思维，落实“房住不炒”定位。今年3月份以来，全国已有100多个城市的银行自主下调了房贷利率，平均幅度在20个到60个基点不等。此前，多地银行执行的房贷利率水平均高于全国的监管底线要求，此次适度回调",
+            "url": "http://finance.people.com.cn/n1/2022/0509/c1004-32417505.html",
+            "score": 0.5115
+          },
+          {
+            "date": "2022-03-20",
+            "title": "近期多部门相继释放积极信号 房地产市场平稳发展有基础",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "经济日报",
+            "abstract": "去年下半年以来，受多重因素影响，房地产市场出现下行态势。今年以来，各方共同努力持续稳地价、稳房价、稳预期，楼市呈现企稳复苏态势，目前市场分化趋势明显。    近日，国务院金融委召开专题会议提出，关于房地产企业，要及时研究和提出有力有效的防范化解风险应对方案，提出向新发展模式转型的配套措施。今年以来，不少城市从满足购房者合理住房需求出发，根据实际情况出台或调整具体调控措施。包括放宽限购、取消“认房又",
+            "url": "http://finance.people.com.cn/n1/2022/0320/c1004-32379107.html",
+            "score": 0.5082
+          },
+          {
+            "date": "2021-11-09",
+            "title": "国内货币政策坚持“以我为主”",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "经济日报",
+            "abstract": "鉴于2013年引发的“缩减恐慌”，此次美联储加强了与市场的沟通。今年7月份，美联储明确表示正考虑购债规模的调整，随后市场普遍预期美联储将于年内公布Taper时间表。9月份，美联储更明确将Taper与加息“划清界限”，避免市场因此产生加息恐慌进而导致市场大幅波动。在Taper落地后，美股三大指数跳涨并创历史新高，10年期美债收益率一度重回1.6%关口，原本逼近两周多以来高位的美元指数跳水，迅速跌穿9",
+            "url": "http://finance.people.com.cn/n1/2021/1109/c1004-32277171.html",
+            "score": 0.4993
+          }
+        ],
+        "queries": [
+          "Information Opacity and the Negotiation Power in Local Issuance. The true determinant of local bond pricing is not the quantifiable level of current distress, but the *opacity* of the negotiation process itself. We argue that intermediaries gain outsized rents not from managing risk, but from exploiting the information asymmetry created by opaque deal structuring. Our dataset combines granular text features extracted from draft prospectus documents (beyond simple sentiment) with the resulting local bond yields. The core explanatory variable is the 'Complexity Index,' which quantifies the structural and linguistic density of the prospectus (e.g., using metri"
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "key": "round_2-E-3",
+      "domain_id": "E",
+      "domain_name": "高校科研与成果转化",
+      "title": "Regulatory Friction and Technology Adoption Pathways",
+      "abstract": "We conventionally assume that technical breakthroughs are bottlenecked by market demand, but we argue that emerging, complex regulatory frameworks—such as new standards for data provenance or localized AI governance rules—are the true friction point, dictating the commercial viability pathway of academic research. We focus on high-stakes, data-intensive fields (e.g., medical AI) and construct a 'Regulatory Complexity Index' (RCI) for various jurisdictions based on the volume and novelty of enforceable compliance regulations. Using a staggered Difference-in-Differences (DID) design, where the timing and scope of regulation changes serve as our treatment, we examine the commercialization speed of academic prototypes. Our counter-intuitive finding is that while high RCI initially slows down time-to-market, it ultimately enables a *more stable and sustained* revenue stream for commercialized technology compared to operating in low-regulation environments. This suggests that controlled regulatory friction, by forcing researchers to incorporate compliance-by-design from the outset, improves the long-term market fit and resilience of the technology. Policy efforts should thus focus on creating structured, 'sandbox' regulatory environments to guide deep tech commercialization.",
+      "composite": 0.4183,
+      "score_p1": 87.0,
+      "score_p2": 90.0,
+      "feasibility": 0.6,
+      "lit_max_sim": 0.6777,
+      "news_hits": 8,
+      "policy_hits": 2,
+      "final": {
+        "id": "round_2-E-3",
+        "total": 95,
+        "rank": 9,
+        "scores": {
+          "重要性": 16,
+          "反直觉": 17,
+          "识别": 18,
+          "数据": 16,
+          "机制": 16,
+          "政策": 17,
+          "尺度": 10
+        },
+        "verdict": "强推|顶刊级",
+        "one_line": "监管摩擦不是障碍，而是提升技术长期韧性和市场适应性的必要结构性要求。",
+        "key": "round_2-E-3"
+      },
+      "evidence": {
+        "literature": [
+          {
+            "ut": "WOS:001675097000001",
+            "title": "Heterogeneous innovations and growth under imperfect technology spillovers",
+            "abstract": "We study how frictions in learning others' technology, termed \"imperfect technology spillovers,\" impact firm innovation strategies and the aggregate economy through changes in innovation composition. We develop an endogenous growth model that generates strategic innovation decisions, where multi-product firms improve their products via own-innovation and enter new product markets through creative ",
+            "journal": "JOURNAL OF MONETARY ECONOMICS",
+            "year": 2026,
+            "score": 0.6777
+          },
+          {
+            "ut": "WOS:001698756200002",
+            "title": "Regulatory Incentives for Innovation: The FDA's Breakthrough Therapy Designation",
+            "abstract": "Regulators of new products confront a trade-off between speeding a product to market and collecting additional product quality information. The FDA's Breakthrough Therapy Designation (BTD) provides an opportunity to understand if regulators can use new policy to innovate around this trade-off. We find that the BTD program shortened clinical development times by 23% and did not affect the ex post s",
+            "journal": "REVIEW OF ECONOMICS AND STATISTICS",
+            "year": 2026,
+            "score": 0.6185
+          },
+          {
+            "ut": "WOS:001642367100001",
+            "title": "Is it AI or data that drives firm market power?",
+            "abstract": "The technology revolution is transforming firm and industry dynamics, yet the roots of firm dominance in the modern economy remain unclear. Is industry dynamism driven by compute capabilities (AI), access to data, or the interaction between them? We develop a dynamic model in which firms gain knowledge from raw data using AI, but face \"informational entropy\": without sufficient AI, more raw data l",
+            "journal": "JOURNAL OF MONETARY ECONOMICS",
+            "year": 2026,
+            "score": 0.6155
+          },
+          {
+            "ut": "WOS:001722105500001",
+            "title": "Strategic adaptations to competition: Supplier investment shifts following import tariff cuts",
+            "abstract": "This paper examines the effects of increased foreign competition on suppliers' choice of relationship-specific investments (RSI). Using import tariff reductions as an exogenous shock, we find that in response to heightened competition, suppliers reallocate their investments from long-term R&D expenses to short-term trade credit, suggesting that they balance the need to retain key customers and mit",
+            "journal": "JOURNAL OF CORPORATE FINANCE",
+            "year": 2026,
+            "score": 0.6145
+          },
+          {
+            "ut": "WOS:001715033000001",
+            "title": "Competition, complexity, and security design: evidence from retail investment products",
+            "abstract": "We investigate the role of strategic security design in the market for retail investment products. Focusing on a dominant yet understudied design feature, we provide evidence consistent with issuers' strategic increase of product complexity to mitigate price competition. Complexity facilitates product differentiation, thereby impairing investors' ability to compare products. Because more complex p",
+            "journal": "REVIEW OF FINANCE",
+            "year": 2026,
+            "score": 0.6141
+          },
+          {
+            "ut": "WOS:001696289400001",
+            "title": "Forgone innovation: regulation as pruning of the adjacent possible",
+            "abstract": "Standard regulatory analysis tallies static costs and benefits within a fixed opportunity set. We show why that view can miss dynamic losses that arise when rules change, which combinations innovators can plausibly explore. Using the Theory of the Adjacent Possible (TAP), we model regulation as acting on three levers: (1) subtraction from the usable stock of building blocks, (2) frictions that low",
+            "journal": "EUROPEAN ECONOMIC REVIEW",
+            "year": 2026,
+            "score": 0.6127
+          },
+          {
+            "ut": "WOS:001716474300001",
+            "title": "A traffic-jam theory of growth",
+            "abstract": "We investigate the growth-finance nexus in an endogenous growth model with search frictions and congestion effects in credit and innovation markets. The interaction between these two frictions generates a non-monotonic, inverted-U relationship between financial development and growth. Financial development exerts two opposing forces: a direct positive finance channel by easing access to funding an",
+            "journal": "JOURNAL OF MONETARY ECONOMICS",
+            "year": 2026,
+            "score": 0.6091
+          },
+          {
+            "ut": "WOS:001744107800001",
+            "title": "The impact of price dispersion on R&D network formation",
+            "abstract": "We develop a two-stage oligopoly model of price competition in markets with both informed and uninformed (captive) consumers. The model introduces a novel mechanism through which interfirm collaborative R&D influences market outcomes. In particular, the second stage of the game where firms set prices is a supermodular game allowing us to analyze strategic complementarities in pricing behavior. We ",
+            "journal": "ECONOMIC THEORY",
+            "year": 2026,
+            "score": 0.6089
+          }
+        ],
+        "news": [
+          {
+            "date": "2022-03-17",
+            "title": "要论AI应用影响 这五大行业首当其冲",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "科技日报",
+            "abstract": "不可否认的是，人工智能在2021年取得了巨大的进步。有专家指出，2022年人工智能领域的关键进步不一定来自技术本身，而更多来自技术的利用和运作方式。美国《福布斯》双周刊网站在近日报道中，列出了人工智能和机器学习将产生重大影响的五大领域：能源、医疗保健、航空航天、供应链和建筑。从预测疫情的发展势头到医疗资源的供应情况，再到精简患者的护理流程，前几年启动的人工智能应用计划将在2022年发挥重大作用。 ",
+            "url": "http://finance.people.com.cn/n1/2022/0317/c1004-32377226.html",
+            "score": 0.6125
+          },
+          {
+            "date": "2022-04-06",
+            "title": "研究显示：未来十年数字技术将与医疗深度融合",
+            "column": "科技",
+            "topic": "科技",
+            "source": "人民网",
+            "abstract": "调研结果表明，未来十年，数字技术将与医疗深度融合，数字医疗技术将为医护人员的诊疗决策提供重要支撑。在多种数字化技术中，大数据和人工智能备受关注。",
+            "url": "http://finance.people.com.cn/n1/2022/0406/c1004-32392550.html",
+            "score": 0.6115
+          },
+          {
+            "date": "2022-01-05",
+            "title": "专家解读｜加强算法安全科研攻关 推进算法综合治理",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "中国网信网",
+            "abstract": "随着人工智能、大数据等新型信息技术的快速发展，算法与互联网信息服务深度融合，为用户提供个性化、精准化、智能化的信息服务。《规定》是目前我国针对互联网信息服务算法推荐出台的最为系统的专门性部门规章，为规范互联网信息服务算法推荐活动、促进互联网信息服务健康发展、推进网络空间治理提供了重要的制度保障，意义重大，影响深远。    《规定》要求具有舆论属性或者社会动员能力的算法推荐服务提供者通过互联网信息服",
+            "url": "http://finance.people.com.cn/n1/2022/0105/c1004-32324785.html",
+            "score": 0.6092
+          },
+          {
+            "date": "2022-05-11",
+            "title": "差异化金融监管为企业纾困",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "中国经济网",
+            "abstract": "笔者注意到，今年以来，监管部门出台的多份监管文件均涉及差异化监管的内容，如银保监会1月份发布的《银行保险机构关联交易管理办法》，2月印发的《融资租赁公司非现场监管规程》都有差异化监管的相关规定。  当前，进一步加快推动差异化监管，对于纾困企业有着积极的现实意义。差异化监管有助于提高金融服务效率。最为典型的例子——普惠金融业务在近年来取得突飞猛进的发展，正是在差异化监管的推动下实现的。在各方推动下，",
+            "url": "http://finance.people.com.cn/n1/2022/0511/c1004-32419212.html",
+            "score": 0.6039
+          },
+          {
+            "date": "2022-01-30",
+            "title": "各地掀起新一轮数据立法热潮 数字经济立下规矩谋未来",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "2022年1月1日起，不少地方制定出台的有关数据领域的条例生效施行，如《上海市数据条例》《深圳经济特区数据条例》《山东省大数据发展促进条例》等。这是我国数据安全法、个人信息保护法实施后，数据领域引人关注的“开年大事”。    2020年4月，中共中央、国务院公布《关于构建更加完善的要素市场化配置体制机制的意见》，将数据与土地、劳动力、资本、技术并列，并明确提出“引导培育大数据交易市场，依法合规开展",
+            "url": "http://finance.people.com.cn/n1/2022/0130/c1004-32343658.html",
+            "score": 0.5995
+          },
+          {
+            "date": "2022-03-25",
+            "title": "基因编辑人工智能等科研有了“红线”和“底线”",
+            "column": "科技",
+            "topic": "科技",
+            "source": "新华社",
+            "abstract": "重点领域：生命科学、医学、人工智能等  近年来，基因编辑技术、人工智能技术、辅助生殖技术等前沿科技迅猛发展，在给人类带来福祉的同时，也不断挑战人类的伦理底线和价值尺度。  科技创新必须伦理先行。",
+            "url": "http://finance.people.com.cn/n1/2022/0325/c1004-32384024.html",
+            "score": 0.5974
+          },
+          {
+            "date": "2026-11-28",
+            "title": "推进人工智能辅助科研规范有序发展",
+            "column": "科技",
+            "topic": "科技",
+            "source": "光明日报",
+            "abstract": "从选题构思、研究设计、资料分析到成果产出，人工智能在推动效率跃升的同时，也带来知识产权归属模糊、责任认定不清、合理边界不明等难题，亟待现有的学术规范、责任归属与评价体系作出回应。 人工智能辅助科研的知识产权属于谁 人工智能辅助科研最直接的法律冲击，体现在对成果作品知识产权的认定与归属上。科研人员借助人工智能进行科学研究已成常态，但由此产生的科研成果能否获得专利权、著作权，尚缺乏明确的法律规则。 针",
+            "url": "http://finance.people.com.cn/n1/2026/1128/c1004-40842071.html",
+            "score": 0.5971
+          },
+          {
+            "date": "2026-11-06",
+            "title": "周小平：多元数据融合，驱动城市治理从“被动响应”迈向“主动服务”",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网",
+            "abstract": "与去年相比，今年城市治理领域的参赛项目呈现出哪些新特点？ 周小平：今年主要有三个特点。 第一，更加关注数据本身的价值。在已有平台建设的基础上，今年的参赛项目更加重视数据如何支撑具体业务、解决实际问题，数据要素开发利用的意识进一步增强。 第二，更加重视数据流通与价值实现。如何通过合理的商业模式，让数据流动起来、产生更多价值，成为今年参赛项目的重要关注点。例如，有的项目探索将城市治理相关数据用于保险服",
+            "url": "http://finance.people.com.cn/n1/2026/1106/c1004-40829245.html",
+            "score": 0.5952
+          }
+        ],
+        "policy": [
+          {
+            "date": "2022-05-11",
+            "title": "差异化金融监管为企业纾困",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "中国经济网",
+            "abstract": "笔者注意到，今年以来，监管部门出台的多份监管文件均涉及差异化监管的内容，如银保监会1月份发布的《银行保险机构关联交易管理办法》，2月印发的《融资租赁公司非现场监管规程》都有差异化监管的相关规定。  当前，进一步加快推动差异化监管，对于纾困企业有着积极的现实意义。差异化监管有助于提高金融服务效率。最为典型的例子——普惠金融业务在近年来取得突飞猛进的发展，正是在差异化监管的推动下实现的。在各方推动下，",
+            "url": "http://finance.people.com.cn/n1/2022/0511/c1004-32419212.html",
+            "score": 0.6039
+          },
+          {
+            "date": "2022-01-30",
+            "title": "各地掀起新一轮数据立法热潮 数字经济立下规矩谋未来",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "2022年1月1日起，不少地方制定出台的有关数据领域的条例生效施行，如《上海市数据条例》《深圳经济特区数据条例》《山东省大数据发展促进条例》等。这是我国数据安全法、个人信息保护法实施后，数据领域引人关注的“开年大事”。    2020年4月，中共中央、国务院公布《关于构建更加完善的要素市场化配置体制机制的意见》，将数据与土地、劳动力、资本、技术并列，并明确提出“引导培育大数据交易市场，依法合规开展",
+            "url": "http://finance.people.com.cn/n1/2022/0130/c1004-32343658.html",
+            "score": 0.5995
+          }
+        ],
+        "queries": [
+          "监管框架 医疗人工智能 技术商业化路径 影响研究",
+          "数据合规要求 AI治理 产业落地 政策冲击与商业化速度",
+          "监管复杂性指数 科技创新 商业化可持续性 政策法规影响"
+        ]
+      }
+    },
+    {
+      "rank": 8,
+      "key": "round_4-J-3",
+      "domain_id": "J",
+      "domain_name": "文本、叙事与宏观—市场预测",
+      "title": "Semiconductor Supply Chain Narratives and Global Inflation",
+      "abstract": "Global commodity price fluctuations are often predicted by geopolitical shocks, yet a more localized and predictive force is the narrative tension within critical supply chains. This paper tests whether textual evidence of physical resource bottlenecks—specifically those related to semiconductors and advanced manufacturing inputs—precedes and predicts elevated core inflation metrics. We build a 'Supply Constraint Index' by analyzing specialized texts from industry reports, trade journals, and freight data providers. This index quantifies narrative features like scarcity claims, transit delays, and geopolitical choke points mentioned alongside specific physical inputs. We use a time-varying panel regression model, treating sharp spikes in the 'Supply Constraint Index' as a predictive shock, predicting changes in core PPI and CPI across major economies. Our counter-intuitive finding is that the explicit *language* of physical constraint and fragility, even when not yet resulting in visible price spikes, is a superior predictor of persistent, broad-based core inflation than traditional monetary policy indicators. The mechanism is that deep-seated physical friction shifts the entire cost curve of production, leading to cost-push inflation that monetary policy is ill-equipped to handle. This advises policymakers and industrial investors to prioritize monitoring real-time, high-frequency textual evidence of physical supply chain health, rather than solely relying on lagged macroeconomic data.",
+      "composite": 0.3704,
+      "score_p1": 85.0,
+      "score_p2": 90.0,
+      "feasibility": 0.6,
+      "lit_max_sim": 0.6643,
+      "news_hits": 8,
+      "policy_hits": 5,
+      "final": {
+        "id": "round_4-J-3",
+        "total": 95,
+        "rank": 10,
+        "scores": {
+          "重要性": 16,
+          "反直觉": 17,
+          "识别": 17,
+          "数据": 16,
+          "机制": 16,
+          "政策": 16,
+          "尺度": 10
+        },
+        "verdict": "强推|顶刊级",
+        "one_line": "关于物理约束的叙事张力，比传统的宏观经济指标更能预测核心通胀的持续性。",
+        "key": "round_4-J-3"
+      },
+      "evidence": {
+        "literature": [
+          {
+            "ut": "WOS:001698756200001",
+            "title": "The Origins of Monetary Policy Disagreement: The Role of Supply and Demand Shocks",
+            "abstract": "We investigate how dissent in the Federal Open Market Committee (FOMC) is affected by structural macroeconomic shocks obtained using a medium-scale dynamic stochastic general equilibrium model. We find that dissent is less (more) frequent when demand (supply) shocks are the predominant source of inflation fluctuations. In addition, supply shocks are found to raise private sector forecasting uncert",
+            "journal": "REVIEW OF ECONOMICS AND STATISTICS",
+            "year": 2026,
+            "score": 0.6643
+          },
+          {
+            "ut": "WOS:001736222300001",
+            "title": "Monetary policy trade-offs amid global supply chain disruptions",
+            "abstract": "The COVID-19 pandemic led to unprecedented disruptions in global supply chains (GSC), coupled with large fiscal stimulus. This paper employs a proxy structural VAR model to examine GSC shocks, the Federal Reserve's response, and their propagation under two counterfactual policy rules. Large fiscal stimulus amplifies inflation while cushioning the downturn from GSC shocks. Historically, the Fed has",
+            "journal": "JOURNAL OF MONETARY ECONOMICS",
+            "year": 2026,
+            "score": 0.6624
+          },
+          {
+            "ut": "WOS:001632169200001",
+            "title": "Do geopolitical risks raise or lower inflation?",
+            "abstract": "Do geopolitical risks raise or lower inflation? Using a unique dataset containing historical macroeconomic data since 1900 for 44 economies, we find that geopolitical risks foreshadow high inflation, with the intensity of this effect differing across countries and historical periods. The rise in inflation is accompanied by lower economic activity; an increase in military spending, public debt, and",
+            "journal": "JOURNAL OF INTERNATIONAL ECONOMICS",
+            "year": 2026,
+            "score": 0.6567
+          },
+          {
+            "ut": "WOS:001668947000001",
+            "title": "Monies, Transactions, and Inflation: Part I",
+            "abstract": "Modern macroeconomics ignores the recent proliferation of new monies. We show in our model that new monies like credit cards or stable coins or crypto currencies or helicopter money can cause a huge increase in prices, like the 1970s inflation when credit cards emerged in full use. These monies are not perfect substitutes, so shrinking conventional money supply to compensate for the growth of new ",
+            "journal": "INTERNATIONAL ECONOMIC REVIEW",
+            "year": 2026,
+            "score": 0.6541
+          },
+          {
+            "ut": "WOS:001742209400001",
+            "title": "The global transmission of US monetary policy☆",
+            "abstract": "Fed's decisions affect global economic conditions, with tightenings leading to widespread recessionary effects. Using a state-of-the-art identification strategy, a dataset covering 30 economies, and techniques for constructing empirical counterfactuals, we show that commodity and oil prices play a critical role in propagating US monetary policy to global headline inflation, generating predominantl",
+            "journal": "JOURNAL OF INTERNATIONAL ECONOMICS",
+            "year": 2026,
+            "score": 0.6403
+          },
+          {
+            "ut": "WOS:001678760000001",
+            "title": "Infrastructure and global value chain position: Evidence from China",
+            "abstract": "This paper studies the impact of transportation costs on a country's participation in Global Value Chains (GVCs) and the consequential role of the processing producers. In doing so, I incorporate the processing production into a sequential production model & agrave; la Antr & aacute;s and de Gortari (2020) with a multivariate Frechet distribution. My model predicts that a reduction in foreign trad",
+            "journal": "EUROPEAN ECONOMIC REVIEW",
+            "year": 2026,
+            "score": 0.6376
+          },
+          {
+            "ut": "WOS:001611588200001",
+            "title": "Unveiling inflation: Oil shocks, supply chain pressures, and expectations",
+            "abstract": "After decades of low and stable inflation, advanced economies experienced a sharp and persistent surge in inflation following the COVID-19 pandemic. While many studies have examined the sources of this inflation, less attention has been paid to how domestic inflation expectations amplify global shocks. This paper makes a novel contribution by quantifying that amplification mechanism across six adv",
+            "journal": "EUROPEAN ECONOMIC REVIEW",
+            "year": 2026,
+            "score": 0.6304
+          },
+          {
+            "ut": "WOS:001658917500001",
+            "title": "Cyclical Inequality in the Cost of Living and Implications for Monetary Policy",
+            "abstract": "This paper documents that households with higher marginal propensities to consume (MPCs) consume goods with more flexible prices. Consequently, they face more cyclical and volatile inflation, and experience higher inflation following expansionary monetary policy shocks. We embed this MPC-price stickiness relationship into a tractable multi-sector two-agent New Keynesian (TANK) model and show that ",
+            "journal": "INTERNATIONAL ECONOMIC REVIEW",
+            "year": 2026,
+            "score": 0.6184
+          }
+        ],
+        "news": [
+          {
+            "date": "2021-11-26",
+            "title": "全球通胀压力下，我国物价走势如何？",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "新华网",
+            "abstract": "近期，全球不少地方物价水平明显上行，如10月份美国CPI涨幅创近31年新高、欧元区追平历史最高水平，部分经济体已表现出不同程度的通胀现象。    “本轮全球通胀根源是以美国为代表的主要发达经济体实施的宽松财政货币政策，以及疫情防控失序等引发的供应链紊乱问题。”业内人士普遍预计，10月PPI同比涨幅很可能已达到年内最高值。    针对前期煤炭价格大幅上涨问题，有关部门正大力推进煤炭等大宗商品保供稳价",
+            "url": "http://finance.people.com.cn/n1/2021/1126/c1004-32293237.html",
+            "score": 0.5918
+          },
+          {
+            "date": "2022-02-13",
+            "title": "大宗商品“超级周期”来了吗",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "经济日报",
+            "abstract": "2022年难言大宗超级周期，价格波动中枢将趋于下行。不过，他也认为，过去几年大宗商品上游资本投入力度较弱，可能掣肘未来3年至5年的新产能，并抬高大宗商品远期价格。  虽然大宗短期偏强，但孙匡文认为，全年不确定性因素比较多。中期看，年内基本金属市场供应修复将逐步推进，产量受抑制的金属，比如铝、锌、镍、锡等，有望在下半年明显回升，供应紧张的局势或能缓解。与此同时，金属消费的增长或在下半年有所放缓，金属",
+            "url": "http://finance.people.com.cn/n1/2022/0213/c1004-32350967.html",
+            "score": 0.5784
+          },
+          {
+            "date": "2022-04-26",
+            "title": "面对新的通胀周期，我们准备好了吗",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "中国青年报",
+            "abstract": "4月22日上午，泰国央行行长塞塔普通过视频连线，在博鳌亚洲论坛2022年年会上如是说。    塞塔普的担忧是有来头的。当美联储进入加息周期，新兴市场往往会面临多重压力。历史上，情况严重的时候引发了拉美债务危机、亚洲金融危机、土耳其货币危机。“我们正处于新的通胀时代”    2021年来，石油、天然气等大宗商品价格飞涨，食品价格攀升，多国房价走高，俄乌冲突进一步推高了粮食、能源产品的价格，通货膨胀风",
+            "url": "http://finance.people.com.cn/n1/2022/0426/c1004-32409035.html",
+            "score": 0.5624
+          },
+          {
+            "date": "2022-01-25",
+            "title": "有效化解需求收缩压力",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "经济日报",
+            "abstract": "居民消费受到局部散发疫情持续扰动，投资稳定增长面临一些要素制约，这都给2022年经济稳定增长带来压力。    从国际市场看，虽然2021年我国外贸快速增长并创下历史新高，但在疫情冲击下，世界经济脆弱复苏，外需增长乏力，缺芯、缺柜、缺工等“三缺”问题和运费、原材料成本、能源价格、人民币汇率上升等“四升”问题直接加重企业负担。同时，支撑去年外贸高增长的订单回流、价格上涨等阶段性因素难以持续，叠加超高基",
+            "url": "http://finance.people.com.cn/n1/2022/0125/c1004-32339124.html",
+            "score": 0.5603
+          },
+          {
+            "date": "2026-11-11",
+            "title": "从Token上电商货架看消费深刻变革（每周经济评论）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "数据是有力证明——中国日均Token调用量已从2024年初的1000亿增长到今年3月的超过140万亿。   在超大规模市场中，海量应用场景能够支撑大模型以较低成本快速迭代，智能经济的规模效应得以充分释放。《 人民日报 》（ 2026年11月11日 19 版）",
+            "url": "http://finance.people.com.cn/n1/2026/1111/c1004-40831597.html",
+            "score": 0.5574
+          },
+          {
+            "date": "2022-05-18",
+            "title": "继续做好优化供给这篇文章（观象台）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "建设强大而有韧性的国民经济循环体系，提升产业链供应链现代化水平，仍然需要钢铁业坚定不移深化供给侧结构性改革，继续做好优化供给这篇文章，以破立并举赢得更加广阔的未来    回首中国钢铁业10年变迁，从产能过剩、经营困难到创新捷报频传、总体形势向好，转折背后的关键，正是供给侧结构性改革的铸造与淬炼。  2016年起，随着去产能工作的深入推进，钢铁业产能回归合理水平，供求关系不断改善，更多企业扭亏为盈。",
+            "url": "http://finance.people.com.cn/n1/2022/0518/c1004-32423897.html",
+            "score": 0.5522
+          },
+          {
+            "date": "2022-05-26",
+            "title": "全面辩证看待当前经济形势",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "非凡10年，贯穿其中的是“稳中求进”工作总基调。“培育新型消费，发展信息消费、数字消费、绿色消费，鼓励定制、体验、智能、时尚消费等新模式新业态发展”……“十四五”规划和2035年远景目标纲要，为这个大市场勾勒出诱人前景。  这样的大市场，谁都不想错过。再者，这些年我们坚定不移融入全球产业分工体系，先进制造业稳步迈向中高端，各行业企业深度嵌入全球产业链，在应对冲击、缓释压力时往往韧性很强，中国经济有",
+            "url": "http://finance.people.com.cn/n1/2022/0526/c1004-32430536.html",
+            "score": 0.5507
+          },
+          {
+            "date": "2026-11-16",
+            "title": "一个“稳”字谈何易！",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民日报客户端",
+            "abstract": "今年以来，国际环境动荡不安，地缘政治冲突延宕，全球能源、航运市场持续波动，保持稳定生产本就不易。在这种情况下，依托完整的产业体系优势，中国加大能源保供力度，促进生产供给稳定增加。今年国庆假期，公众从容规划出行，日均超3亿人次流动，创历史同期新高；刚刚过去的“双11”，从“囤货”到“囤服务”，服务类商品成为购物车“新宠”……微观场景与宏观数据相互佐证：随着消费潜能逐步释放，中国内需市场规模保持扩大态",
+            "url": "http://finance.people.com.cn/n1/2026/1116/c1004-40834894.html",
+            "score": 0.5495
+          }
+        ],
+        "policy": [
+          {
+            "date": "2021-11-26",
+            "title": "全球通胀压力下，我国物价走势如何？",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "新华网",
+            "abstract": "近期，全球不少地方物价水平明显上行，如10月份美国CPI涨幅创近31年新高、欧元区追平历史最高水平，部分经济体已表现出不同程度的通胀现象。    “本轮全球通胀根源是以美国为代表的主要发达经济体实施的宽松财政货币政策，以及疫情防控失序等引发的供应链紊乱问题。”业内人士普遍预计，10月PPI同比涨幅很可能已达到年内最高值。    针对前期煤炭价格大幅上涨问题，有关部门正大力推进煤炭等大宗商品保供稳价",
+            "url": "http://finance.people.com.cn/n1/2021/1126/c1004-32293237.html",
+            "score": 0.5918
+          },
+          {
+            "date": "2022-04-26",
+            "title": "面对新的通胀周期，我们准备好了吗",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "中国青年报",
+            "abstract": "4月22日上午，泰国央行行长塞塔普通过视频连线，在博鳌亚洲论坛2022年年会上如是说。    塞塔普的担忧是有来头的。当美联储进入加息周期，新兴市场往往会面临多重压力。历史上，情况严重的时候引发了拉美债务危机、亚洲金融危机、土耳其货币危机。“我们正处于新的通胀时代”    2021年来，石油、天然气等大宗商品价格飞涨，食品价格攀升，多国房价走高，俄乌冲突进一步推高了粮食、能源产品的价格，通货膨胀风",
+            "url": "http://finance.people.com.cn/n1/2022/0426/c1004-32409035.html",
+            "score": 0.5624
+          },
+          {
+            "date": "2022-05-18",
+            "title": "继续做好优化供给这篇文章（观象台）",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "建设强大而有韧性的国民经济循环体系，提升产业链供应链现代化水平，仍然需要钢铁业坚定不移深化供给侧结构性改革，继续做好优化供给这篇文章，以破立并举赢得更加广阔的未来    回首中国钢铁业10年变迁，从产能过剩、经营困难到创新捷报频传、总体形势向好，转折背后的关键，正是供给侧结构性改革的铸造与淬炼。  2016年起，随着去产能工作的深入推进，钢铁业产能回归合理水平，供求关系不断改善，更多企业扭亏为盈。",
+            "url": "http://finance.people.com.cn/n1/2022/0518/c1004-32423897.html",
+            "score": 0.5522
+          },
+          {
+            "date": "2022-05-26",
+            "title": "全面辩证看待当前经济形势",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民网－人民日报",
+            "abstract": "非凡10年，贯穿其中的是“稳中求进”工作总基调。“培育新型消费，发展信息消费、数字消费、绿色消费，鼓励定制、体验、智能、时尚消费等新模式新业态发展”……“十四五”规划和2035年远景目标纲要，为这个大市场勾勒出诱人前景。  这样的大市场，谁都不想错过。再者，这些年我们坚定不移融入全球产业分工体系，先进制造业稳步迈向中高端，各行业企业深度嵌入全球产业链，在应对冲击、缓释压力时往往韧性很强，中国经济有",
+            "url": "http://finance.people.com.cn/n1/2022/0526/c1004-32430536.html",
+            "score": 0.5507
+          },
+          {
+            "date": "2026-11-16",
+            "title": "一个“稳”字谈何易！",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "人民日报客户端",
+            "abstract": "今年以来，国际环境动荡不安，地缘政治冲突延宕，全球能源、航运市场持续波动，保持稳定生产本就不易。在这种情况下，依托完整的产业体系优势，中国加大能源保供力度，促进生产供给稳定增加。今年国庆假期，公众从容规划出行，日均超3亿人次流动，创历史同期新高；刚刚过去的“双11”，从“囤货”到“囤服务”，服务类商品成为购物车“新宠”……微观场景与宏观数据相互佐证：随着消费潜能逐步释放，中国内需市场规模保持扩大态",
+            "url": "http://finance.people.com.cn/n1/2026/1116/c1004-40834894.html",
+            "score": 0.5495
+          }
+        ],
+        "queries": [
+          "Semiconductor Supply Chain Narratives and Global Inflation. Global commodity price fluctuations are often predicted by geopolitical shocks, yet a more localized and predictive force is the narrative tension within critical supply chains. This paper tests whether textual evidence of physical resource bottlenecks—specifically those related to semiconductors and advanced manufacturing inputs—precedes and predicts elevated core inflation metrics. We build a 'Supply Constraint Index' by analyzing specialized texts from industry reports, trade journals, and freight data providers. This index quantifies narrative features like scarcity claims, transit delays,"
+        ]
+      }
+    },
+    {
+      "rank": 10,
+      "key": "round_2-A-2",
+      "domain_id": "A",
+      "domain_name": "资产定价 × 订单流 × 因子拥挤",
+      "title": "Textual Ambiguity and Predictability in Macro Announcements",
+      "abstract": "The prevailing assumption that clarity and consensus in corporate announcements lead to efficient pricing is fundamentally flawed; we argue that maximum predictive power arises from extreme textual ambiguity. This research explores how the information value of a piece of financial news is correlated not with its emotional sentiment (positive/negative), but with its linguistic novelty and structural uncertainty. We process a massive, multimodal dataset comprising global financial news feeds and regulatory filings (e.g., 8-K forms), using advanced NLP techniques to generate a 'Textual Ambiguity Index' for each announcement, measuring the entropy of the embedding space of the core statements and the degree of semantic divergence from historical language. The core explanatory variable is the relative entropy of the text structure. We employ an Event Study methodology, treating major announcements as potential information shocks. We find that the largest and most durable abnormal returns are associated with announcements that maximize ambiguity—that is, those whose language is highly novel, semantically disconnected from current consensus narratives, and thus difficult for standard NLP models to predict. This suggests that market efficiency is momentarily disrupted not by definitive information, but by information that requires complex, costly interpretive effort. This challenges the efficient market hypothesis, suggesting that 'information processing cost' is the true friction. Regulators should therefore consider indexing and tagging communication to quantify and warn users about communication designed to maximize ambiguity for informational advantage.",
+      "composite": 0.315,
+      "score_p1": 86.0,
+      "score_p2": 87.0,
+      "feasibility": 0.6,
+      "lit_max_sim": 0.7,
+      "news_hits": 8,
+      "policy_hits": 4,
+      "final": {
+        "id": "round_2-A-2",
+        "total": 94,
+        "rank": 11,
+        "scores": {
+          "重要性": 15,
+          "反直觉": 17,
+          "识别": 17,
+          "数据": 16,
+          "机制": 16,
+          "政策": 16,
+          "尺度": 10
+        },
+        "verdict": "强推|顶刊级",
+        "one_line": "最大的预测力并非来自清晰的共识信息，而是来自语言学上高度模糊、结构上不确定的信息。",
+        "key": "round_2-A-2"
+      },
+      "evidence": {
+        "literature": [
+          {
+            "ut": "WOS:001614143200001",
+            "title": "Uncertain Text and Price Reactions to Earnings Releases",
+            "abstract": "We explore how the uncertain text in 10-K/Qs, a form of soft information, affects the stock price reactions to subsequent earnings releases that contain hard and quantitative information. We find that more uncertain language in 10-K/Qs leads to stronger immediate price reactions to earnings surprises but weaker post-earnings announcement drifts. Firms with higher text uncertainty in 10-K/Qs also a",
+            "journal": "JOURNAL OF BANKING & FINANCE",
+            "year": 2026,
+            "score": 0.7
+          },
+          {
+            "ut": "WOS:001683861500001",
+            "title": "Time-varying macroeconomic announcement risk This version: Revision 1",
+            "abstract": "This paper examines an issue overlooked in the finance and economics literature: time variation in announcement volatility or event risk. To identify this, we combine long spans of high-frequency data with a flexible model of returns. The model allows us to separately identify conditional event risk from other factors like time-varying volatility, jumps and intraday periodicity, and long time span",
+            "journal": "JOURNAL OF ECONOMETRICS",
+            "year": 2026,
+            "score": 0.6905
+          },
+          {
+            "ut": "WOS:001694654900001",
+            "title": "The Intangibles Song in Takeover Announcements: Good Tempo, Hollow Tune",
+            "abstract": "Mergers and acquisitions are often motivated by an intention to create value from intangible assets. We develop a word list of intangibles and apply it to takeover announcements. One standard deviation more in intangible-related language (\"intangibles talk\") lowers announcement returns for the acquirer by 0.53 percentage points and predicts worse operating performance. Bidder managers appear to be",
+            "journal": "REVIEW OF FINANCIAL STUDIES",
+            "year": 2026,
+            "score": 0.6775
+          },
+          {
+            "ut": "WOS:001558713200001",
+            "title": "Identification of smooth ambiguity",
+            "abstract": "Individuals behave differently when they know the objective probability of events and when they do not. The smooth ambiguity model accommodates both ambiguity (uncertainty) and risk. We consider an individual who trades financial assets to maximize a smooth ambiguity utility over two dates. For an incomplete, competitive asset market, we give sufficient conditions for consumption and asset demand ",
+            "journal": "ECONOMIC THEORY",
+            "year": 2026,
+            "score": 0.6693
+          },
+          {
+            "ut": "WOS:001632382700001",
+            "title": "Media reporting and asset pricing models",
+            "abstract": "Recent literature shows that investors' revealed beliefs often point to the use of comparatively simple valuation approaches or heuristics rather than complex models with several dimensions of systematic risk to price assets. Against this background, we comprehensively analyze how different stock-level performance measures affect media tone in firm-specific articles in several major markets. While",
+            "journal": "JOURNAL OF BANKING & FINANCE",
+            "year": 2026,
+            "score": 0.6687
+          },
+          {
+            "ut": "WOS:001550429200001",
+            "title": "Identifying Price Informativeness",
+            "abstract": "We identify and estimate price informativeness, a necessary step in testing theories of information aggregation. Starting from a pricing equation and a stochastic process for payoffs, we show how to recover relative price informativeness from regressions of asset price changes on changes in payoffs. Applying our identification results, we estimate a panel of stock-specific measures of informativen",
+            "journal": "REVIEW OF FINANCIAL STUDIES",
+            "year": 2026,
+            "score": 0.6614
+          },
+          {
+            "ut": "WOS:001615836600001",
+            "title": "Disagreement and Scheduled Announcements: Explaining the Pre-Announcement Drift",
+            "abstract": "This article proposes a theoretical explanation for the positive pre-announcement drift empirically documented ahead of scheduled announcements, using the Federal Open Market Committee (FOMC) meetings as a main example. The framework entails a general equilibrium model of disagreement (differences of opinion), where investors interpret a costly signal differently. Investors optimally decide to sto",
+            "journal": "JOURNAL OF FINANCIAL AND QUANTITATIVE ANALYSIS",
+            "year": 2026,
+            "score": 0.646
+          },
+          {
+            "ut": "WOS:001584031000001",
+            "title": "Does Disagreement Facilitate Informed Trading?",
+            "abstract": "Using high-frequency disagreement data from the investor social network StockTwits, we find that greater unsophisticated disagreement facilitates informed buying and selling. During periods of overvaluation, the facilitating effect of disagreement on trading is dampened for informed buyers but is amplified for informed sellers. These findings are unexplained by sentiment, news, and retail order fl",
+            "journal": "JOURNAL OF FINANCIAL AND QUANTITATIVE ANALYSIS",
+            "year": 2026,
+            "score": 0.6423
+          }
+        ],
+        "news": [
+          {
+            "date": "2021-11-25",
+            "title": "傅华：以主流思想引领多元舆论 以主流价值凝聚社会共识",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "2021年11月25日",
+            "abstract": "互联网蕴含的价值取向，决定着网民的精神风貌；舆论场显现的意见倾向，影响着大众的社会心态。面对纷繁复杂的网上舆论生态，主流媒体必须始终保持“不畏浮云遮望眼”“乱云飞渡仍从容”的政治定力。信息和数据的规模越是激增，有价值的内容越是珍贵。在全员传播时代，主流媒体仍然拥有不可替代的强势，强在正气，强在导向，强在鲜明的价值底色。要展现气象与格局，全心全意宣传党的主张，反映人民心声，记录时代精神，在满足一般信",
+            "url": "http://finance.people.com.cn/n1/2021/1125/c1004-32292201.html",
+            "score": 0.5498
+          },
+          {
+            "date": "2022-03-15",
+            "title": "“我已阅读并同意”？你没读过的App用户协议有哪些“坑”？",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "新华网",
+            "abstract": "天津财经大学商学院互联网信息与用户行为研究中心主任陈旭辉、袁康等呼吁，用户协议普遍内容繁杂，有必要从用户便捷阅读需要出发，将与用户关联的重要部分在协议前面突出显示，类似上市公司年报和学术论文摘要，方便用户了解隐私协议核心内容。",
+            "url": "http://finance.people.com.cn/n1/2022/0315/c1004-32375044.html",
+            "score": 0.5411
+          },
+          {
+            "date": "2022-01-25",
+            "title": "用好货币政策支持稳增长",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "近日举行的金融统计数据新闻发布会提出，2022年将坚持稳字当头、稳中求进，稳健的货币政策灵活适度，发挥好货币政策工具的总量和结构双重功能，稳定宏观经济大盘，为推动经济高质量发展营造适宜的货币金融环境。    从2021年情况看，我国经济增速呈现前高后低的态势。2021年上半年，面对国内经济增长积极因素较多的情况，货币政策在保持流动性合理充裕的同时，优化存款利率监管，着力优化信贷结构、降低融资成本。",
+            "url": "http://finance.people.com.cn/n1/2022/0125/c1004-32339096.html",
+            "score": 0.5367
+          },
+          {
+            "date": "2022-05-20",
+            "title": "银保监会加强消费者权益保护",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "《管理办法》规定，银行保险机构不得违反监管规定针对普通消费者提供多层嵌套、结构复杂的产品，要对产品和服务信息的专业术语进行解释说明，及时、真实、准确揭示风险，贷款类产品应明示年化综合息费成本，不得发布夸大产品收益、掩饰产品风险等虚假或引人误解的宣传。  《 人民日报 》（ 2022年05月20日 08 版）",
+            "url": "http://finance.people.com.cn/n1/2022/0520/c1004-32425676.html",
+            "score": 0.535
+          },
+          {
+            "date": "2022-01-14",
+            "title": "《隐私计算法律与合规白皮书》发布 阐述隐私计算合规价值",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "nan",
+            "abstract": "我认为，2022年我们将正式步入前所未有的‘数据密态时代’。密态时代数据不再是明文的，这对行业知识结构会产生很大变化。”    他进一步称，很多算法在密态时代能够提供的算法的精度、性能和规模化和之前会完全不一样；行业后继人才和教育会迎来非常大的缺口和机会。",
+            "url": "http://finance.people.com.cn/n1/2022/0114/c1004-32331184.html",
+            "score": 0.527
+          },
+          {
+            "date": "2022-04-12",
+            "title": "企业宣传常“翻车”？内容审核风控进入新蓝海",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "光明网",
+            "abstract": "近年来，从中央到地方陆续发布多项针对互联网内容治理的措施，如网络音频专项整治、未成年人暑期网络环境专项整治、手机浏览器整治行动等。在此背景下，内容型互联网企业将AI审核技术作为主要突破点，不断提升对海量UGC内容的审核精度和效能。  然而，内容风控不等于内容型企业风控。人民网信息技术有限公司内容风控负责人表示，今年将为中国进出口商品交易会（即“广交会”）提供内容安全支撑，负责3000多个展馆的直播",
+            "url": "http://finance.people.com.cn/n1/2022/0412/c1004-32396980.html",
+            "score": 0.5255
+          },
+          {
+            "date": "2021-11-09",
+            "title": "国内货币政策坚持“以我为主”",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "经济日报",
+            "abstract": "鉴于2013年引发的“缩减恐慌”，此次美联储加强了与市场的沟通。今年7月份，美联储明确表示正考虑购债规模的调整，随后市场普遍预期美联储将于年内公布Taper时间表。9月份，美联储更明确将Taper与加息“划清界限”，避免市场因此产生加息恐慌进而导致市场大幅波动。在Taper落地后，美股三大指数跳涨并创历史新高，10年期美债收益率一度重回1.6%关口，原本逼近两周多以来高位的美元指数跳水，迅速跌穿9",
+            "url": "http://finance.people.com.cn/n1/2021/1109/c1004-32277171.html",
+            "score": 0.525
+          },
+          {
+            "date": "2026-11-23",
+            "title": "找准差异化的比较优势（编辑手记）",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "对于创业创富的年轻人而言，找准差异化的比较优势是关键。内陆地区会不会也有得天独厚的条件搞外贸？地方特色产品是不是可以通过一些方式被更大的市场所接受？思路一变天地宽。看似“反常”的选择，却往往存在着合理和必然。   有胆量更有想法，有勇气更有思路。《 人民日报 》（ 2026年11月23日 02 版）",
+            "url": "http://finance.people.com.cn/n1/2026/1123/c1004-40838469.html",
+            "score": 0.5219
+          }
+        ],
+        "policy": [
+          {
+            "date": "2021-11-25",
+            "title": "傅华：以主流思想引领多元舆论 以主流价值凝聚社会共识",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "2021年11月25日",
+            "abstract": "互联网蕴含的价值取向，决定着网民的精神风貌；舆论场显现的意见倾向，影响着大众的社会心态。面对纷繁复杂的网上舆论生态，主流媒体必须始终保持“不畏浮云遮望眼”“乱云飞渡仍从容”的政治定力。信息和数据的规模越是激增，有价值的内容越是珍贵。在全员传播时代，主流媒体仍然拥有不可替代的强势，强在正气，强在导向，强在鲜明的价值底色。要展现气象与格局，全心全意宣传党的主张，反映人民心声，记录时代精神，在满足一般信",
+            "url": "http://finance.people.com.cn/n1/2021/1125/c1004-32292201.html",
+            "score": 0.5498
+          },
+          {
+            "date": "2022-01-25",
+            "title": "用好货币政策支持稳增长",
+            "column": "经济·科技",
+            "topic": "科技",
+            "source": "经济日报",
+            "abstract": "近日举行的金融统计数据新闻发布会提出，2022年将坚持稳字当头、稳中求进，稳健的货币政策灵活适度，发挥好货币政策工具的总量和结构双重功能，稳定宏观经济大盘，为推动经济高质量发展营造适宜的货币金融环境。    从2021年情况看，我国经济增速呈现前高后低的态势。2021年上半年，面对国内经济增长积极因素较多的情况，货币政策在保持流动性合理充裕的同时，优化存款利率监管，着力优化信贷结构、降低融资成本。",
+            "url": "http://finance.people.com.cn/n1/2022/0125/c1004-32339096.html",
+            "score": 0.5367
+          },
+          {
+            "date": "2022-05-20",
+            "title": "银保监会加强消费者权益保护",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "人民网－人民日报",
+            "abstract": "《管理办法》规定，银行保险机构不得违反监管规定针对普通消费者提供多层嵌套、结构复杂的产品，要对产品和服务信息的专业术语进行解释说明，及时、真实、准确揭示风险，贷款类产品应明示年化综合息费成本，不得发布夸大产品收益、掩饰产品风险等虚假或引人误解的宣传。  《 人民日报 》（ 2022年05月20日 08 版）",
+            "url": "http://finance.people.com.cn/n1/2022/0520/c1004-32425676.html",
+            "score": 0.535
+          },
+          {
+            "date": "2021-11-09",
+            "title": "国内货币政策坚持“以我为主”",
+            "column": "经济·科技",
+            "topic": "经济",
+            "source": "经济日报",
+            "abstract": "鉴于2013年引发的“缩减恐慌”，此次美联储加强了与市场的沟通。今年7月份，美联储明确表示正考虑购债规模的调整，随后市场普遍预期美联储将于年内公布Taper时间表。9月份，美联储更明确将Taper与加息“划清界限”，避免市场因此产生加息恐慌进而导致市场大幅波动。在Taper落地后，美股三大指数跳涨并创历史新高，10年期美债收益率一度重回1.6%关口，原本逼近两周多以来高位的美元指数跳水，迅速跌穿9",
+            "url": "http://finance.people.com.cn/n1/2021/1109/c1004-32277171.html",
+            "score": 0.525
+          }
+        ],
+        "queries": [
+          "Textual Ambiguity and Predictability in Macro Announcements. The prevailing assumption that clarity and consensus in corporate announcements lead to efficient pricing is fundamentally flawed; we argue that maximum predictive power arises from extreme textual ambiguity. This research explores how the information value of a piece of financial news is correlated not with its emotional sentiment (positive/negative), but with its linguistic novelty and structural uncertainty. We process a massive, multimodal dataset comprising global financial news feeds and regulatory filings (e.g., 8-K forms), using advanced NLP techniques to generate a 'Textual Ambiguity "
+        ]
+      }
+    }
+  ]
+}
