@@ -1,0 +1,16 @@
+# 密钥与本地配置
+config.json
+.env
+*.key
+*.pem
+
+# 向量与索引（体积大，可重建）
+*.npy
+data/emb.npy
+
+# 运行产物
+runs/
+批量十二领域/
+__pycache__/
+*.pyc
+*.log
